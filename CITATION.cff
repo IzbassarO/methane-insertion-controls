@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite this repository and the article."
+title: "Code and data: controls without methane for satellite methane plume detectors"
+type: software
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+authors:
+  - family-names: Sissenbay
+    given-names: Madina
+    affiliation: "Safi Utebayev Atyrau University of Oil and Gas"
+    orcid: "https://orcid.org/0009-0009-8160-7472"
+  - family-names: Orynbassar
+    given-names: Izbassar
+    affiliation: "School of Information Studies, Syracuse University"
+    orcid: "https://orcid.org/0009-0002-4224-3249"
+  - family-names: Shakulikova
+    given-names: Gulzada
+    affiliation: "Safi Utebayev Atyrau University of Oil and Gas"
+  - family-names: Gilazhov
+    given-names: Yessengaly
+    affiliation: "Safi Utebayev Atyrau University of Oil and Gas"
+    orcid: "https://orcid.org/0000-0003-3046-4845"
+keywords: [methane, Sentinel-2, remote sensing, synthetic plumes, detection limits]
+references:
+  - type: article
+    title: "Simulated Plumes Can Overstate Satellite Methane Detection: Sentinel-2 Networks Respond to Insertion Texture without Methane"
+    authors:
+      - family-names: Sissenbay
+        given-names: Madina
+      - family-names: Orynbassar
+        given-names: Izbassar
+      - family-names: Shakulikova
+        given-names: Gulzada
+      - family-names: Gilazhov
+        given-names: Yessengaly
+    status: submitted

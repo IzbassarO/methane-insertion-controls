@@ -1,0 +1,15 @@
+# downloads and intermediate arrays (may be a link to a large disk)
+/work
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+.cache/
+.tmp/
+.DS_Store
+*.ckpt
+*.pth
+*.zip
+.ruff_cache/

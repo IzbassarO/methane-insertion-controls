@@ -1,0 +1,36 @@
+[project]
+name = "insertion-controls"
+version = "1.0.0"
+description = "Tests of satellite methane plume detectors with controls that carry the insertion but no methane"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Madina Sissenbay" },
+    { name = "Izbassar Orynbassar" },
+    { name = "Gulzada Shakulikova" },
+    { name = "Yessengaly Gilazhov" },
+]
+# Enough for the tests, the minimal example, the figures and tables from stored results and the number check.
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+
+[project.optional-dependencies]
+# Needed only to download images, insert plumes into them and run or train the networks.
+networks = ["marss2l==0.2.14", "torch", "rasterio", "pyproj", "scikit-image", "zarr", "gcsfs", "h5py", "xarray", "netcdf4", "huggingface_hub", "georeader-spaceml", "loguru", "shapely"]
+maps = ["geopandas"]
+# The table-of-contents graphic also needs the program pdfimages (poppler).
+toc = ["pillow"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/insertion_controls"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
