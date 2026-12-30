@@ -1,22 +1,25 @@
-# Licenses of data and images
+# Licenses of the data
 
-The code has the MIT license ([LICENSE](LICENSE)). Tables and images have other licenses, because they derive from data of others.
+The code has the MIT license ([LICENSE](LICENSE)). The tables have other licenses, because they derive from data of others.
 
 | What | License |
 |---|---|
 | All of `data/` and all tables in `registered/`, except the file in the next row | CC BY-NC-SA 4.0 |
 | `registered/task4a/results/release_dates.csv` | CC BY 4.0 |
-| Figures 1, 4, S5 and the table-of-contents graphic (made by the scripts, not stored here); see the next section | CC BY-NC-SA 4.0 |
 | `patches/` and the correction of marss2l it describes | LGPL-3.0-or-later |
 
 Texts of the licenses: [LICENSES/](LICENSES). The GPL-3.0 text is there because the LGPL-3.0 refers to it; no file here has the GPL license.
 
-## Figures with images
+## Sources of the images in the figures
+
+The figures of the article are not stored here.
 
 - **Grey image of band B12** in Figures 4a, S5 and the table-of-contents graphic: Copernicus Sentinel-2 Level-1C data, interpolated to 10 m by
   `experiments/04_texture_controls/example_scenes_b12.py`. The source to name is "contains modified Copernicus Sentinel data".
-- **Network output maps** in Figures 4b, S5 and the table-of-contents graphic: made with the weights of MARS-S2L, CC BY-NC-SA 4.0.
-- **Reductions of B12** in Figures 1 and 4a and the table-of-contents graphic: calculated with the MARS-S2L copy of the image, CC BY-NC-SA 4.0.
+- **Network output maps** in Figures 4b, S5 and the table-of-contents graphic: calculated with the weights of MARS-S2L, which
+  the developers distribute under CC BY-NC-SA 4.0.
+- **Reductions of B12** in Figures 1 and 4a and the table-of-contents graphic: calculated with the images of MARS-S2L, which
+  the developers distribute under CC BY-NC-SA 4.0.
 
 ## Sources to name
 

@@ -3,8 +3,8 @@
 Draws the image panels of Figure 4 again: the B12 scene, the two inserted textures and the two
 outputs of the network. The percentages are the shares of 373 images in Figure 4c and Table S9.
 Reads the same files as figure_4_texture_response.py. Writes work/figures/TOC_graphic.pdf. The B12
-scene is from Copernicus Sentinel-2 data. The outputs were made with the weights of MARS-S2L, so
-the graphic has the license CC BY-NC-SA 4.0.
+scene is from Copernicus Sentinel-2 data. The outputs were calculated with the weights of
+MARS-S2L.
 """
 import numpy as np
 import pandas as pd

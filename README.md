@@ -112,9 +112,12 @@ responsible for it. Some of the registered documents are in Russian; the English
 ## Licenses
 
 Code: MIT. `data/` and the tables in `registered/`: CC BY-NC-SA 4.0, because they derive from MARS-S2L. `registered/task4a/results/release_dates.csv`:
-CC BY 4.0. `patches/`: LGPL-3.0-or-later. The image of band B12 in Figures 4a, S5 and the table-of-contents
-graphic comes from Copernicus Sentinel-2 Level-1C data. The network output maps were made with the weights of MARS-S2L, and the B12 reductions
-with its images, so Figures 1, 4, S5 and that graphic as a whole are CC BY-NC-SA 4.0.
+CC BY 4.0. `patches/`: LGPL-3.0-or-later.
+
+The figures of the article are not stored here. The image of band B12 in Figures 4a, S5 and the table-of-contents graphic comes from
+Copernicus Sentinel-2 Level-1C data. The network output maps were calculated with the weights of MARS-S2L and the B12 reductions with
+its images; the developers distribute both under CC BY-NC-SA 4.0.
+
 Details and sources: [LICENSE-DATA.md](LICENSE-DATA.md).
 
 ## How to cite

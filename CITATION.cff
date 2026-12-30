@@ -4,7 +4,7 @@ title: "Controls without methane for satellite plume detectors: code, image list
 type: software
 version: 1.0.0
 date-released: 2026-12-29
-# MIT is the license of the code. Tables and images: see LICENSE-DATA.md.
+# MIT is the license of the code. Tables: see LICENSE-DATA.md.
 license: MIT
 authors:
   - family-names: Sissenbay
