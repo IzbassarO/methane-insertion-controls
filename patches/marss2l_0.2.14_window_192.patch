@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: LGPL-3.0-or-later
+# Change of marss2l 0.2.14, https://github.com/UNEP-IMEO-MARS/marss2l; see README.md in this folder.
+--- a/marss2l/loaders.py
++++ b/marss2l/loaders.py
+@@ -1519,7 +1519,7 @@
+                         plume_window,
+                         window_size_training=self.window_size_training,
+                         add_jitter=True,
+-                        window_size_data=(nrows, ncols),
++                        window_size_data=min(nrows, ncols),
+                     )
+ 
+             # Define the end row and column
