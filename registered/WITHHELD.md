@@ -14,6 +14,7 @@ an original can check that it is the registered one. `shasum -a 256 -c --ignore-
 - **Overpasses near cataloged plumes (experiment 03) and the 148 and 173 field overpasses in experiment 09.** Only the final
   tables are published, not the values for single overpasses. Neither shares nor intervals can be recomputed.
 - **Images of the 151 further archive sites.** The lists of these images are not published, so they cannot be downloaded or scored again.
+  Two of the 151 sites were lost when images were excluded, so the article counts 149.
 - All other steps that need coordinates from the catalog.
 
 In every other published table with single images the group codes were replaced by random ones. The same groups remain together,
@@ -71,6 +72,8 @@ and `prepare_listed_sites.py` prepares their images without this number.
 
 The arrays drawn in Figure 1, Figure 4a-b, Figure S5 and the table-of-contents graphic are not published either. They do not contain the
 image itself, but many B12 pixel values inside the plume can be calculated from them exactly: the reduction in percent is a
-whole number of digital numbers divided by the pixel value. The images belong to the MARS-S2L archive.
+whole number of digital numbers divided by the pixel value. These values come from the images of the MARS-S2L archive.
+The grey image of B12 in Figures 4a, S5 and the graphic does not come from the archive: it is drawn from Copernicus Sentinel-2 Level-1C
+data. It is not stored here, but `experiments/04_texture_controls/example_scenes_b12.py` makes it from public files.
 `data/source_data/` gives summary values for these panels instead. To draw them, follow
 "Shortest way to Figures 1, 4 and S5" in [docs/REPRODUCE.md](../docs/REPRODUCE.md).

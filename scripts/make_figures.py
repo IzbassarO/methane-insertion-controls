@@ -4,13 +4,11 @@ python scripts/make_figures.py           all figures for which the files are pre
 python scripts/make_figures.py 2 S3      only Figures 2 and S3 (TOC: the Table of Contents graphic)
 
 Reads the tables in data/. Writes the figures to work/figures and the numbers shown in each panel to
-data/source_data. Figures 1, 4, S5 and TOC show satellite images that are not in the repository, and
-Figure S1 needs the outlines of the continents. Without these files a figure is skipped with a
-message.
-The tables in data/source_data are written again with the same content.
+data/source_data. Figures 1, 4, S5 and TOC show satellite images or network maps that are not in the
+repository, and Figure S1 needs the outlines of the continents. Without these files a figure is
+skipped with a message. The tables in data/source_data are written again with the same content.
 """
 import importlib.util
-import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -43,21 +41,23 @@ FIGURES = {
 }
 
 EXAMPLE_SCENES = WORK / "04_texture_controls"
+SCENE_OF_FIGURE_4 = [EXAMPLE_SCENES / "example_50.npz", EXAMPLE_SCENES / "copernicus_b12_50.npz"]
 OUTLINES = WORK / "natural_earth"
 NEEDED_FILES = {
     "1": [EXAMPLE_SCENES / "example_50.npz"],
-    "4": [EXAMPLE_SCENES / "example_50.npz"],
+    "4": SCENE_OF_FIGURE_4,
     "S1": [OUTLINES / "ne_50m_land.geojson",
            OUTLINES / "ne_50m_admin_0_boundary_lines_land.geojson"],
-    "S5": [EXAMPLE_SCENES / f"example_{percentile}.npz" for percentile in (10, 30, 70, 90)],
-    "TOC": [WORK / "figures/Figure_4.pdf"],
+    "S5": [EXAMPLE_SCENES / f"{name}_{percentile}.npz"
+           for percentile in (10, 30, 70, 90) for name in ("example", "copernicus_b12")],
+    "TOC": SCENE_OF_FIGURE_4,
 }
 HOW_TO_GET = {
     "1": "see Shortest way to Figures 1, 4 and S5 in docs/REPRODUCE.md",
     "4": "see Shortest way to Figures 1, 4 and S5 in docs/REPRODUCE.md",
     "S1": "run python scripts/download/natural_earth.py",
     "S5": "see Shortest way to Figures 1, 4 and S5 in docs/REPRODUCE.md",
-    "TOC": "draw Figure 4 first",
+    "TOC": "see Shortest way to Figures 1, 4 and S5 in docs/REPRODUCE.md",
 }
 
 
@@ -68,8 +68,6 @@ def reason_to_skip(number):
         return f"{missing[0]} is missing; {HOW_TO_GET[number]}"
     if number == "S1" and importlib.util.find_spec("geopandas") is None:
         return "the package geopandas is missing; run uv sync --all-extras"
-    if number == "TOC" and shutil.which("pdfimages") is None:
-        return "the program pdfimages is missing; install poppler"
     return None
 
 
@@ -93,12 +91,8 @@ def main():
     unknown = [number for number in numbers if number not in FIGURES]
     if unknown:
         sys.exit(f"Unknown figure {unknown[0]}; choose from {', '.join(FIGURES)}")
-    # The Table of Contents graphic is made from Figure 4, so it comes last.
-    others = [number for number in numbers if number != "TOC"]
     with ThreadPoolExecutor(PROCESSES) as pool:
-        succeeded = list(pool.map(draw, others))
-    if "TOC" in numbers:
-        succeeded.append(draw("TOC"))
+        succeeded = list(pool.map(draw, numbers))
     print(f"Figures are in {WORK / 'figures'}")
     if not all(succeeded):
         sys.exit(1)

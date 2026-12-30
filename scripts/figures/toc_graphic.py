@@ -1,28 +1,20 @@
 """Table of Contents graphic (3.25 x 1.75 inches).
 
-Takes the image panels from work/figures/Figure_4.pdf: the B12 scene, the two inserted textures and
-the two outputs of the network. The percentages are the shares of 373 images in Figure 4c and Table
-S9. Writes work/figures/TOC_graphic.pdf. Needs Pillow and the program pdfimages (part of poppler).
-The scene comes from the MARS-S2L archive: any image that contains it carries the license CC
-BY-NC-SA 4.0.
+Draws the image panels of Figure 4 again: the B12 scene, the two inserted textures and the two
+outputs of the network. The percentages are the shares of 373 images in Figure 4c and Table S9.
+Reads the same files as figure_4_texture_response.py. Writes work/figures/TOC_graphic.pdf. The B12
+scene is from Copernicus Sentinel-2 data. The outputs were made with the weights of MARS-S2L, so
+the graphic has the license CC BY-NC-SA 4.0.
 """
-import subprocess
-import tempfile
-from pathlib import Path
-
-import matplotlib
-
-matplotlib.use("Agg")
-
-import matplotlib.pyplot as plt
 import numpy as np
+import pandas as pd
 from matplotlib.patches import FancyArrowPatch
-from PIL import Image
 
-from insertion_controls.paths import WORK
+import figure_4_texture_response as figure_4
+import style
+from style import plt
 
-SOURCE = WORK / "figures/Figure_4.pdf"
-TARGET = WORK / "figures/TOC_graphic.pdf"
+TARGET = style.FIGURES / "TOC_graphic.pdf"
 
 WIDTH, HEIGHT = 3.25, 1.75  # inches; positions below are in inches as well
 NAVY, ORANGE, GREY = "#14283c", "#d4551c", "#5d6875"
@@ -31,7 +23,8 @@ SHOWN_PART = (slice(20, 108), slice(8, 108))
 PANEL_WIDTH, PANEL_HEIGHT = 0.74, 0.65
 TEXTURE_LEFT, OUTPUT_LEFT = 0.10, 1.17
 
-# Position of the panels among the images that pdfimages finds in the file.
+PANEL_DPI = 100  # resolution of the images in the PDF file of Figure 4
+# Position of the panels among the images of Figure 4, in the order in which they are drawn.
 PANEL_NUMBERS = {
     "scene": 0,
     "incompatible texture": 6,
@@ -48,13 +41,21 @@ ROWS = [
 
 
 def read_panels():
-    with tempfile.TemporaryDirectory() as folder:
-        subprocess.run(["pdfimages", "-png", str(SOURCE), f"{folder}/image"], check=True)
-        panels = {}
-        for name, number in PANEL_NUMBERS.items():
-            with Image.open(Path(folder) / f"image-{number:03d}.png") as image:
-                panels[name] = np.asarray(image.convert("RGB")) / 255
-        return panels
+    """RGB values (0 to 1) of the panels, exactly as they appear in Figure 4."""
+    examples = pd.read_csv(figure_4.FOLDER / "example_scenes.csv")
+    example = style.select(examples, quantile=0.5).set_index("image")
+    figure = plt.figure(figsize=(style.FULL_WIDTH, figure_4.HEIGHT), dpi=PANEL_DPI)
+    figure_4.draw_scene(figure, example)
+    figure.canvas.draw()
+    renderer = figure.canvas.get_renderer()
+    images = [image for axes in figure.axes for image in axes.images]
+    plt.close(figure)
+    panels = {}
+    for name, number in PANEL_NUMBERS.items():
+        pixels = images[number].make_image(renderer)[0]
+        # The renderer counts rows from the bottom.
+        panels[name] = pixels[::-1, :, :3] / 255
+    return panels
 
 
 def stretched_texture(panel):

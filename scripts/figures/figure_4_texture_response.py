@@ -1,7 +1,7 @@
 """Figure 4: response of the published network to image texture.
 
-Reads the tables in data/results/04_texture_controls and the prepared scene
-work/04_texture_controls/example_50.npz, which is not in the repository. Writes
+Reads the tables in data/results/04_texture_controls and two files that are not in the repository,
+work/04_texture_controls/example_50.npz and copernicus_b12_50.npz (the grey image of B12). Writes
 work/figures/Figure_4.pdf and data/source_data/Figure_4a.csv and Figure_4b.csv (strength of each
 change and score in the shown scene), Figure_4c.csv (shares) and Figure_4d.csv (differences). The
 images of panels a and b are not written, because the pixels of the satellite image could be
@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 import style
-from example_scene import load_scene, point_downwind
+from example_scene import load_copernicus_b12, load_scene, point_downwind
 from insertion_controls.names import (
     COMPATIBLE_TEXTURE, INCOMPATIBLE_TEXTURE, INJECTION_10M, NOTHING_ADDED, RESPONSE_10M,
     SENSOR_CONSISTENT, compatible_part_label, incompatible_part_label)
@@ -61,7 +61,7 @@ def draw_change(axes, image, scene, window):
     """Panel a: the scene itself, or the reduction of B12 made to it."""
     mask = scene["plume_mask"][window]
     if image == NOTHING_ADDED:
-        band = scene["b12"][window].astype(float)
+        band = load_copernicus_b12(50)[window]
         shown = axes.imshow(band, cmap="gray", vmin=np.percentile(band, 1),
                             vmax=np.percentile(band, 99), extent=EXTENT_KM, interpolation="nearest")
         write_in_corner(axes, "B12")

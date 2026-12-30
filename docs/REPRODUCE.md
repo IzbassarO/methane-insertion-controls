@@ -47,12 +47,15 @@ uv run python scripts/download/instrument_and_spectroscopy.py
 uv run python experiments/01_injection_pathways/build_plume_fields.py
 uv run python experiments/01_injection_pathways/prepare_listed_sites.py examples
 uv run python experiments/04_texture_controls/example_scenes.py
-uv run python scripts/make_figures.py 1 4 S5
+uv run python experiments/04_texture_controls/example_scenes_b12.py
+uv run python scripts/make_figures.py 1 4 S5 TOC
 ```
 
 Here only the files in `instrument_response/` are needed from the second script, so a HITRAN failure does not matter. The fifth script
-loads the published network (0.16 GB) and stops if a score or decision differs from the stored one. We ran the last three commands with
-local copies of the downloads: the scores were identical and the three figures were the same, byte for byte.
+loads the published network (0.16 GB) and stops if a score or decision differs from the stored one. The sixth script reads
+band B12 of the five scenes from the Copernicus Level-1C products in a public Google Cloud bucket, for the grey images in Figures 4a and S5, and
+stops if a pixel differs from the MARS-S2L archive by more than 1 digital number. We ran the last four commands with local copies of the other
+downloads: the scores were identical to the stored ones.
 
 ## Images of all 374 sites
 
@@ -75,7 +78,7 @@ are not in the repository: the starting number of a random selection, `earlier_s
 | 01 injection | `3_score` (331,000 network runs), `build_absorption_table` (HITRAN), `build_plume_fields`, `measure_instrument_response`, `check_injected_mass`, `test_resampling_to_level_1c` | `2_design_runs`, `4_analyse`, `fit_detection_curves` | input of `1_select_sites` |
 | 02 metered releases | `1_download_releases`, `2_read_images`, `4_predict` (23,280 runs) | `5_compare`, `observed_by_rate`, `summarize_observed` | `3_score_observed` needs the scores of the calibration sites (experiment 09) |
 | 03 cataloged overpasses | none | none | everything: rows of the Carbon Mapper catalog |
-| 04 texture controls | `1_score`, `equal_peak`, `insertion_routine`, `wide_gaussian_plume`, `example_scenes` | `2_analyse`, `equal_peak tables` | |
+| 04 texture controls | `1_score`, `equal_peak`, `insertion_routine`, `wide_gaussian_plume`, `example_scenes`, `example_scenes_b12` | `2_analyse`, `equal_peak tables` | |
 | 05 grid shift | `2_texture_amplitudes`, `3_score` | `4_analyse` | input of `1_draw_image_lists` |
 | 06 other sites | none | `recompute_shares` | `1_download_images`, `2_prepare_and_score`, `3_analyse`, `catalog_wind`: lists of images, places and spatial groups |
 | 07 released networks | `1_score` | `2_analyse`; `later_checks`, `later_values` (they copy the rows that need more) | coordinates for nine rows of `later_checks` |

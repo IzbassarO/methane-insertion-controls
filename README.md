@@ -7,7 +7,7 @@ from 20 m pixels to 10 m. A plume inserted at 10 m leaves a pattern that this in
 tested responds to that pattern even without methane, so detection rates from 10 m insertion can be too high.
 
 Article: *Simulated Plumes Can Overstate Satellite Methane Detection: Sentinel-2 Networks Respond to Insertion Texture without Methane*
-(M. Sissenbay, I. Orynbassar, G. Shakulikova, Y. Gilazhov; submitted). Registered plan: https://osf.io/xbmj2 (public).
+(M. Sissenbay, I. Orynbassar, G. Shakulikova, Y. Gilazhov; manuscript, 2026). Registered plan: https://osf.io/xbmj2 (public).
 
 ## Folders
 
@@ -41,7 +41,7 @@ uv run python scripts/make_tables.py             # tables of the SI -> work/tabl
 
 These commands were run on one Mac (Apple silicon). Without downloads, `make_figures.py` draws 13 of the 17 figures and skips four with a
 message: Figures 1, 4 and S5 need prepared images of five scenes, Figure S1 needs map outlines. The table-of-contents graphic, which is not
-among the 17, needs Figure 4 and the program `pdfimages` (poppler). The figure scripts write `data/source_data/` again, and the scripts in
+among the 17, needs the same images as Figure 4. The figure scripts write `data/source_data/` again, and the scripts in
 `experiments/` write `data/results/` again; `git diff` shows changes. To get the missing input:
 
 ```sh
@@ -102,11 +102,19 @@ registered programs use it.
   - Shares and intervals for the overpasses near cataloged plumes (experiment 03, parts of 09). Only final tables are published.
   - The exact selection of the overpasses near cataloged plumes. Rows of the catalog may not be redistributed, and the public catalog changes.
   - Downloads and scores of all images of experiment 06. The lists of its sites are withheld, because they would help to locate the same places.
+    The registered list has 151 archive sites; two of them were lost when images were excluded, so the article counts 149.
+
+## How this code was made
+
+The code of the study was rewritten and documented for this repository with Claude Code (Anthropic). The authors checked it and are
+responsible for it. Some of the registered documents are in Russian; the English plan is in [registered/osf/](registered/osf/).
 
 ## Licenses
 
 Code: MIT. `data/` and the tables in `registered/`: CC BY-NC-SA 4.0, because they derive from MARS-S2L. `registered/task4a/results/release_dates.csv`:
-CC BY 4.0. `patches/`: LGPL-3.0-or-later. Images of Figures 1, 4, S5 and the table-of-contents graphic show a scene of the MARS-S2L archive: CC BY-NC-SA 4.0.
+CC BY 4.0. `patches/`: LGPL-3.0-or-later. The image of band B12 in Figures 4a, S5 and the table-of-contents
+graphic comes from Copernicus Sentinel-2 Level-1C data. The network output maps were made with the weights of MARS-S2L, and the B12 reductions
+with its images, so Figures 1, 4, S5 and that graphic as a whole are CC BY-NC-SA 4.0.
 Details and sources: [LICENSE-DATA.md](LICENSE-DATA.md).
 
 ## How to cite

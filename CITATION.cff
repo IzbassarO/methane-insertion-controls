@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code or these tables, please cite this repository and the article."
-title: "Code and data: controls without methane for satellite methane plume detectors"
+title: "Controls without methane for satellite plume detectors: code, image lists and result tables"
 type: software
 version: 1.0.0
 date-released: 2026-12-29
+# MIT is the license of the code. Tables and images: see LICENSE-DATA.md.
 license: MIT
 authors:
   - family-names: Sissenbay
@@ -23,7 +24,7 @@ authors:
     orcid: "https://orcid.org/0000-0003-3046-4845"
 keywords: [methane, Sentinel-2, remote sensing, synthetic plumes, detection limits]
 references:
-  - type: article
+  - type: unpublished
     title: "Simulated Plumes Can Overstate Satellite Methane Detection: Sentinel-2 Networks Respond to Insertion Texture without Methane"
     authors:
       - family-names: Sissenbay
@@ -34,4 +35,5 @@ references:
         given-names: Gulzada
       - family-names: Gilazhov
         given-names: Yessengaly
-    status: submitted
+    year: 2026
+    notes: "Manuscript, 2026"

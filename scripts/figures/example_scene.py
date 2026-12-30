@@ -2,12 +2,13 @@
 
 The scenes were chosen by rule: the 73 sites that follow the majority outcome and have an image
 without clouds were ranked by the strength of the incompatible part of the 10 m injection, and
-those at the 10th, 30th, 50th, 70th and 90th percentile were taken. Each file holds one Sentinel-2
-image of the MARS-S2L archive, the reduction of B12 after every change made to it, and the output
-of the network.
+those at the 10th, 30th, 50th, 70th and 90th percentile were taken. Each file holds B12 of the
+MARS-S2L archive, the reduction of B12 after every change made to it, and the output of the network.
+The image of B12 that Figures 4 and S5 show comes from a second file, made directly from Copernicus
+Sentinel-2 data by example_scenes_b12.py.
 
-The files are not in the repository. The images carry the license CC BY-NC-SA 4.0, and many of
-their pixels inside the plume can be calculated from the reductions as well.
+The files are not in the repository. Many pixels of the archive image can be calculated from the
+reductions as well, and the archive has the license CC BY-NC-SA 4.0.
 """
 import numpy as np
 
@@ -20,6 +21,15 @@ PIXELS = 200
 
 def scene_file(percentile):
     return FOLDER / f"example_{percentile}.npz"
+
+
+def copernicus_file(percentile):
+    return FOLDER / f"copernicus_b12_{percentile}.npz"
+
+
+def load_copernicus_b12(percentile):
+    """B12 of the scene from the Copernicus Level-1C product, interpolated to 10 m."""
+    return np.load(copernicus_file(percentile))["b12"].astype(float)
 
 
 def load_scene(percentile):

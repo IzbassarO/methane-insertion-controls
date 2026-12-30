@@ -19,8 +19,6 @@ dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
 # Needed only to download images, insert plumes into them and run or train the networks.
 networks = ["marss2l==0.2.14", "torch", "rasterio", "pyproj", "scikit-image", "zarr", "gcsfs", "h5py", "xarray", "netcdf4", "huggingface_hub", "georeader-spaceml", "loguru", "shapely"]
 maps = ["geopandas"]
-# The table-of-contents graphic also needs the program pdfimages (poppler).
-toc = ["pillow"]
 
 [dependency-groups]
 dev = ["pytest"]

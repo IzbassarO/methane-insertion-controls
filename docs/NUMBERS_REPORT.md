@@ -9,17 +9,17 @@ the last printed digit. If it lies exactly between two printed values, it is a r
 
 |  | cells of tables | text, captions, notes |
 | --- | --- | --- |
-| compared with a stored value: equal | 1930 | 680 |
+| compared with a stored value: equal | 1930 | 681 |
 | compared with a stored value: rounding tie | 9 | 0 |
 | compared with a stored value: mismatch | 0 | 0 |
 | number in a row label or fixed text: equal | 261 | - |
-| setting, listed with a note | - | 519 |
+| setting, listed with a note | - | 520 |
 | cited value, listed with its source | - | 36 |
 | cannot be checked from the repository | - | 28 |
 | changed in the article since the list was made | - | 0 |
 | in the article but not in the list | - | 0 |
 | in the list but no longer in the article | - | 0 |
-| all | 2200 | 1263 |
+| all | 2200 | 1265 |
 
 ## Mismatches and rounding ties in tables
 
@@ -121,13 +121,13 @@ None.
 | Article, Metered Releases Fall Far Short of Insertion at 10 m | 61 | 44 | 44 |
 | Article, Figure 3 | 5 | 3 | 3 |
 | Article, The Network Responds to Insertion Texture without Methane | 74 | 62 | 62 |
-| Article, Figure 4 | 8 | 3 | 3 |
+| Article, Figure 4 | 9 | 3 | 3 |
 | Article, Figure 5 | 9 | 4 | 4 |
 | Article, Networks Trained without Simulated Plumes Ignore the Texture, but the Cause Is Open | 51 | 37 | 37 |
 | Article, Figure 6 | 4 | 1 | 1 |
 | Article, Implications for Methane Monitoring | 14 | 7 | 7 |
 | Article, Limitations | 8 | 1 | 1 |
-| Article, Data Availability Statement | 4 | 0 | 0 |
+| Article, Data Availability Statement | 5 | 1 | 1 |
 | Article, Notes | 2 | 0 | 0 |
 | SI, S1.1 Injection experiment | 18 | 13 | 13 |
 | SI, Figure S1 | 1 | 0 | 0 |
@@ -156,7 +156,7 @@ None.
 | SI, S8.3 Texture controls | 37 | 18 | 18 |
 | SI, S8.4 Released versions with and without simulated plumes | 61 | 43 | 43 |
 | SI, Table S10 | 4 | 1 | 1 |
-| SI, Figure S5 | 3 | 0 | 0 |
+| SI, Figure S5 | 4 | 0 | 0 |
 | SI, Figure S7 | 4 | 1 | 1 |
 | SI, S8.5 Replacement of reference images | 54 | 43 | 43 |
 | SI, Table S11 | 3 | 2 | 2 |
@@ -176,7 +176,7 @@ None.
 | SI, S9.4 Plumes inserted at the points of metered releases | 36 | 28 | 28 |
 | SI, Table S17 | 2 | 0 | 0 |
 | SI, S9.5 Training experiment | 106 | 70 | 70 |
-| SI, Table S18 | 10 | 3 | 3 |
+| SI, Table S18 | 9 | 3 | 3 |
 | SI, Table S19 | 15 | 5 | 5 |
 | SI, Table S20 | 3 | 0 | 0 |
 | SI, S9.6 A network from another group (not registered in its final form) | 13 | 8 | 8 |

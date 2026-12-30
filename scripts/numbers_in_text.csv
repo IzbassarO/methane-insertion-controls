@@ -335,6 +335,7 @@ main.tex,The Network Responds to Insertion Texture without Methane,115,1,data/re
 main.tex,The Network Responds to Insertion Texture without Methane,83.5,100,data/results/07_released_versions/later_checks.csv,quantity=farther than 50 km: H1; network=MARS-S2L,value,,result,
 main.tex,The Network Responds to Insertion Texture without Methane,62.6,100,data/results/07_released_versions/later_checks.csv,quantity=farther than 50 km: H2; network=MARS-S2L,value,,result,
 main.tex,The Network Responds to Insertion Texture without Methane,4,100,data/results/01_injection_pathways/recovered_mass.csv,rate_kg_h=1500,"recovered_mass_share, plume_source, pathway",largest_group_loss,result,
+main.tex,Figure 4,10,,,,,,setting,"length in metres (pixel, grid, averaging, margin or height)"
 main.tex,Figure 4,0.6,,,,,,setting,limit of the color scale
 main.tex,Figure 4,0.5,,,,,,setting,threshold of the published network
 main.tex,Figure 4,20,,,,,,setting,"length in metres (pixel, grid, averaging, margin or height)"
@@ -433,6 +434,7 @@ main.tex,Data Availability Statement,4.0,,,,,,setting,version of the license
 main.tex,Data Availability Statement,2024,,,,,,setting,calendar year
 main.tex,Data Availability Statement,2025,,,,,,setting,calendar year
 main.tex,Data Availability Statement,1,,,,,,setting,size of the cells in degrees
+main.tex,Data Availability Statement,302,1,data/results/06_other_sites/shares.csv,places=all; measure=localized; network=MARS-S2L; condition=nothing added,images,,count,
 main.tex,Notes,2019,,,,,,setting,calendar year
 main.tex,Notes,2026,,,,,,setting,calendar year
 supporting_information.tex,S1.1 Injection experiment,200,,,,,,setting,pixels per side of a scene
@@ -867,6 +869,7 @@ supporting_information.tex,Table S10,1.5,,,,,,setting,emission rate or limit of 
 supporting_information.tex,Table S10,0.5,,,,,,setting,threshold of the published network
 supporting_information.tex,Table S10,95,,,,,,setting,level of the intervals
 supporting_information.tex,Figure S5,73,,,,,,not in repository,number of sites that follow the majority outcome; needs the cloud masks of the images
+supporting_information.tex,Figure S5,10,,,,,,setting,"length in metres (pixel, grid, averaging, margin or height)"
 supporting_information.tex,Figure S5,0.5,,,,,,setting,threshold of the published network
 supporting_information.tex,Figure S5,20,,,,,,setting,"length in metres (pixel, grid, averaging, margin or height)"
 supporting_information.tex,Figure S7,76,1,data/results/04_texture_controls/equal_peak_shares.csv,image=nothing added,images,,count,
@@ -1179,7 +1182,6 @@ supporting_information.tex,Table S18,5e-4,,,,,,cited value,released configuratio
 supporting_information.tex,Table S18,1.5e-4,1,data/results/08_training/learning_rate.csv,chosen=True,learning_rate,,setting,
 supporting_information.tex,Table S18,1,,,,,,cited value,released code of the detector
 supporting_information.tex,Table S18,5,,,,,,not in repository,average weight of real plumes in the loss; not stored in a table
-supporting_information.tex,Table S18,1,,,,,,setting,one released weight file
 supporting_information.tex,Table S18,3,1,data/results/08_training/runs.csv,training=10 m insertion,,count,count,
 supporting_information.tex,Table S19,10,,,,,,setting,"length in metres (pixel, grid, averaging, margin or height)"
 supporting_information.tex,Table S19,0.5,,,,,,setting,threshold of the published network

@@ -1,8 +1,9 @@
 {
-  "title": "Code and data: controls without methane for satellite methane plume detectors",
+  "title": "Controls without methane for satellite plume detectors: code, image lists and result tables",
   "upload_type": "software",
   "version": "1.0.0",
-  "description": "<p>Code, image lists and result tables for a study of Sentinel-2 methane plume detectors. The same simulated plumes are inserted into images in four ways, and the detectors are also tested on images that carry the texture of the insertion but no methane.</p><p>The code has the MIT license. Tables derived from the MARS-S2L archive have CC BY-NC-SA 4.0; LICENSE-DATA.md lists the license of each part.</p>",
+  "license": "cc-by-nc-sa-4.0",
+  "description": "<p>Code, image lists and result tables for a study of Sentinel-2 methane plume detectors. The same simulated plumes are inserted into images in four ways, and the detectors are also tested on images that carry the texture of the insertion but no methane.</p><p>This record holds parts with different licenses. The code has the MIT license. Tables derived from the MARS-S2L archive have CC BY-NC-SA 4.0; LICENSE-DATA.md lists the license of each part.</p>",
   "creators": [
     {"name": "Sissenbay, Madina", "affiliation": "Safi Utebayev Atyrau University of Oil and Gas", "orcid": "0009-0009-8160-7472"},
     {"name": "Orynbassar, Izbassar", "affiliation": "School of Information Studies, Syracuse University", "orcid": "0009-0002-4224-3249"},

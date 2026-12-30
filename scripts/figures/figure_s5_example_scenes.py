@@ -1,14 +1,15 @@
 """Figure S5: output of the network in four further scenes.
 
-Reads the prepared scenes work/04_texture_controls/example_{10,30,70,90}.npz, which are not in the
-repository, and the scores in data/results/04_texture_controls/example_scenes.csv. Writes
-work/figures/Figure_S5.pdf and the scores to data/source_data/Figure_S5.csv.
+Reads the prepared scenes example_{10,30,70,90}.npz and the images of B12 from Copernicus,
+copernicus_b12_{10,30,70,90}.npz, in work/04_texture_controls (not in the repository), and the
+scores in data/results/04_texture_controls/example_scenes.csv. Writes work/figures/Figure_S5.pdf and
+the scores to data/source_data/Figure_S5.csv.
 """
 import numpy as np
 import pandas as pd
 
 import style
-from example_scene import PIXELS, load_scene, point_downwind
+from example_scene import PIXELS, load_copernicus_b12, load_scene, point_downwind
 from insertion_controls.names import (
     COMPATIBLE_TEXTURE, INCOMPATIBLE_TEXTURE, INJECTION_10M, SENSOR_CONSISTENT,
     compatible_part_label)
@@ -33,8 +34,8 @@ def shown_window(scene):
     return np.s_[row - HALF_WIDTH:row + HALF_WIDTH, column - HALF_WIDTH:column + HALF_WIDTH]
 
 
-def draw_band(axes, scene, window):
-    band = scene["b12"][window].astype(float)
+def draw_band(axes, percentile, window):
+    band = load_copernicus_b12(percentile)[window]
     axes.imshow(band, cmap="gray", vmin=np.percentile(band, 1), vmax=np.percentile(band, 99),
                 extent=EXTENT_KM)
 
@@ -58,7 +59,7 @@ def draw_outline(axes, mask):
 def draw_scene(row_of_axes, percentile, scores):
     scene = load_scene(percentile)
     window = shown_window(scene)
-    draw_band(row_of_axes[0], scene, window)
+    draw_band(row_of_axes[0], percentile, window)
     for axes, name in zip(row_of_axes[1:], IMAGES):
         score = select_one(scores, quantile=percentile / 100, image=name)
         image = draw_output(axes, scene["output"][name][window], score)

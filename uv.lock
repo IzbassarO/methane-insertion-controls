@@ -1139,9 +1139,6 @@ networks = [
     { name = "xarray" },
     { name = "zarr" },
 ]
-toc = [
-    { name = "pillow" },
-]
 
 [package.dev-dependencies]
 dev = [
@@ -1161,7 +1158,6 @@ requires-dist = [
     { name = "netcdf4", marker = "extra == 'networks'" },
     { name = "numpy" },
     { name = "pandas" },
-    { name = "pillow", marker = "extra == 'toc'" },
     { name = "pyproj", marker = "extra == 'networks'" },
     { name = "rasterio", marker = "extra == 'networks'" },
     { name = "scikit-image", marker = "extra == 'networks'" },
@@ -1171,7 +1167,7 @@ requires-dist = [
     { name = "xarray", marker = "extra == 'networks'" },
     { name = "zarr", marker = "extra == 'networks'" },
 ]
-provides-extras = ["networks", "maps", "toc"]
+provides-extras = ["networks", "maps"]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest" }]
