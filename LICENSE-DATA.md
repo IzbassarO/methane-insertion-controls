@@ -28,5 +28,7 @@ Texts of the licenses: [LICENSES/](LICENSES). The GPL-3.0 text is there because 
 - **Plume fields**: MethaNet (https://doi.org/10.5281/zenodo.22775616), MicroHH (https://doi.org/10.5281/zenodo.25259351),
   WRF-LES (https://doi.org/10.5281/zenodo.18161182), all CC BY 4.0. Only their properties are listed here, not the fields.
 - **Carbon Mapper catalog** (https://data.carbonmapper.org): its rows may not be redistributed and are not in this repository.
-- **Sentinel-2**: contains modified Copernicus Sentinel data 2018-2025. The B12 images of the five example scenes (2024) come directly from Level-1C products.
+- **Sentinel-2**: contains modified Copernicus Sentinel data 2017-2026. Years of the images used, with reference and training images:
+  - from the MARS-S2L archive: 2017-2025 (target images 2018-2024; one reference image is from 2017, some are from 2025);
+  - cut by us from public Level-1C products: 2019-2026 (cataloged overpasses 2019-2026, metered releases 2024-2025, B12 of the five example scenes 2024).
 - **Natural Earth**: public domain.
