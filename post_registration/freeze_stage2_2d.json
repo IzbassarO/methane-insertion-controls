@@ -1,0 +1,16 @@
+{
+ "sealed": "2026-12-26T17:41:29-0500",
+ "scores_of_this_network_at_that_moment": 0,
+ "notes": {
+  "file": "DEVIATIONS.md",
+  "first_bytes": 9184,
+  "sha256": "5362ce69b105fa9225eef6a5148a4d51af17bb658872742a9ea52bc97cdd6543"
+ },
+ "sha256": {
+  "stage2/run_2d.py": "b13953884780be3fc2bbcc647b1b0d3fd88b62b4e6d5174eff7e693546c70bc4",
+  "stage2/run.py": "1e1e8e20c2d4b5066fd881bd4dd7ad2e92b89b37663e62caab6e0a5c02980e77",
+  "cache/ch4unet/ch4_unet.py": "2b835fbd6a3ef4df3d485aaf811954761c4e74273d441cf81873c0ce49c47986",
+  "cache/ch4unet/README.md": "24645e846d3138a6248f2b46a50c885b3bb1e9e58020dec8b64f122e778cf148",
+  "cache/ch4unet/model.pth": "86a01ddb196f1f95ebdba4495b28acca9527b03a55ceb7509fc36136a451010e"
+ }
+}

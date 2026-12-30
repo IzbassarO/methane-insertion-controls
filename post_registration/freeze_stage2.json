@@ -1,0 +1,18 @@
+{
+ "sealed": "2026-12-26T16:27:05-0500",
+ "new_scores_at_that_moment": 0,
+ "registration": "https://osf.io/xbmj2",
+ "sha256": {
+  "stage2/run.py": "1e1e8e20c2d4b5066fd881bd4dd7ad2e92b89b37663e62caab6e0a5c02980e77",
+  "stage2/analyse.py": "8eb8f3c590de387df4df587630a563a87513827f6a4187bb5c600bf99c5a8d06",
+  "stage2/CHOICES.md": "97c70014f419d92e687cb1c137fd9de082b1c0f8d4a291d694178cbf151f4715",
+  "stage2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "PROTOCOL_v2.md": "d16f6565028792ddb89de5f96fc80566a3074e1998b5c1b0e65411a92a56b34e",
+  "freeze_v2.json": "7bd43b8146edb7eb265237c566e98deeb60f67a6c9e04c4bfeb168d0b9064cf0",
+  "REGISTRATION.md": "f68b5e6e3648eacc1d9d8698f1339b376d692e3e4fcab540b8619192058d8670",
+  "results/stage2/b_archive.csv": "254bcbe0e1509bc148c510321f86bd0687d370eda440a16c079d9e5a800488a6",
+  "results/stage2/b_scenes.csv": "9def6cf0b0446dfa6cb35669f57e8a8900f56439a3bb73217ae93d4b987eb325",
+  "results/stage2/c_images.csv": "4865c38b54c25f0dfdae1bbe2527b562900f97a6f3cf3c57b3dce688a3c4346f",
+  "prepared images of 2B": "dee0ae9edef6024a13af6f2b0925fca54c5bc1bd69a581ac8a5226ccf24cb2f1"
+ }
+}

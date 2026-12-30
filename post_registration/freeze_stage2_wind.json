@@ -1,0 +1,8 @@
+{
+ "sealed": "2026-12-26T17:03:09-0500",
+ "scores_of_2B_known": true,
+ "scores_with_catalog_wind_known": false,
+ "sha256": {
+  "stage2/wind.py": "6392cf6c6a11ca105539c60c5d2e450f864a7622ee1e10f8be8fd0e99b0db01d"
+ }
+}
