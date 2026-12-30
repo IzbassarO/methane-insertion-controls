@@ -1,0 +1,53 @@
+target,file,compared_with_stored
+task5a.past,task5a/results/past_contrasts.csv,identical
+task5a.robustness,task5a/results/robust_groups.csv,identical
+task5a.robustness,task5a/results/robust_availability.csv,identical
+task5a.robustness,task5a/results/robust_leave_out.csv,identical
+task5a.misses,task5a/results/miss_moves.csv,identical
+task5a.misses,task5a/results/miss_identity.csv,identical
+task5a.misses,task5a/results/miss_rate.csv,identical
+task5a.misses,task5a/results/miss_price.csv,identical
+task5a.misses,task5a/results/miss_luck.csv,identical
+task5a.misses,task5a/results/miss_size.csv,identical
+task5a.physics closure,task5a/results/transmittance.csv,identical
+task5a.physics closure,task5a/results/closure.csv,identical
+task5a.physics releases,task5a/results/release_amplitude_events.csv,identical
+task5a.physics releases,task5a/results/release_amplitude.csv,identical
+task5a.physics amplitude,task5a/results/release_amplitude.csv,identical
+task5a.gap,task5a/results/gap_conclusion.csv,identical
+task5a.gap,task5a/results/gap_rate.csv,identical
+task5a.gap,task5a/results/gap_variants.csv,identical
+task5a.gap,task5a/results/gap_steps.csv,identical
+task5a.gap,task5a/results/gap_share.csv,identical
+task5a.power,task5a/results/power.csv,identical
+task5a.confirm analyse dev,task5a/results/verdict_dev.csv,identical
+task5a.confirm analyse dev,task5a/results/confirm_dev.csv,identical
+task5a.confirm analyse new,task5a/results/confirm_new.csv,identical
+task5a.confirm analyse new,task5a/results/verdict_new.csv,identical
+task5a.real analyse,task5a/results/real_results.csv,identical
+task5a.real analyse,task5a/results/real_verdict.csv,identical
+task5a.posthoc,task5a/results/posthoc_h1.csv,identical
+task5a.posthoc,task5a/results/posthoc_plan.csv,identical
+task5a.real_signal,task5a/cache/real_signal_scenes.csv,identical
+task5a.real_signal,task5a/results/real_signal.csv,identical
+task5a.real_signal summary,task5a/results/real_signal.csv,identical
+task5a.practice,task5a/results/practice_ppv.csv,identical
+task5a.practice,task5a/results/practice_repeat.csv,identical
+task5a.real_posthoc,task5a/results/published_curve.csv,identical
+task5a.real_posthoc,task5a/results/real_active.csv,identical
+task5a.real_posthoc,task5a/results/real_strong.csv,identical
+task5a.audit,task5a/results/audit_sample_size.csv,identical
+task5a.audit,task5a/results/audit_casa_grande_2022.csv,identical
+task5a.audit,task5a/results/audit_sources.csv,identical
+task5a.figures,task5a/figures/fig6_real_plumes.pdf,identical
+task5a.figures,task5a/figures/fig6_real_plumes.png,identical
+task5a.figures,task5a/figures/fig3_stable_misses.pdf,identical
+task5a.figures,task5a/figures/fig3_stable_misses.png,identical
+task5a.figures,task5a/figures/fig4_robustness.png,identical
+task5a.figures,task5a/figures/fig4_robustness.pdf,identical
+task5a.figures,task5a/figures/fig2_insertion.png,identical
+task5a.figures,task5a/figures/fig2_insertion.pdf,identical
+task5a.figures,task5a/figures/fig1_untouched_sites.png,identical
+task5a.figures,task5a/figures/fig5_practice.png,identical
+task5a.figures,task5a/figures/fig5_practice.pdf,identical
+task5a.figures,task5a/figures/fig1_untouched_sites.pdf,identical

@@ -1,0 +1,42 @@
+target,file,compared_with_stored
+task7a.absorption,task7a/results/absorption_package_ratio.csv,identical
+task7a.absorption,task7a/results/absorption_doubling.csv,identical
+task7a.absorption,task7a/results/absorption_lut.npz,identical
+task7a.fields,task7a/cache/fields.npz,identical
+task7a.fields,task7a/results/fields.csv,identical
+task7a.physics,task7a/results/l1c_resampling.csv,identical
+task7a.physics,task7a/results/old_against_new_code.csv,identical
+task7a.physics,task7a/results/closure.csv,identical
+task7a.experiment design,task7a/results/design.csv.gz,identical
+task7a.analysis,task7a/results/scores.csv.gz,identical
+task7a.analysis,task7a/results/zero_dose.csv,identical
+task7a.analysis,task7a/results/left_out.csv,identical
+task7a.analysis,task7a/results/response.csv,identical
+task7a.analysis,task7a/results/verdicts.csv,identical
+task7a.analysis,task7a/results/contrasts.csv,identical
+task7a.analysis,task7a/results/decision.json,identical
+task7a.analysis,task7a/results/generators.csv,identical
+task7a.lattice analyse,task7a/results/posthoc_lattice.csv,identical
+task7a/verify/recompute.py,task7a/verify/detection.csv,identical
+task7a/verify/recompute.py,task7a/verify/recomputed.csv,identical
+task7a/verify/compare.py,task7a/verify/compared.csv,identical
+task7a/verify/compare.py,task7a/verify/detection.csv,identical
+task7a/verify/compare.py,task7a/verify/recomputed.csv,identical
+task7a/verify/artefact/verify.py,task7a/verify/artefact/network_runs.json,no stored file
+task7a/verify/artefact/generalise.py,task7a/verify/artefact/network_runs.json,no stored file
+task7a/verify/artefact/mechanism.py 76,task7a/verify/artefact/network_runs.json,no stored file
+task7a/verify/artefact/training_like.py,task7a/verify/artefact/training_like.csv,identical
+task7a.figures,task7a/figures/fig1_forward_model.pdf,identical
+task7a.figures,task7a/figures/fig1_forward_model.png,identical
+task7a.figures,task7a/figures/fig7_lattice.png,identical
+task7a.figures,task7a/figures/fig7_lattice.pdf,identical
+task7a.figures,task7a/figures/fig4_wind.pdf,identical
+task7a.figures,task7a/figures/fig4_wind.png,identical
+task7a.figures,task7a/figures/fig5_rate_and_assumptions.pdf,identical
+task7a.figures,task7a/figures/fig6_subsets.png,identical
+task7a.figures,task7a/figures/fig3_primary.png,identical
+task7a.figures,task7a/figures/fig6_subsets.pdf,identical
+task7a.figures,task7a/figures/fig3_primary.pdf,identical
+task7a.figures,task7a/figures/fig5_rate_and_assumptions.png,identical
+task7a.figures,task7a/figures/fig2_absorption.pdf,identical
+task7a.figures,task7a/figures/fig2_absorption.png,identical

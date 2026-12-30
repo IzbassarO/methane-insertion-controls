@@ -1,0 +1,136 @@
+what,findings,recomputed,difference,tolerance,unit,ok
+"release class no release, dates",49,49.0,0.0,0.0,count,True
+"release class no release, estimate",3.4,3.393,-0.007,0.2,points,True
+"release class no release, low",1.0,1.037,0.037,1.0,points,True
+"release class no release, high",6.4,6.39,-0.01,1.0,points,True
+"release class 0.07-0.46, dates",23,23.0,0.0,0.0,count,True
+"release class 0.07-0.46, estimate",5.5,5.538,0.038,0.2,points,True
+"release class 0.07-0.46, low",0.8,0.776,-0.024,1.0,points,True
+"release class 0.07-0.46, high",12.2,12.198,-0.002,1.0,points,True
+"release class 0.54-0.99, dates",39,39.0,0.0,0.0,count,True
+"release class 0.54-0.99, estimate",17.3,17.257,-0.043,0.2,points,True
+"release class 0.54-0.99, low",8.8,8.781,-0.019,1.0,points,True
+"release class 0.54-0.99, high",26.9,26.872,-0.028,1.0,points,True
+"release class 1.00-1.68, dates",15,15.0,0.0,0.0,count,True
+"release class 1.00-1.68, estimate",19.3,19.286,-0.014,0.2,points,True
+"release class 1.00-1.68, low",7.1,7.089,-0.011,1.0,points,True
+"release class 1.00-1.68, high",33.9,33.889,-0.011,1.0,points,True
+"release class 3.5-7.2, dates",3,3.0,0.0,0.0,count,True
+"release class 3.5-7.2, estimate",100,100.0,0.0,0.2,points,True
+"release class 3.5-7.2, low",100,100.0,0.0,1.0,points,True
+"release class 3.5-7.2, high",100,100.0,0.0,1.0,points,True
+median rate of the 15 dates,1.09,1.095,0.005,0.006,t/h,True
+"10 m predicted, estimate",94.0,94.049,0.049,0.2,points,True
+"10 m predicted, low",90.5,90.512,0.012,1.0,points,True
+"10 m predicted, high",97.4,97.384,-0.016,1.0,points,True
+"10 m minus observed, estimate",74.8,74.763,-0.037,0.2,points,True
+"10 m minus observed, low",60.2,60.168,-0.032,1.0,points,True
+"10 m minus observed, high",87.9,87.894,-0.006,1.0,points,True
+"sensor-consistent predicted, estimate",32.0,32.035,0.035,0.2,points,True
+"sensor-consistent predicted, low",22.7,22.692,-0.008,1.0,points,True
+"sensor-consistent predicted, high",43.7,43.695,-0.005,1.0,points,True
+"sensor-consistent minus observed, estimate",12.7,12.749,0.049,0.2,points,True
+"sensor-consistent minus observed, low",-3.4,-3.374,0.026,1.0,points,True
+"sensor-consistent minus observed, high",29.5,29.485,-0.015,1.0,points,True
+"check any alert, past references, A10",70.8,70.815,0.015,0.2,points,True
+"check any alert, past references, C20psf",12.2,12.171,-0.029,0.2,points,True
+"check localized, Casa Grande only, past references, A10",78.5,78.466,-0.034,0.2,points,True
+"check localized, Casa Grande only, past references, C20psf",15.1,15.11,0.01,0.2,points,True
+"check localized, any references, A10",70.4,70.372,-0.028,0.2,points,True
+"check localized, any references, C20psf",8.4,8.358,-0.042,0.2,points,True
+"check localized, Casa Grande only, past references, C20psf, low",0.8,0.795,-0.005,1.0,points,True
+"check localized, Casa Grande only, past references, C20psf, high",31.2,31.19,-0.01,1.0,points,True
+"check localized, any references, C20psf, low",-11.4,-11.376,0.024,1.0,points,True
+"check localized, any references, C20psf, high",27.6,27.64,0.04,1.0,points,True
+Casa Grande dates among the 15,13,13.0,0.0,0.0,count,True
+release dates,80,80.0,0.0,0.0,count,True
+release dates at Casa Grande,71,71.0,0.0,0.0,count,True
+lowest wind of the 15 dates,0.5,0.494,-0.006,0.06,m/s,True
+highest wind of the 15 dates,3.9,3.899,-0.001,0.06,m/s,True
+"curve A10 90%, rate_t_h",0.87,0.867,-0.003,0.02,t/h,True
+"curve A10 90%, low",0.51,0.515,0.005,0.02,t/h,True
+"curve A10 90%, high",1.11,1.113,0.003,0.02,t/h,True
+"curve C20psf 50%, rate_t_h",1.77,1.767,-0.003,0.02,t/h,True
+"curve C20psf 50%, low",1.37,1.37,0.0,0.02,t/h,True
+"curve C20psf 50%, high",2.2,2.198,-0.002,0.02,t/h,True
+"curve C20psf 90%, rate_t_h",5.8,5.779,-0.021,0.1,t/h,True
+"curve C20psf 90%, low",4.7,4.687,-0.013,0.1,t/h,True
+"curve C20psf 90%, high",8.2,8.151,-0.049,0.1,t/h,True
+curve A10 50% below 1 t/h,<1,0.294,,,t/h,True
+"equal peak, 10 m lowered",78.9,78.947,0.047,0.2,points,True
+"equal peak, sensor-consistent",42.1,42.105,0.005,0.2,points,True
+"no methane, 76 sites",3.9,3.947,0.047,0.2,points,True
+"A, peak of C - C, estimate",36.8,36.842,0.042,0.2,points,True
+"A, peak of C - C, low",24.6,24.59,-0.01,1.0,points,True
+"A, peak of C - C, high",46.2,46.154,-0.046,1.0,points,True
+"A - C, peak of A, estimate",23.7,23.684,-0.016,0.2,points,True
+"A - C, peak of A, low",14.7,14.706,0.006,1.0,points,True
+"A - C, peak of A, high",40.0,40.0,0.0,1.0,points,True
+"A - PA, peak of A, estimate",39.5,39.474,-0.026,0.2,points,True
+"A - PA, peak of A, low",22.5,22.535,0.035,1.0,points,True
+"A - PA, peak of A, high",52.1,52.083,-0.017,1.0,points,True
+"rest of 10 m response alone, estimate",27.6,27.632,0.032,0.2,points,True
+"rest of 10 m response alone, low",16.4,16.393,-0.007,1.0,points,True
+"rest of 10 m response alone, high",44.2,44.231,0.031,1.0,points,True
+"outside the grid, A",26.6,26.593,-0.007,0.2,points,True
+"outside the grid, D",6.0,5.967,-0.033,0.2,points,True
+"outside the grid, training code: not turned, package smoothing",5.5,5.544,0.044,0.2,points,True
+"outside the grid, training code: turned 35 deg, package smoothing",5.6,5.579,-0.021,0.2,points,True
+"outside the grid, B",2.1,2.089,-0.011,0.2,points,True
+"outside the grid, C",2.3,2.347,0.047,0.2,points,True
+clear passes,1,1.0,0.0,0.0,count,True
+clear passes,3,3.0,0.0,0.0,count,True
+clear passes,6,6.0,0.0,0.0,count,True
+"figure 4a, 0.07-0.46, estimate",5.53830434782608,5.538,0.0,0.2,points,True
+"figure 4a, 0.07-0.46, low",0.77639130434782,0.776,0.0,1.0,points,True
+"figure 4a, 0.07-0.46, high",12.19808695652173,12.198,0.0,1.0,points,True
+"figure 4a, 0.54-0.99, estimate",17.25679487179487,17.257,0.0,0.2,points,True
+"figure 4a, 0.54-0.99, low",8.78097435897436,8.781,0.0,1.0,points,True
+"figure 4a, 0.54-0.99, high",26.87245897435895,26.872,0.0,1.0,points,True
+"figure 4a, 1.00-1.68, estimate",19.285800000000002,19.286,0.0,0.2,points,True
+"figure 4a, 1.00-1.68, low",7.08934,7.089,0.0,1.0,points,True
+"figure 4a, 1.00-1.68, high",33.889066666666665,33.889,0.0,1.0,points,True
+"figure 4a, 3.5-7.2, estimate",100.0,100.0,0.0,0.2,points,True
+"figure 4a, 3.5-7.2, low",100.0,100.0,0.0,1.0,points,True
+"figure 4a, 3.5-7.2, high",100.0,100.0,0.0,1.0,points,True
+"figure 4a, no release, estimate",3.3932653061224403,3.393,0.0,0.2,points,True
+"figure 4a, no release, low",1.03661224489795,1.037,0.0,1.0,points,True
+"figure 4a, no release, high",6.38969387755102,6.39,0.0,1.0,points,True
+"figure 4b, 10 m injection, expected, estimate",94.04925349019769,94.049,-0.0,0.2,points,True
+"figure 4b, 10 m injection, expected, low",90.51154343966165,90.512,0.0,1.0,points,True
+"figure 4b, 10 m injection, expected, high",97.3836642156482,97.384,0.0,1.0,points,True
+"figure 4b, Sensor-consistent, expected, estimate",32.03522255593488,32.035,0.0,0.2,points,True
+"figure 4b, Sensor-consistent, expected, low",22.692300614515222,22.692,0.0,1.0,points,True
+"figure 4b, Sensor-consistent, expected, high",43.69519012551431,43.695,0.0,1.0,points,True
+"figure S6a, 10 m injection, estimate",96.05263157894736,96.053,0.0,0.2,points,True
+"figure S6a, 10 m injection, low",89.47368421052632,89.474,0.0,1.0,points,True
+"figure S6a, 10 m injection, high",100.0,100.0,0.0,1.0,points,True
+"figure S6a, its grid-compatible part, peak raised to 10 m injection, estimate",56.57894736842105,56.579,0.0,0.2,points,True
+"figure S6a, its grid-compatible part, peak raised to 10 m injection, low",43.47826086956521,43.478,0.0,1.0,points,True
+"figure S6a, its grid-compatible part, peak raised to 10 m injection, high",73.13432835820896,73.134,0.0,1.0,points,True
+"figure S6a, sensor-consistent, peak raised to 10 m injection, estimate",72.36842105263158,72.368,0.0,0.2,points,True
+"figure S6a, sensor-consistent, peak raised to 10 m injection, low",53.70370370370371,53.704,0.0,1.0,points,True
+"figure S6a, sensor-consistent, peak raised to 10 m injection, high",82.35294117647058,82.353,0.0,1.0,points,True
+"figure S6a, 10 m injection, peak lowered to sensor-consistent, estimate",78.94736842105263,78.947,0.0,0.2,points,True
+"figure S6a, 10 m injection, peak lowered to sensor-consistent, low",65.3061224489796,65.306,0.0,1.0,points,True
+"figure S6a, 10 m injection, peak lowered to sensor-consistent, high",88.46153846153845,88.462,0.0,1.0,points,True
+"figure S6a, sensor-consistent, estimate",42.105263157894726,42.105,0.0,0.2,points,True
+"figure S6a, sensor-consistent, low",29.411764705882348,29.412,0.0,1.0,points,True
+"figure S6a, sensor-consistent, high",56.16438356164384,56.164,0.0,1.0,points,True
+"figure S6a, incompatible part of 10 m injection, estimate",92.10526315789473,92.105,0.0,0.2,points,True
+"figure S6a, incompatible part of 10 m injection, low",87.3015873015873,87.302,0.0,1.0,points,True
+"figure S6a, incompatible part of 10 m injection, high",98.27586206896552,98.276,-0.0,1.0,points,True
+"figure S6a, incompatible part of 10 m response, estimate",27.631578947368418,27.632,0.0,0.2,points,True
+"figure S6a, incompatible part of 10 m response, low",16.39344262295081,16.393,0.0,1.0,points,True
+"figure S6a, incompatible part of 10 m response, high",44.230769230769226,44.231,0.0,1.0,points,True
+"figure S6a, nothing added, estimate",3.94736842105263,3.947,0.0,0.2,points,True
+"figure S6a, nothing added, low",0.0,0.0,0.0,1.0,points,True
+"figure S6a, nothing added, high",8.75,8.75,0.0,1.0,points,True
+"figure 4a, largest rate mismatch",0,0.0,0.0,0.001,t/h,True
+"figure 4a, mean over dates",17.371037500000003,17.371,0.0,0.2,points,True
+"figure S6b, A",26.593240857706725,26.593,0.0,0.2,points,True
+"figure S6b, B",2.089033437314585,2.089,0.0,0.2,points,True
+"figure S6b, C",2.346555878630844,2.347,0.0,0.2,points,True
+"figure S6b, D",5.967118046374781,5.967,0.0,0.2,points,True
+"figure S6b, training code: not turned, package smoothing",5.543873566898815,5.544,0.0,0.2,points,True
+"figure S6b, training code: turned 35 deg, package smoothing",5.578982400730291,5.579,0.0,0.2,points,True

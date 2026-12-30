@@ -1,0 +1,4 @@
+module,passed,float32_matrix_vector,of_faulty_size,nan_created,products
+task10.decide,True,0,0,0,13
+task10.variants,True,0,0,0,26640
+task10.pair,True,0,0,0,21836

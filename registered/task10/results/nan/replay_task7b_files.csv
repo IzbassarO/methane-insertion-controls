@@ -1,0 +1,54 @@
+target,file,compared_with_stored
+task7b/statistics7.py TAB,task7b/results/sweep_A.csv,identical
+task7b/statistics7.py TAB,task7b/results/sweep_T.csv,identical
+task7b/statistics7.py TAB,task7b/results/sweep_B.csv,identical
+task7b/statistics7.py TAB,task7b/results/decisions.csv,identical
+task7b/statistics7.py TAB,task7b/results/effects_A.csv,identical
+task7b/statistics7.py TAB,task7b/results/effects_T.csv,identical
+task7b/statistics7.py TAB,task7b/results/effects_B.csv,identical
+task7b/statistics7.py TAB,task7b/results/threshold_uncertainty.json,identical
+task7b/statistics7.py TAB,task7b/results/tests_A.csv,identical
+task7b/statistics7.py TAB,task7b/results/tests_T.csv,identical
+task7b/statistics7.py X,task7b/results/effects_X.csv,identical
+task7b/statistics7.py X,task7b/results/X_sample.json,identical
+task7b/statistics7.py X,task7b/results/threshold_uncertainty.json,identical
+task7b/statistics7.py X,task7b/results/sweep_X.csv,identical
+task7b/operations.py TAB,task7b/results/control_contrast_T.csv,identical
+task7b/operations.py TAB,task7b/results/control_contrast_B.csv,identical
+task7b/operations.py TAB,task7b/results/control_contrast_A.csv,identical
+task7b/operations.py TAB,task7b/results/availability_B.csv,identical
+task7b/operations.py TAB,task7b/results/availability_T.csv,identical
+task7b/operations.py TAB,task7b/results/availability_A.csv,identical
+task7b/operations.py TAB,task7b/results/operations_B.csv,identical
+task7b/operations.py TAB,task7b/results/operations_T.csv,identical
+task7b/operations.py TAB,task7b/results/operations_A.csv,identical
+task7b/operations.py TAB,task7b/results/strata_B.csv,identical
+task7b/operations.py TAB,task7b/results/threshold_uncertainty.json,identical
+task7b/operations.py X,task7b/results/strata_X.csv,identical
+task7b/tests/verify_independent.py TAB,task7b/results/independent_TAB.csv,identical
+task7b/tests/verify_independent.py X,task7b/results/independent_X.csv,identical
+task7b/diagnose.py,task7b/results/map_diagnostics.csv,identical
+task7b/rangecheck.py,task7b/results/range_check.csv,identical
+task7b/referral.py,task7b/results/referral_cost.csv,identical
+task7b/fieldcheck.py BX,task7b/results/ten_selection.csv,identical
+task7b/fieldcheck.py BX,task7b/results/ten_turnover.csv,identical
+task7b/fieldcheck.py BX,task7b/results/field_agreement.csv,identical
+task7b/fieldcheck.py BX,task7b/results/ten_qc.json,identical
+task7b/joint.py TABX,task7b/results/joint_T.csv,identical
+task7b/joint.py TABX,task7b/results/joint_B.csv,identical
+task7b/joint.py TABX,task7b/results/joint_A.csv,identical
+task7b/joint.py TABX,task7b/results/joint_X.csv,identical
+task7b/calibration_sets.py,task7b/results/calibration_tens.npz,identical
+task7b/calibration_sets.py,task7b/results/calibration_sets.csv,identical
+task7b/figures.py,task7b/work/04_stability.png,identical
+task7b/figures.py,task7b/work/01_disagreement.png,identical
+task7b/figures.py,task7b/work/02_localization.png,identical
+task7b/figures.py,task7b/work/03_operations.png,identical
+task7b/figures.py,task7b/figures/04_stability.pdf,identical
+task7b/figures.py,task7b/figures/04_stability.png,identical
+task7b/figures.py,task7b/figures/01_disagreement.png,identical
+task7b/figures.py,task7b/figures/01_disagreement.pdf,identical
+task7b/figures.py,task7b/figures/02_localization.png,identical
+task7b/figures.py,task7b/figures/02_localization.pdf,identical
+task7b/figures.py,task7b/figures/03_operations.png,identical
+task7b/figures.py,task7b/figures/03_operations.pdf,identical

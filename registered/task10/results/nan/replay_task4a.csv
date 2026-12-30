@@ -1,0 +1,9 @@
+target,finished,stopped_at_network,seconds,float32_matrix_vector,of_faulty_size,float64_matrix_vector,float32_matrix_matrix,float64_matrix_matrix,nan_created,nan_came_in,files_written,identical,largest_difference,last_line
+task4a.analysis dev,True,False,70,0,0,149403,0,605,0,0,5,5,0.0,
+task4a.analysis test,True,False,153,0,0,151623,0,640,0,0,5,5,0.0,
+task4a.power,True,False,8,0,0,2877,0,176,0,0,2,2,0.0,
+task4a.verify test,False,True,8,0,0,409,0,133,0,0,0,0,,RuntimeError: BLOCKED: the replay may not use the network
+task4a.verify test packed,True,False,16,0,0,9,0,4,0,0,0,0,,
+task4a.releases,False,True,14,0,0,409,0,61,0,0,0,0,,RuntimeError: BLOCKED: the replay may not use the network
+task4a.releases local,True,False,10,0,0,9,0,4,0,0,2,2,0.0,
+task4a.figures test,True,False,8,0,0,409,0,8848,0,0,10,10,0.0,

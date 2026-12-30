@@ -1,0 +1,7 @@
+what,images,seconds_per_image,seconds_per_step,last_steps,mps_gb,steps_timed,peak_rss_gb
+"data preparation N, one process",60,0.008,,,,,0.8324
+"data preparation D10, one process",60,0.0086,,,,,0.8324
+"data preparation C20, one process",60,0.0112,,,,,0.8324
+training step,8,0.0496,0.3965,0.3964,3.5202,40.0,0.8324
+training step,16,0.0541,0.8648,0.8633,6.7079,250.0,0.8324
+training step,24,0.0575,1.3798,1.3804,9.8914,40.0,0.8324

@@ -1,0 +1,11 @@
+call,runs,runs_with_nan,finite_but_wrong
+numpy A @ x,30,30,0
+"numpy A @ X, two columns",30,0,0
+numpy np.dot,30,0,0
+numpy np.einsum,30,0,0
+"numpy A @ x, float64",30,0,0
+torch CPU A @ x,30,30,0
+"torch CPU mm, one column",30,30,0
+"torch CPU mm, two columns",30,0,0
+"scipy lstsq, float32",30,0,24
+"scipy lstsq, float64",30,0,0

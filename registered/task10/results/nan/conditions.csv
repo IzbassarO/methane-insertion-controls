@@ -1,0 +1,1873 @@
+type,rows,columns,product,memory_before,not_finite,wrong_but_finite,of
+float32,2,2,"A @ x, rows contiguous",NaN,0,0,2
+float32,2,2,"A @ x, rows contiguous",inf,0,0,2
+float32,2,2,"A @ x, rows contiguous",1e30,0,0,2
+float32,2,2,"A @ x, rows contiguous",0,0,0,2
+float32,2,2,"A @ x, columns contiguous",NaN,0,0,2
+float32,2,2,"A @ x, columns contiguous",inf,0,0,2
+float32,2,2,"A @ x, columns contiguous",1e30,0,0,2
+float32,2,2,"A @ x, columns contiguous",0,0,0,2
+float32,2,2,A.T @ y,NaN,0,0,2
+float32,2,2,A.T @ y,inf,0,0,2
+float32,2,2,A.T @ y,1e30,0,0,2
+float32,2,2,A.T @ y,0,0,0,2
+float32,2,2,y @ A,NaN,0,0,2
+float32,2,2,y @ A,inf,0,0,2
+float32,2,2,y @ A,1e30,0,0,2
+float32,2,2,y @ A,0,0,0,2
+float32,2,2,"A @ x, A strided (no BLAS)",NaN,0,0,2
+float32,2,2,"A @ x, A strided (no BLAS)",inf,0,0,2
+float32,2,2,"A @ x, A strided (no BLAS)",1e30,0,0,2
+float32,2,2,"A @ x, A strided (no BLAS)",0,0,0,2
+float32,2,2,"A @ x, x strided",NaN,0,0,2
+float32,2,2,"A @ x, x strided",inf,0,0,2
+float32,2,2,"A @ x, x strided",1e30,0,0,2
+float32,2,2,"A @ x, x strided",0,0,0,2
+float32,2,2,A @ B,NaN,0,0,12
+float32,2,2,A @ B,inf,0,0,12
+float32,2,2,A @ B,1e30,0,0,12
+float32,2,2,A @ B,0,0,0,12
+float32,2,2,A @ A.T,NaN,0,0,4
+float32,2,2,A @ A.T,inf,0,0,4
+float32,2,2,A @ A.T,1e30,0,0,4
+float32,2,2,A @ A.T,0,0,0,4
+float32,2,2,A @ one column,NaN,0,0,2
+float32,2,2,A @ one column,inf,0,0,2
+float32,2,2,A @ one column,1e30,0,0,2
+float32,2,2,A @ one column,0,0,0,2
+float32,2,2,one row @ B,NaN,0,0,6
+float32,2,2,one row @ B,inf,0,0,6
+float32,2,2,one row @ B,1e30,0,0,6
+float32,2,2,one row @ B,0,0,0,6
+float32,2,2,stack of matrices @ B,NaN,0,0,24
+float32,2,2,stack of matrices @ B,inf,0,0,24
+float32,2,2,stack of matrices @ B,1e30,0,0,24
+float32,2,2,stack of matrices @ B,0,0,0,24
+float32,2,2,x . x,NaN,0,0,1
+float32,2,2,x . x,inf,0,0,1
+float32,2,2,x . x,1e30,0,0,1
+float32,2,2,x . x,0,0,0,1
+float32,4,4,"A @ x, rows contiguous",NaN,0,0,4
+float32,4,4,"A @ x, rows contiguous",inf,0,0,4
+float32,4,4,"A @ x, rows contiguous",1e30,0,0,4
+float32,4,4,"A @ x, rows contiguous",0,0,0,4
+float32,4,4,"A @ x, columns contiguous",NaN,0,0,4
+float32,4,4,"A @ x, columns contiguous",inf,0,0,4
+float32,4,4,"A @ x, columns contiguous",1e30,0,0,4
+float32,4,4,"A @ x, columns contiguous",0,0,0,4
+float32,4,4,A.T @ y,NaN,0,0,4
+float32,4,4,A.T @ y,inf,0,0,4
+float32,4,4,A.T @ y,1e30,0,0,4
+float32,4,4,A.T @ y,0,0,0,4
+float32,4,4,y @ A,NaN,0,0,4
+float32,4,4,y @ A,inf,0,0,4
+float32,4,4,y @ A,1e30,0,0,4
+float32,4,4,y @ A,0,0,0,4
+float32,4,4,"A @ x, A strided (no BLAS)",NaN,0,0,4
+float32,4,4,"A @ x, A strided (no BLAS)",inf,0,0,4
+float32,4,4,"A @ x, A strided (no BLAS)",1e30,0,0,4
+float32,4,4,"A @ x, A strided (no BLAS)",0,0,0,4
+float32,4,4,"A @ x, x strided",NaN,0,0,4
+float32,4,4,"A @ x, x strided",inf,0,0,4
+float32,4,4,"A @ x, x strided",1e30,0,0,4
+float32,4,4,"A @ x, x strided",0,0,0,4
+float32,4,4,A @ B,NaN,0,0,24
+float32,4,4,A @ B,inf,0,0,24
+float32,4,4,A @ B,1e30,0,0,24
+float32,4,4,A @ B,0,0,0,24
+float32,4,4,A @ A.T,NaN,0,0,16
+float32,4,4,A @ A.T,inf,0,0,16
+float32,4,4,A @ A.T,1e30,0,0,16
+float32,4,4,A @ A.T,0,0,0,16
+float32,4,4,A @ one column,NaN,0,0,4
+float32,4,4,A @ one column,inf,0,0,4
+float32,4,4,A @ one column,1e30,0,0,4
+float32,4,4,A @ one column,0,0,0,4
+float32,4,4,one row @ B,NaN,0,0,6
+float32,4,4,one row @ B,inf,0,0,6
+float32,4,4,one row @ B,1e30,0,0,6
+float32,4,4,one row @ B,0,0,0,6
+float32,4,4,stack of matrices @ B,NaN,0,0,48
+float32,4,4,stack of matrices @ B,inf,0,0,48
+float32,4,4,stack of matrices @ B,1e30,0,0,48
+float32,4,4,stack of matrices @ B,0,0,0,48
+float32,4,4,x . x,NaN,0,0,1
+float32,4,4,x . x,inf,0,0,1
+float32,4,4,x . x,1e30,0,0,1
+float32,4,4,x . x,0,0,0,1
+float32,8,8,"A @ x, rows contiguous",NaN,0,0,8
+float32,8,8,"A @ x, rows contiguous",inf,0,0,8
+float32,8,8,"A @ x, rows contiguous",1e30,0,0,8
+float32,8,8,"A @ x, rows contiguous",0,0,0,8
+float32,8,8,"A @ x, columns contiguous",NaN,0,0,8
+float32,8,8,"A @ x, columns contiguous",inf,0,0,8
+float32,8,8,"A @ x, columns contiguous",1e30,0,0,8
+float32,8,8,"A @ x, columns contiguous",0,0,0,8
+float32,8,8,A.T @ y,NaN,0,0,8
+float32,8,8,A.T @ y,inf,0,0,8
+float32,8,8,A.T @ y,1e30,0,0,8
+float32,8,8,A.T @ y,0,0,0,8
+float32,8,8,y @ A,NaN,0,0,8
+float32,8,8,y @ A,inf,0,0,8
+float32,8,8,y @ A,1e30,0,0,8
+float32,8,8,y @ A,0,0,0,8
+float32,8,8,"A @ x, A strided (no BLAS)",NaN,0,0,8
+float32,8,8,"A @ x, A strided (no BLAS)",inf,0,0,8
+float32,8,8,"A @ x, A strided (no BLAS)",1e30,0,0,8
+float32,8,8,"A @ x, A strided (no BLAS)",0,0,0,8
+float32,8,8,"A @ x, x strided",NaN,0,0,8
+float32,8,8,"A @ x, x strided",inf,0,0,8
+float32,8,8,"A @ x, x strided",1e30,0,0,8
+float32,8,8,"A @ x, x strided",0,0,0,8
+float32,8,8,A @ B,NaN,0,0,48
+float32,8,8,A @ B,inf,0,0,48
+float32,8,8,A @ B,1e30,0,0,48
+float32,8,8,A @ B,0,0,0,48
+float32,8,8,A @ A.T,NaN,0,0,64
+float32,8,8,A @ A.T,inf,0,0,64
+float32,8,8,A @ A.T,1e30,0,0,64
+float32,8,8,A @ A.T,0,0,0,64
+float32,8,8,A @ one column,NaN,0,0,8
+float32,8,8,A @ one column,inf,0,0,8
+float32,8,8,A @ one column,1e30,0,0,8
+float32,8,8,A @ one column,0,0,0,8
+float32,8,8,one row @ B,NaN,0,0,6
+float32,8,8,one row @ B,inf,0,0,6
+float32,8,8,one row @ B,1e30,0,0,6
+float32,8,8,one row @ B,0,0,0,6
+float32,8,8,stack of matrices @ B,NaN,0,0,96
+float32,8,8,stack of matrices @ B,inf,0,0,96
+float32,8,8,stack of matrices @ B,1e30,0,0,96
+float32,8,8,stack of matrices @ B,0,0,0,96
+float32,8,8,x . x,NaN,0,0,1
+float32,8,8,x . x,inf,0,0,1
+float32,8,8,x . x,1e30,0,0,1
+float32,8,8,x . x,0,0,0,1
+float32,16,16,"A @ x, rows contiguous",NaN,0,0,16
+float32,16,16,"A @ x, rows contiguous",inf,0,0,16
+float32,16,16,"A @ x, rows contiguous",1e30,0,0,16
+float32,16,16,"A @ x, rows contiguous",0,0,0,16
+float32,16,16,"A @ x, columns contiguous",NaN,0,0,16
+float32,16,16,"A @ x, columns contiguous",inf,0,0,16
+float32,16,16,"A @ x, columns contiguous",1e30,0,0,16
+float32,16,16,"A @ x, columns contiguous",0,0,0,16
+float32,16,16,A.T @ y,NaN,0,0,16
+float32,16,16,A.T @ y,inf,0,0,16
+float32,16,16,A.T @ y,1e30,0,0,16
+float32,16,16,A.T @ y,0,0,0,16
+float32,16,16,y @ A,NaN,0,0,16
+float32,16,16,y @ A,inf,0,0,16
+float32,16,16,y @ A,1e30,0,0,16
+float32,16,16,y @ A,0,0,0,16
+float32,16,16,"A @ x, A strided (no BLAS)",NaN,0,0,16
+float32,16,16,"A @ x, A strided (no BLAS)",inf,0,0,16
+float32,16,16,"A @ x, A strided (no BLAS)",1e30,0,0,16
+float32,16,16,"A @ x, A strided (no BLAS)",0,0,0,16
+float32,16,16,"A @ x, x strided",NaN,0,0,16
+float32,16,16,"A @ x, x strided",inf,0,0,16
+float32,16,16,"A @ x, x strided",1e30,0,0,16
+float32,16,16,"A @ x, x strided",0,0,0,16
+float32,16,16,A @ B,NaN,0,0,96
+float32,16,16,A @ B,inf,0,0,96
+float32,16,16,A @ B,1e30,0,0,96
+float32,16,16,A @ B,0,0,0,96
+float32,16,16,A @ A.T,NaN,0,0,256
+float32,16,16,A @ A.T,inf,0,0,256
+float32,16,16,A @ A.T,1e30,0,0,256
+float32,16,16,A @ A.T,0,0,0,256
+float32,16,16,A @ one column,NaN,0,0,16
+float32,16,16,A @ one column,inf,0,0,16
+float32,16,16,A @ one column,1e30,0,0,16
+float32,16,16,A @ one column,0,0,0,16
+float32,16,16,one row @ B,NaN,0,0,6
+float32,16,16,one row @ B,inf,0,0,6
+float32,16,16,one row @ B,1e30,0,0,6
+float32,16,16,one row @ B,0,0,0,6
+float32,16,16,stack of matrices @ B,NaN,0,0,192
+float32,16,16,stack of matrices @ B,inf,0,0,192
+float32,16,16,stack of matrices @ B,1e30,0,0,192
+float32,16,16,stack of matrices @ B,0,0,0,192
+float32,16,16,x . x,NaN,0,0,1
+float32,16,16,x . x,inf,0,0,1
+float32,16,16,x . x,1e30,0,0,1
+float32,16,16,x . x,0,0,0,1
+float32,100,104,"A @ x, rows contiguous",NaN,0,0,100
+float32,100,104,"A @ x, rows contiguous",inf,0,0,100
+float32,100,104,"A @ x, rows contiguous",1e30,0,0,100
+float32,100,104,"A @ x, rows contiguous",0,0,0,100
+float32,100,104,"A @ x, columns contiguous",NaN,0,0,100
+float32,100,104,"A @ x, columns contiguous",inf,0,0,100
+float32,100,104,"A @ x, columns contiguous",1e30,0,0,100
+float32,100,104,"A @ x, columns contiguous",0,0,0,100
+float32,100,104,A.T @ y,NaN,0,0,104
+float32,100,104,A.T @ y,inf,0,0,104
+float32,100,104,A.T @ y,1e30,0,0,104
+float32,100,104,A.T @ y,0,0,0,104
+float32,100,104,y @ A,NaN,0,0,104
+float32,100,104,y @ A,inf,0,0,104
+float32,100,104,y @ A,1e30,0,0,104
+float32,100,104,y @ A,0,0,0,104
+float32,100,104,"A @ x, A strided (no BLAS)",NaN,0,0,100
+float32,100,104,"A @ x, A strided (no BLAS)",inf,0,0,100
+float32,100,104,"A @ x, A strided (no BLAS)",1e30,0,0,100
+float32,100,104,"A @ x, A strided (no BLAS)",0,0,0,100
+float32,100,104,"A @ x, x strided",NaN,0,0,100
+float32,100,104,"A @ x, x strided",inf,0,0,100
+float32,100,104,"A @ x, x strided",1e30,0,0,100
+float32,100,104,"A @ x, x strided",0,0,0,100
+float32,100,104,A @ B,NaN,0,0,600
+float32,100,104,A @ B,inf,0,0,600
+float32,100,104,A @ B,1e30,0,0,600
+float32,100,104,A @ B,0,0,0,600
+float32,100,104,A @ A.T,NaN,0,0,10000
+float32,100,104,A @ A.T,inf,0,0,10000
+float32,100,104,A @ A.T,1e30,0,0,10000
+float32,100,104,A @ A.T,0,0,0,10000
+float32,100,104,A @ one column,NaN,0,0,100
+float32,100,104,A @ one column,inf,0,0,100
+float32,100,104,A @ one column,1e30,0,0,100
+float32,100,104,A @ one column,0,0,0,100
+float32,100,104,one row @ B,NaN,0,0,6
+float32,100,104,one row @ B,inf,0,0,6
+float32,100,104,one row @ B,1e30,0,0,6
+float32,100,104,one row @ B,0,0,0,6
+float32,100,104,stack of matrices @ B,NaN,0,0,1200
+float32,100,104,stack of matrices @ B,inf,0,0,1200
+float32,100,104,stack of matrices @ B,1e30,0,0,1200
+float32,100,104,stack of matrices @ B,0,0,0,1200
+float32,100,104,x . x,NaN,0,0,1
+float32,100,104,x . x,inf,0,0,1
+float32,100,104,x . x,1e30,0,0,1
+float32,100,104,x . x,0,0,0,1
+float32,200,200,"A @ x, rows contiguous",NaN,0,0,200
+float32,200,200,"A @ x, rows contiguous",inf,0,0,200
+float32,200,200,"A @ x, rows contiguous",1e30,0,0,200
+float32,200,200,"A @ x, rows contiguous",0,0,0,200
+float32,200,200,"A @ x, columns contiguous",NaN,0,0,200
+float32,200,200,"A @ x, columns contiguous",inf,0,0,200
+float32,200,200,"A @ x, columns contiguous",1e30,0,0,200
+float32,200,200,"A @ x, columns contiguous",0,0,0,200
+float32,200,200,A.T @ y,NaN,0,0,200
+float32,200,200,A.T @ y,inf,0,0,200
+float32,200,200,A.T @ y,1e30,0,0,200
+float32,200,200,A.T @ y,0,0,0,200
+float32,200,200,y @ A,NaN,0,0,200
+float32,200,200,y @ A,inf,0,0,200
+float32,200,200,y @ A,1e30,0,0,200
+float32,200,200,y @ A,0,0,0,200
+float32,200,200,"A @ x, A strided (no BLAS)",NaN,0,0,200
+float32,200,200,"A @ x, A strided (no BLAS)",inf,0,0,200
+float32,200,200,"A @ x, A strided (no BLAS)",1e30,0,0,200
+float32,200,200,"A @ x, A strided (no BLAS)",0,0,0,200
+float32,200,200,"A @ x, x strided",NaN,0,0,200
+float32,200,200,"A @ x, x strided",inf,0,0,200
+float32,200,200,"A @ x, x strided",1e30,0,0,200
+float32,200,200,"A @ x, x strided",0,0,0,200
+float32,200,200,A @ B,NaN,0,0,1200
+float32,200,200,A @ B,inf,0,0,1200
+float32,200,200,A @ B,1e30,0,0,1200
+float32,200,200,A @ B,0,0,0,1200
+float32,200,200,A @ A.T,NaN,0,0,40000
+float32,200,200,A @ A.T,inf,0,0,40000
+float32,200,200,A @ A.T,1e30,0,0,40000
+float32,200,200,A @ A.T,0,0,0,40000
+float32,200,200,A @ one column,NaN,0,0,200
+float32,200,200,A @ one column,inf,0,0,200
+float32,200,200,A @ one column,1e30,0,0,200
+float32,200,200,A @ one column,0,0,0,200
+float32,200,200,one row @ B,NaN,0,0,6
+float32,200,200,one row @ B,inf,0,0,6
+float32,200,200,one row @ B,1e30,0,0,6
+float32,200,200,one row @ B,0,0,0,6
+float32,200,200,stack of matrices @ B,NaN,0,0,2400
+float32,200,200,stack of matrices @ B,inf,0,0,2400
+float32,200,200,stack of matrices @ B,1e30,0,0,2400
+float32,200,200,stack of matrices @ B,0,0,0,2400
+float32,200,200,x . x,NaN,0,0,1
+float32,200,200,x . x,inf,0,0,1
+float32,200,200,x . x,1e30,0,0,1
+float32,200,200,x . x,0,0,0,1
+float32,373,20,"A @ x, rows contiguous",NaN,0,0,373
+float32,373,20,"A @ x, rows contiguous",inf,0,0,373
+float32,373,20,"A @ x, rows contiguous",1e30,0,0,373
+float32,373,20,"A @ x, rows contiguous",0,0,0,373
+float32,373,20,"A @ x, columns contiguous",NaN,0,0,373
+float32,373,20,"A @ x, columns contiguous",inf,0,0,373
+float32,373,20,"A @ x, columns contiguous",1e30,0,0,373
+float32,373,20,"A @ x, columns contiguous",0,0,0,373
+float32,373,20,A.T @ y,NaN,0,0,20
+float32,373,20,A.T @ y,inf,0,0,20
+float32,373,20,A.T @ y,1e30,0,0,20
+float32,373,20,A.T @ y,0,0,0,20
+float32,373,20,y @ A,NaN,0,0,20
+float32,373,20,y @ A,inf,0,0,20
+float32,373,20,y @ A,1e30,0,0,20
+float32,373,20,y @ A,0,0,0,20
+float32,373,20,"A @ x, A strided (no BLAS)",NaN,0,0,373
+float32,373,20,"A @ x, A strided (no BLAS)",inf,0,0,373
+float32,373,20,"A @ x, A strided (no BLAS)",1e30,0,0,373
+float32,373,20,"A @ x, A strided (no BLAS)",0,0,0,373
+float32,373,20,"A @ x, x strided",NaN,0,0,373
+float32,373,20,"A @ x, x strided",inf,0,0,373
+float32,373,20,"A @ x, x strided",1e30,0,0,373
+float32,373,20,"A @ x, x strided",0,0,0,373
+float32,373,20,A @ B,NaN,0,0,2238
+float32,373,20,A @ B,inf,0,0,2238
+float32,373,20,A @ B,1e30,0,0,2238
+float32,373,20,A @ B,0,0,0,2238
+float32,373,20,A @ A.T,NaN,0,0,139129
+float32,373,20,A @ A.T,inf,0,0,139129
+float32,373,20,A @ A.T,1e30,0,0,139129
+float32,373,20,A @ A.T,0,0,0,139129
+float32,373,20,A @ one column,NaN,0,0,373
+float32,373,20,A @ one column,inf,0,0,373
+float32,373,20,A @ one column,1e30,0,0,373
+float32,373,20,A @ one column,0,0,0,373
+float32,373,20,one row @ B,NaN,0,0,6
+float32,373,20,one row @ B,inf,0,0,6
+float32,373,20,one row @ B,1e30,0,0,6
+float32,373,20,one row @ B,0,0,0,6
+float32,373,20,stack of matrices @ B,NaN,0,0,4476
+float32,373,20,stack of matrices @ B,inf,0,0,4476
+float32,373,20,stack of matrices @ B,1e30,0,0,4476
+float32,373,20,stack of matrices @ B,0,0,0,4476
+float32,373,20,x . x,NaN,0,0,1
+float32,373,20,x . x,inf,0,0,1
+float32,373,20,x . x,1e30,0,0,1
+float32,373,20,x . x,0,0,0,1
+float32,2000,30,"A @ x, rows contiguous",NaN,0,0,2000
+float32,2000,30,"A @ x, rows contiguous",inf,0,0,2000
+float32,2000,30,"A @ x, rows contiguous",1e30,0,0,2000
+float32,2000,30,"A @ x, rows contiguous",0,0,0,2000
+float32,2000,30,"A @ x, columns contiguous",NaN,0,0,2000
+float32,2000,30,"A @ x, columns contiguous",inf,0,0,2000
+float32,2000,30,"A @ x, columns contiguous",1e30,0,0,2000
+float32,2000,30,"A @ x, columns contiguous",0,0,0,2000
+float32,2000,30,A.T @ y,NaN,0,0,30
+float32,2000,30,A.T @ y,inf,0,0,30
+float32,2000,30,A.T @ y,1e30,0,0,30
+float32,2000,30,A.T @ y,0,0,0,30
+float32,2000,30,y @ A,NaN,0,0,30
+float32,2000,30,y @ A,inf,0,0,30
+float32,2000,30,y @ A,1e30,0,0,30
+float32,2000,30,y @ A,0,0,0,30
+float32,2000,30,"A @ x, A strided (no BLAS)",NaN,0,0,2000
+float32,2000,30,"A @ x, A strided (no BLAS)",inf,0,0,2000
+float32,2000,30,"A @ x, A strided (no BLAS)",1e30,0,0,2000
+float32,2000,30,"A @ x, A strided (no BLAS)",0,0,0,2000
+float32,2000,30,"A @ x, x strided",NaN,0,0,2000
+float32,2000,30,"A @ x, x strided",inf,0,0,2000
+float32,2000,30,"A @ x, x strided",1e30,0,0,2000
+float32,2000,30,"A @ x, x strided",0,0,0,2000
+float32,2000,30,A @ B,NaN,0,0,12000
+float32,2000,30,A @ B,inf,0,0,12000
+float32,2000,30,A @ B,1e30,0,0,12000
+float32,2000,30,A @ B,0,0,0,12000
+float32,2000,30,A @ one column,NaN,0,0,2000
+float32,2000,30,A @ one column,inf,0,0,2000
+float32,2000,30,A @ one column,1e30,0,0,2000
+float32,2000,30,A @ one column,0,0,0,2000
+float32,2000,30,one row @ B,NaN,0,0,6
+float32,2000,30,one row @ B,inf,0,0,6
+float32,2000,30,one row @ B,1e30,0,0,6
+float32,2000,30,one row @ B,0,0,0,6
+float32,2000,30,stack of matrices @ B,NaN,0,0,24000
+float32,2000,30,stack of matrices @ B,inf,0,0,24000
+float32,2000,30,stack of matrices @ B,1e30,0,0,24000
+float32,2000,30,stack of matrices @ B,0,0,0,24000
+float32,2000,30,x . x,NaN,0,0,1
+float32,2000,30,x . x,inf,0,0,1
+float32,2000,30,x . x,1e30,0,0,1
+float32,2000,30,x . x,0,0,0,1
+float32,20001,80,"A @ x, rows contiguous",NaN,0,0,20001
+float32,20001,80,"A @ x, rows contiguous",inf,0,0,20001
+float32,20001,80,"A @ x, rows contiguous",1e30,0,0,20001
+float32,20001,80,"A @ x, rows contiguous",0,0,0,20001
+float32,20001,80,"A @ x, columns contiguous",NaN,0,0,20001
+float32,20001,80,"A @ x, columns contiguous",inf,0,0,20001
+float32,20001,80,"A @ x, columns contiguous",1e30,0,0,20001
+float32,20001,80,"A @ x, columns contiguous",0,0,0,20001
+float32,20001,80,A.T @ y,NaN,0,0,80
+float32,20001,80,A.T @ y,inf,0,0,80
+float32,20001,80,A.T @ y,1e30,0,0,80
+float32,20001,80,A.T @ y,0,0,0,80
+float32,20001,80,y @ A,NaN,0,0,80
+float32,20001,80,y @ A,inf,0,0,80
+float32,20001,80,y @ A,1e30,0,0,80
+float32,20001,80,y @ A,0,0,0,80
+float32,20001,80,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+float32,20001,80,"A @ x, A strided (no BLAS)",inf,0,0,20001
+float32,20001,80,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+float32,20001,80,"A @ x, A strided (no BLAS)",0,0,0,20001
+float32,20001,80,"A @ x, x strided",NaN,0,0,20001
+float32,20001,80,"A @ x, x strided",inf,0,0,20001
+float32,20001,80,"A @ x, x strided",1e30,0,0,20001
+float32,20001,80,"A @ x, x strided",0,0,0,20001
+float32,20001,80,A @ B,NaN,0,0,120006
+float32,20001,80,A @ B,inf,0,0,120006
+float32,20001,80,A @ B,1e30,0,0,120006
+float32,20001,80,A @ B,0,0,0,120006
+float32,20001,80,A @ one column,NaN,0,0,20001
+float32,20001,80,A @ one column,inf,0,0,20001
+float32,20001,80,A @ one column,1e30,0,0,20001
+float32,20001,80,A @ one column,0,0,0,20001
+float32,20001,80,one row @ B,NaN,0,0,6
+float32,20001,80,one row @ B,inf,0,0,6
+float32,20001,80,one row @ B,1e30,0,0,6
+float32,20001,80,one row @ B,0,0,0,6
+float32,20001,80,stack of matrices @ B,NaN,0,0,240012
+float32,20001,80,stack of matrices @ B,inf,0,0,240012
+float32,20001,80,stack of matrices @ B,1e30,0,0,240012
+float32,20001,80,stack of matrices @ B,0,0,0,240012
+float32,20001,80,x . x,NaN,0,0,1
+float32,20001,80,x . x,inf,0,0,1
+float32,20001,80,x . x,1e30,0,0,1
+float32,20001,80,x . x,0,0,0,1
+float32,20001,320,"A @ x, rows contiguous",NaN,0,0,20001
+float32,20001,320,"A @ x, rows contiguous",inf,0,0,20001
+float32,20001,320,"A @ x, rows contiguous",1e30,0,0,20001
+float32,20001,320,"A @ x, rows contiguous",0,0,0,20001
+float32,20001,320,"A @ x, columns contiguous",NaN,33,0,20001
+float32,20001,320,"A @ x, columns contiguous",inf,33,0,20001
+float32,20001,320,"A @ x, columns contiguous",1e30,0,0,20001
+float32,20001,320,"A @ x, columns contiguous",0,0,0,20001
+float32,20001,320,A.T @ y,NaN,0,0,320
+float32,20001,320,A.T @ y,inf,0,0,320
+float32,20001,320,A.T @ y,1e30,0,0,320
+float32,20001,320,A.T @ y,0,0,0,320
+float32,20001,320,y @ A,NaN,0,0,320
+float32,20001,320,y @ A,inf,0,0,320
+float32,20001,320,y @ A,1e30,0,0,320
+float32,20001,320,y @ A,0,0,0,320
+float32,20001,320,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+float32,20001,320,"A @ x, A strided (no BLAS)",inf,0,0,20001
+float32,20001,320,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+float32,20001,320,"A @ x, A strided (no BLAS)",0,0,0,20001
+float32,20001,320,"A @ x, x strided",NaN,0,0,20001
+float32,20001,320,"A @ x, x strided",inf,0,0,20001
+float32,20001,320,"A @ x, x strided",1e30,0,0,20001
+float32,20001,320,"A @ x, x strided",0,0,0,20001
+float32,20001,320,A @ B,NaN,0,0,120006
+float32,20001,320,A @ B,inf,0,0,120006
+float32,20001,320,A @ B,1e30,0,0,120006
+float32,20001,320,A @ B,0,0,0,120006
+float32,20001,320,A @ one column,NaN,0,0,20001
+float32,20001,320,A @ one column,inf,0,0,20001
+float32,20001,320,A @ one column,1e30,0,0,20001
+float32,20001,320,A @ one column,0,0,0,20001
+float32,20001,320,one row @ B,NaN,0,0,6
+float32,20001,320,one row @ B,inf,0,0,6
+float32,20001,320,one row @ B,1e30,0,0,6
+float32,20001,320,one row @ B,0,0,0,6
+float32,20001,320,stack of matrices @ B,NaN,0,0,240012
+float32,20001,320,stack of matrices @ B,inf,0,0,240012
+float32,20001,320,stack of matrices @ B,1e30,0,0,240012
+float32,20001,320,stack of matrices @ B,0,0,0,240012
+float32,20001,320,x . x,NaN,0,0,1
+float32,20001,320,x . x,inf,0,0,1
+float32,20001,320,x . x,1e30,0,0,1
+float32,20001,320,x . x,0,0,0,1
+float64,2,2,"A @ x, rows contiguous",NaN,0,0,2
+float64,2,2,"A @ x, rows contiguous",inf,0,0,2
+float64,2,2,"A @ x, rows contiguous",1e30,0,0,2
+float64,2,2,"A @ x, rows contiguous",0,0,0,2
+float64,2,2,"A @ x, columns contiguous",NaN,0,0,2
+float64,2,2,"A @ x, columns contiguous",inf,0,0,2
+float64,2,2,"A @ x, columns contiguous",1e30,0,0,2
+float64,2,2,"A @ x, columns contiguous",0,0,0,2
+float64,2,2,A.T @ y,NaN,0,0,2
+float64,2,2,A.T @ y,inf,0,0,2
+float64,2,2,A.T @ y,1e30,0,0,2
+float64,2,2,A.T @ y,0,0,0,2
+float64,2,2,y @ A,NaN,0,0,2
+float64,2,2,y @ A,inf,0,0,2
+float64,2,2,y @ A,1e30,0,0,2
+float64,2,2,y @ A,0,0,0,2
+float64,2,2,"A @ x, A strided (no BLAS)",NaN,0,0,2
+float64,2,2,"A @ x, A strided (no BLAS)",inf,0,0,2
+float64,2,2,"A @ x, A strided (no BLAS)",1e30,0,0,2
+float64,2,2,"A @ x, A strided (no BLAS)",0,0,0,2
+float64,2,2,"A @ x, x strided",NaN,0,0,2
+float64,2,2,"A @ x, x strided",inf,0,0,2
+float64,2,2,"A @ x, x strided",1e30,0,0,2
+float64,2,2,"A @ x, x strided",0,0,0,2
+float64,2,2,A @ B,NaN,0,0,12
+float64,2,2,A @ B,inf,0,0,12
+float64,2,2,A @ B,1e30,0,0,12
+float64,2,2,A @ B,0,0,0,12
+float64,2,2,A @ A.T,NaN,0,0,4
+float64,2,2,A @ A.T,inf,0,0,4
+float64,2,2,A @ A.T,1e30,0,0,4
+float64,2,2,A @ A.T,0,0,0,4
+float64,2,2,A @ one column,NaN,0,0,2
+float64,2,2,A @ one column,inf,0,0,2
+float64,2,2,A @ one column,1e30,0,0,2
+float64,2,2,A @ one column,0,0,0,2
+float64,2,2,one row @ B,NaN,0,0,6
+float64,2,2,one row @ B,inf,0,0,6
+float64,2,2,one row @ B,1e30,0,0,6
+float64,2,2,one row @ B,0,0,0,6
+float64,2,2,stack of matrices @ B,NaN,0,0,24
+float64,2,2,stack of matrices @ B,inf,0,0,24
+float64,2,2,stack of matrices @ B,1e30,0,0,24
+float64,2,2,stack of matrices @ B,0,0,0,24
+float64,2,2,x . x,NaN,0,0,1
+float64,2,2,x . x,inf,0,0,1
+float64,2,2,x . x,1e30,0,0,1
+float64,2,2,x . x,0,0,0,1
+float64,4,4,"A @ x, rows contiguous",NaN,0,0,4
+float64,4,4,"A @ x, rows contiguous",inf,0,0,4
+float64,4,4,"A @ x, rows contiguous",1e30,0,0,4
+float64,4,4,"A @ x, rows contiguous",0,0,0,4
+float64,4,4,"A @ x, columns contiguous",NaN,0,0,4
+float64,4,4,"A @ x, columns contiguous",inf,0,0,4
+float64,4,4,"A @ x, columns contiguous",1e30,0,0,4
+float64,4,4,"A @ x, columns contiguous",0,0,0,4
+float64,4,4,A.T @ y,NaN,0,0,4
+float64,4,4,A.T @ y,inf,0,0,4
+float64,4,4,A.T @ y,1e30,0,0,4
+float64,4,4,A.T @ y,0,0,0,4
+float64,4,4,y @ A,NaN,0,0,4
+float64,4,4,y @ A,inf,0,0,4
+float64,4,4,y @ A,1e30,0,0,4
+float64,4,4,y @ A,0,0,0,4
+float64,4,4,"A @ x, A strided (no BLAS)",NaN,0,0,4
+float64,4,4,"A @ x, A strided (no BLAS)",inf,0,0,4
+float64,4,4,"A @ x, A strided (no BLAS)",1e30,0,0,4
+float64,4,4,"A @ x, A strided (no BLAS)",0,0,0,4
+float64,4,4,"A @ x, x strided",NaN,0,0,4
+float64,4,4,"A @ x, x strided",inf,0,0,4
+float64,4,4,"A @ x, x strided",1e30,0,0,4
+float64,4,4,"A @ x, x strided",0,0,0,4
+float64,4,4,A @ B,NaN,0,0,24
+float64,4,4,A @ B,inf,0,0,24
+float64,4,4,A @ B,1e30,0,0,24
+float64,4,4,A @ B,0,0,0,24
+float64,4,4,A @ A.T,NaN,0,0,16
+float64,4,4,A @ A.T,inf,0,0,16
+float64,4,4,A @ A.T,1e30,0,0,16
+float64,4,4,A @ A.T,0,0,0,16
+float64,4,4,A @ one column,NaN,0,0,4
+float64,4,4,A @ one column,inf,0,0,4
+float64,4,4,A @ one column,1e30,0,0,4
+float64,4,4,A @ one column,0,0,0,4
+float64,4,4,one row @ B,NaN,0,0,6
+float64,4,4,one row @ B,inf,0,0,6
+float64,4,4,one row @ B,1e30,0,0,6
+float64,4,4,one row @ B,0,0,0,6
+float64,4,4,stack of matrices @ B,NaN,0,0,48
+float64,4,4,stack of matrices @ B,inf,0,0,48
+float64,4,4,stack of matrices @ B,1e30,0,0,48
+float64,4,4,stack of matrices @ B,0,0,0,48
+float64,4,4,x . x,NaN,0,0,1
+float64,4,4,x . x,inf,0,0,1
+float64,4,4,x . x,1e30,0,0,1
+float64,4,4,x . x,0,0,0,1
+float64,8,8,"A @ x, rows contiguous",NaN,0,0,8
+float64,8,8,"A @ x, rows contiguous",inf,0,0,8
+float64,8,8,"A @ x, rows contiguous",1e30,0,0,8
+float64,8,8,"A @ x, rows contiguous",0,0,0,8
+float64,8,8,"A @ x, columns contiguous",NaN,0,0,8
+float64,8,8,"A @ x, columns contiguous",inf,0,0,8
+float64,8,8,"A @ x, columns contiguous",1e30,0,0,8
+float64,8,8,"A @ x, columns contiguous",0,0,0,8
+float64,8,8,A.T @ y,NaN,0,0,8
+float64,8,8,A.T @ y,inf,0,0,8
+float64,8,8,A.T @ y,1e30,0,0,8
+float64,8,8,A.T @ y,0,0,0,8
+float64,8,8,y @ A,NaN,0,0,8
+float64,8,8,y @ A,inf,0,0,8
+float64,8,8,y @ A,1e30,0,0,8
+float64,8,8,y @ A,0,0,0,8
+float64,8,8,"A @ x, A strided (no BLAS)",NaN,0,0,8
+float64,8,8,"A @ x, A strided (no BLAS)",inf,0,0,8
+float64,8,8,"A @ x, A strided (no BLAS)",1e30,0,0,8
+float64,8,8,"A @ x, A strided (no BLAS)",0,0,0,8
+float64,8,8,"A @ x, x strided",NaN,0,0,8
+float64,8,8,"A @ x, x strided",inf,0,0,8
+float64,8,8,"A @ x, x strided",1e30,0,0,8
+float64,8,8,"A @ x, x strided",0,0,0,8
+float64,8,8,A @ B,NaN,0,0,48
+float64,8,8,A @ B,inf,0,0,48
+float64,8,8,A @ B,1e30,0,0,48
+float64,8,8,A @ B,0,0,0,48
+float64,8,8,A @ A.T,NaN,0,0,64
+float64,8,8,A @ A.T,inf,0,0,64
+float64,8,8,A @ A.T,1e30,0,0,64
+float64,8,8,A @ A.T,0,0,0,64
+float64,8,8,A @ one column,NaN,0,0,8
+float64,8,8,A @ one column,inf,0,0,8
+float64,8,8,A @ one column,1e30,0,0,8
+float64,8,8,A @ one column,0,0,0,8
+float64,8,8,one row @ B,NaN,0,0,6
+float64,8,8,one row @ B,inf,0,0,6
+float64,8,8,one row @ B,1e30,0,0,6
+float64,8,8,one row @ B,0,0,0,6
+float64,8,8,stack of matrices @ B,NaN,0,0,96
+float64,8,8,stack of matrices @ B,inf,0,0,96
+float64,8,8,stack of matrices @ B,1e30,0,0,96
+float64,8,8,stack of matrices @ B,0,0,0,96
+float64,8,8,x . x,NaN,0,0,1
+float64,8,8,x . x,inf,0,0,1
+float64,8,8,x . x,1e30,0,0,1
+float64,8,8,x . x,0,0,0,1
+float64,16,16,"A @ x, rows contiguous",NaN,0,0,16
+float64,16,16,"A @ x, rows contiguous",inf,0,0,16
+float64,16,16,"A @ x, rows contiguous",1e30,0,0,16
+float64,16,16,"A @ x, rows contiguous",0,0,0,16
+float64,16,16,"A @ x, columns contiguous",NaN,0,0,16
+float64,16,16,"A @ x, columns contiguous",inf,0,0,16
+float64,16,16,"A @ x, columns contiguous",1e30,0,0,16
+float64,16,16,"A @ x, columns contiguous",0,0,0,16
+float64,16,16,A.T @ y,NaN,0,0,16
+float64,16,16,A.T @ y,inf,0,0,16
+float64,16,16,A.T @ y,1e30,0,0,16
+float64,16,16,A.T @ y,0,0,0,16
+float64,16,16,y @ A,NaN,0,0,16
+float64,16,16,y @ A,inf,0,0,16
+float64,16,16,y @ A,1e30,0,0,16
+float64,16,16,y @ A,0,0,0,16
+float64,16,16,"A @ x, A strided (no BLAS)",NaN,0,0,16
+float64,16,16,"A @ x, A strided (no BLAS)",inf,0,0,16
+float64,16,16,"A @ x, A strided (no BLAS)",1e30,0,0,16
+float64,16,16,"A @ x, A strided (no BLAS)",0,0,0,16
+float64,16,16,"A @ x, x strided",NaN,0,0,16
+float64,16,16,"A @ x, x strided",inf,0,0,16
+float64,16,16,"A @ x, x strided",1e30,0,0,16
+float64,16,16,"A @ x, x strided",0,0,0,16
+float64,16,16,A @ B,NaN,0,0,96
+float64,16,16,A @ B,inf,0,0,96
+float64,16,16,A @ B,1e30,0,0,96
+float64,16,16,A @ B,0,0,0,96
+float64,16,16,A @ A.T,NaN,0,0,256
+float64,16,16,A @ A.T,inf,0,0,256
+float64,16,16,A @ A.T,1e30,0,0,256
+float64,16,16,A @ A.T,0,0,0,256
+float64,16,16,A @ one column,NaN,0,0,16
+float64,16,16,A @ one column,inf,0,0,16
+float64,16,16,A @ one column,1e30,0,0,16
+float64,16,16,A @ one column,0,0,0,16
+float64,16,16,one row @ B,NaN,0,0,6
+float64,16,16,one row @ B,inf,0,0,6
+float64,16,16,one row @ B,1e30,0,0,6
+float64,16,16,one row @ B,0,0,0,6
+float64,16,16,stack of matrices @ B,NaN,0,0,192
+float64,16,16,stack of matrices @ B,inf,0,0,192
+float64,16,16,stack of matrices @ B,1e30,0,0,192
+float64,16,16,stack of matrices @ B,0,0,0,192
+float64,16,16,x . x,NaN,0,0,1
+float64,16,16,x . x,inf,0,0,1
+float64,16,16,x . x,1e30,0,0,1
+float64,16,16,x . x,0,0,0,1
+float64,100,104,"A @ x, rows contiguous",NaN,0,0,100
+float64,100,104,"A @ x, rows contiguous",inf,0,0,100
+float64,100,104,"A @ x, rows contiguous",1e30,0,0,100
+float64,100,104,"A @ x, rows contiguous",0,0,0,100
+float64,100,104,"A @ x, columns contiguous",NaN,0,0,100
+float64,100,104,"A @ x, columns contiguous",inf,0,0,100
+float64,100,104,"A @ x, columns contiguous",1e30,0,0,100
+float64,100,104,"A @ x, columns contiguous",0,0,0,100
+float64,100,104,A.T @ y,NaN,0,0,104
+float64,100,104,A.T @ y,inf,0,0,104
+float64,100,104,A.T @ y,1e30,0,0,104
+float64,100,104,A.T @ y,0,0,0,104
+float64,100,104,y @ A,NaN,0,0,104
+float64,100,104,y @ A,inf,0,0,104
+float64,100,104,y @ A,1e30,0,0,104
+float64,100,104,y @ A,0,0,0,104
+float64,100,104,"A @ x, A strided (no BLAS)",NaN,0,0,100
+float64,100,104,"A @ x, A strided (no BLAS)",inf,0,0,100
+float64,100,104,"A @ x, A strided (no BLAS)",1e30,0,0,100
+float64,100,104,"A @ x, A strided (no BLAS)",0,0,0,100
+float64,100,104,"A @ x, x strided",NaN,0,0,100
+float64,100,104,"A @ x, x strided",inf,0,0,100
+float64,100,104,"A @ x, x strided",1e30,0,0,100
+float64,100,104,"A @ x, x strided",0,0,0,100
+float64,100,104,A @ B,NaN,0,0,600
+float64,100,104,A @ B,inf,0,0,600
+float64,100,104,A @ B,1e30,0,0,600
+float64,100,104,A @ B,0,0,0,600
+float64,100,104,A @ A.T,NaN,0,0,10000
+float64,100,104,A @ A.T,inf,0,0,10000
+float64,100,104,A @ A.T,1e30,0,0,10000
+float64,100,104,A @ A.T,0,0,0,10000
+float64,100,104,A @ one column,NaN,0,0,100
+float64,100,104,A @ one column,inf,0,0,100
+float64,100,104,A @ one column,1e30,0,0,100
+float64,100,104,A @ one column,0,0,0,100
+float64,100,104,one row @ B,NaN,0,0,6
+float64,100,104,one row @ B,inf,0,0,6
+float64,100,104,one row @ B,1e30,0,0,6
+float64,100,104,one row @ B,0,0,0,6
+float64,100,104,stack of matrices @ B,NaN,0,0,1200
+float64,100,104,stack of matrices @ B,inf,0,0,1200
+float64,100,104,stack of matrices @ B,1e30,0,0,1200
+float64,100,104,stack of matrices @ B,0,0,0,1200
+float64,100,104,x . x,NaN,0,0,1
+float64,100,104,x . x,inf,0,0,1
+float64,100,104,x . x,1e30,0,0,1
+float64,100,104,x . x,0,0,0,1
+float64,200,200,"A @ x, rows contiguous",NaN,0,0,200
+float64,200,200,"A @ x, rows contiguous",inf,0,0,200
+float64,200,200,"A @ x, rows contiguous",1e30,0,0,200
+float64,200,200,"A @ x, rows contiguous",0,0,0,200
+float64,200,200,"A @ x, columns contiguous",NaN,0,0,200
+float64,200,200,"A @ x, columns contiguous",inf,0,0,200
+float64,200,200,"A @ x, columns contiguous",1e30,0,0,200
+float64,200,200,"A @ x, columns contiguous",0,0,0,200
+float64,200,200,A.T @ y,NaN,0,0,200
+float64,200,200,A.T @ y,inf,0,0,200
+float64,200,200,A.T @ y,1e30,0,0,200
+float64,200,200,A.T @ y,0,0,0,200
+float64,200,200,y @ A,NaN,0,0,200
+float64,200,200,y @ A,inf,0,0,200
+float64,200,200,y @ A,1e30,0,0,200
+float64,200,200,y @ A,0,0,0,200
+float64,200,200,"A @ x, A strided (no BLAS)",NaN,0,0,200
+float64,200,200,"A @ x, A strided (no BLAS)",inf,0,0,200
+float64,200,200,"A @ x, A strided (no BLAS)",1e30,0,0,200
+float64,200,200,"A @ x, A strided (no BLAS)",0,0,0,200
+float64,200,200,"A @ x, x strided",NaN,0,0,200
+float64,200,200,"A @ x, x strided",inf,0,0,200
+float64,200,200,"A @ x, x strided",1e30,0,0,200
+float64,200,200,"A @ x, x strided",0,0,0,200
+float64,200,200,A @ B,NaN,0,0,1200
+float64,200,200,A @ B,inf,0,0,1200
+float64,200,200,A @ B,1e30,0,0,1200
+float64,200,200,A @ B,0,0,0,1200
+float64,200,200,A @ A.T,NaN,0,0,40000
+float64,200,200,A @ A.T,inf,0,0,40000
+float64,200,200,A @ A.T,1e30,0,0,40000
+float64,200,200,A @ A.T,0,0,0,40000
+float64,200,200,A @ one column,NaN,0,0,200
+float64,200,200,A @ one column,inf,0,0,200
+float64,200,200,A @ one column,1e30,0,0,200
+float64,200,200,A @ one column,0,0,0,200
+float64,200,200,one row @ B,NaN,0,0,6
+float64,200,200,one row @ B,inf,0,0,6
+float64,200,200,one row @ B,1e30,0,0,6
+float64,200,200,one row @ B,0,0,0,6
+float64,200,200,stack of matrices @ B,NaN,0,0,2400
+float64,200,200,stack of matrices @ B,inf,0,0,2400
+float64,200,200,stack of matrices @ B,1e30,0,0,2400
+float64,200,200,stack of matrices @ B,0,0,0,2400
+float64,200,200,x . x,NaN,0,0,1
+float64,200,200,x . x,inf,0,0,1
+float64,200,200,x . x,1e30,0,0,1
+float64,200,200,x . x,0,0,0,1
+float64,373,20,"A @ x, rows contiguous",NaN,0,0,373
+float64,373,20,"A @ x, rows contiguous",inf,0,0,373
+float64,373,20,"A @ x, rows contiguous",1e30,0,0,373
+float64,373,20,"A @ x, rows contiguous",0,0,0,373
+float64,373,20,"A @ x, columns contiguous",NaN,0,0,373
+float64,373,20,"A @ x, columns contiguous",inf,0,0,373
+float64,373,20,"A @ x, columns contiguous",1e30,0,0,373
+float64,373,20,"A @ x, columns contiguous",0,0,0,373
+float64,373,20,A.T @ y,NaN,0,0,20
+float64,373,20,A.T @ y,inf,0,0,20
+float64,373,20,A.T @ y,1e30,0,0,20
+float64,373,20,A.T @ y,0,0,0,20
+float64,373,20,y @ A,NaN,0,0,20
+float64,373,20,y @ A,inf,0,0,20
+float64,373,20,y @ A,1e30,0,0,20
+float64,373,20,y @ A,0,0,0,20
+float64,373,20,"A @ x, A strided (no BLAS)",NaN,0,0,373
+float64,373,20,"A @ x, A strided (no BLAS)",inf,0,0,373
+float64,373,20,"A @ x, A strided (no BLAS)",1e30,0,0,373
+float64,373,20,"A @ x, A strided (no BLAS)",0,0,0,373
+float64,373,20,"A @ x, x strided",NaN,0,0,373
+float64,373,20,"A @ x, x strided",inf,0,0,373
+float64,373,20,"A @ x, x strided",1e30,0,0,373
+float64,373,20,"A @ x, x strided",0,0,0,373
+float64,373,20,A @ B,NaN,0,0,2238
+float64,373,20,A @ B,inf,0,0,2238
+float64,373,20,A @ B,1e30,0,0,2238
+float64,373,20,A @ B,0,0,0,2238
+float64,373,20,A @ A.T,NaN,0,0,139129
+float64,373,20,A @ A.T,inf,0,0,139129
+float64,373,20,A @ A.T,1e30,0,0,139129
+float64,373,20,A @ A.T,0,0,0,139129
+float64,373,20,A @ one column,NaN,0,0,373
+float64,373,20,A @ one column,inf,0,0,373
+float64,373,20,A @ one column,1e30,0,0,373
+float64,373,20,A @ one column,0,0,0,373
+float64,373,20,one row @ B,NaN,0,0,6
+float64,373,20,one row @ B,inf,0,0,6
+float64,373,20,one row @ B,1e30,0,0,6
+float64,373,20,one row @ B,0,0,0,6
+float64,373,20,stack of matrices @ B,NaN,0,0,4476
+float64,373,20,stack of matrices @ B,inf,0,0,4476
+float64,373,20,stack of matrices @ B,1e30,0,0,4476
+float64,373,20,stack of matrices @ B,0,0,0,4476
+float64,373,20,x . x,NaN,0,0,1
+float64,373,20,x . x,inf,0,0,1
+float64,373,20,x . x,1e30,0,0,1
+float64,373,20,x . x,0,0,0,1
+float64,2000,30,"A @ x, rows contiguous",NaN,0,0,2000
+float64,2000,30,"A @ x, rows contiguous",inf,0,0,2000
+float64,2000,30,"A @ x, rows contiguous",1e30,0,0,2000
+float64,2000,30,"A @ x, rows contiguous",0,0,0,2000
+float64,2000,30,"A @ x, columns contiguous",NaN,0,0,2000
+float64,2000,30,"A @ x, columns contiguous",inf,0,0,2000
+float64,2000,30,"A @ x, columns contiguous",1e30,0,0,2000
+float64,2000,30,"A @ x, columns contiguous",0,0,0,2000
+float64,2000,30,A.T @ y,NaN,0,0,30
+float64,2000,30,A.T @ y,inf,0,0,30
+float64,2000,30,A.T @ y,1e30,0,0,30
+float64,2000,30,A.T @ y,0,0,0,30
+float64,2000,30,y @ A,NaN,0,0,30
+float64,2000,30,y @ A,inf,0,0,30
+float64,2000,30,y @ A,1e30,0,0,30
+float64,2000,30,y @ A,0,0,0,30
+float64,2000,30,"A @ x, A strided (no BLAS)",NaN,0,0,2000
+float64,2000,30,"A @ x, A strided (no BLAS)",inf,0,0,2000
+float64,2000,30,"A @ x, A strided (no BLAS)",1e30,0,0,2000
+float64,2000,30,"A @ x, A strided (no BLAS)",0,0,0,2000
+float64,2000,30,"A @ x, x strided",NaN,0,0,2000
+float64,2000,30,"A @ x, x strided",inf,0,0,2000
+float64,2000,30,"A @ x, x strided",1e30,0,0,2000
+float64,2000,30,"A @ x, x strided",0,0,0,2000
+float64,2000,30,A @ B,NaN,0,0,12000
+float64,2000,30,A @ B,inf,0,0,12000
+float64,2000,30,A @ B,1e30,0,0,12000
+float64,2000,30,A @ B,0,0,0,12000
+float64,2000,30,A @ one column,NaN,0,0,2000
+float64,2000,30,A @ one column,inf,0,0,2000
+float64,2000,30,A @ one column,1e30,0,0,2000
+float64,2000,30,A @ one column,0,0,0,2000
+float64,2000,30,one row @ B,NaN,0,0,6
+float64,2000,30,one row @ B,inf,0,0,6
+float64,2000,30,one row @ B,1e30,0,0,6
+float64,2000,30,one row @ B,0,0,0,6
+float64,2000,30,stack of matrices @ B,NaN,0,0,24000
+float64,2000,30,stack of matrices @ B,inf,0,0,24000
+float64,2000,30,stack of matrices @ B,1e30,0,0,24000
+float64,2000,30,stack of matrices @ B,0,0,0,24000
+float64,2000,30,x . x,NaN,0,0,1
+float64,2000,30,x . x,inf,0,0,1
+float64,2000,30,x . x,1e30,0,0,1
+float64,2000,30,x . x,0,0,0,1
+float64,20001,80,"A @ x, rows contiguous",NaN,0,0,20001
+float64,20001,80,"A @ x, rows contiguous",inf,0,0,20001
+float64,20001,80,"A @ x, rows contiguous",1e30,0,0,20001
+float64,20001,80,"A @ x, rows contiguous",0,0,0,20001
+float64,20001,80,"A @ x, columns contiguous",NaN,0,0,20001
+float64,20001,80,"A @ x, columns contiguous",inf,0,0,20001
+float64,20001,80,"A @ x, columns contiguous",1e30,0,0,20001
+float64,20001,80,"A @ x, columns contiguous",0,0,0,20001
+float64,20001,80,A.T @ y,NaN,0,0,80
+float64,20001,80,A.T @ y,inf,0,0,80
+float64,20001,80,A.T @ y,1e30,0,0,80
+float64,20001,80,A.T @ y,0,0,0,80
+float64,20001,80,y @ A,NaN,0,0,80
+float64,20001,80,y @ A,inf,0,0,80
+float64,20001,80,y @ A,1e30,0,0,80
+float64,20001,80,y @ A,0,0,0,80
+float64,20001,80,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+float64,20001,80,"A @ x, A strided (no BLAS)",inf,0,0,20001
+float64,20001,80,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+float64,20001,80,"A @ x, A strided (no BLAS)",0,0,0,20001
+float64,20001,80,"A @ x, x strided",NaN,0,0,20001
+float64,20001,80,"A @ x, x strided",inf,0,0,20001
+float64,20001,80,"A @ x, x strided",1e30,0,0,20001
+float64,20001,80,"A @ x, x strided",0,0,0,20001
+float64,20001,80,A @ B,NaN,0,0,120006
+float64,20001,80,A @ B,inf,0,0,120006
+float64,20001,80,A @ B,1e30,0,0,120006
+float64,20001,80,A @ B,0,0,0,120006
+float64,20001,80,A @ one column,NaN,0,0,20001
+float64,20001,80,A @ one column,inf,0,0,20001
+float64,20001,80,A @ one column,1e30,0,0,20001
+float64,20001,80,A @ one column,0,0,0,20001
+float64,20001,80,one row @ B,NaN,0,0,6
+float64,20001,80,one row @ B,inf,0,0,6
+float64,20001,80,one row @ B,1e30,0,0,6
+float64,20001,80,one row @ B,0,0,0,6
+float64,20001,80,stack of matrices @ B,NaN,0,0,240012
+float64,20001,80,stack of matrices @ B,inf,0,0,240012
+float64,20001,80,stack of matrices @ B,1e30,0,0,240012
+float64,20001,80,stack of matrices @ B,0,0,0,240012
+float64,20001,80,x . x,NaN,0,0,1
+float64,20001,80,x . x,inf,0,0,1
+float64,20001,80,x . x,1e30,0,0,1
+float64,20001,80,x . x,0,0,0,1
+float64,20001,320,"A @ x, rows contiguous",NaN,0,0,20001
+float64,20001,320,"A @ x, rows contiguous",inf,0,0,20001
+float64,20001,320,"A @ x, rows contiguous",1e30,0,0,20001
+float64,20001,320,"A @ x, rows contiguous",0,0,0,20001
+float64,20001,320,"A @ x, columns contiguous",NaN,0,0,20001
+float64,20001,320,"A @ x, columns contiguous",inf,0,0,20001
+float64,20001,320,"A @ x, columns contiguous",1e30,0,0,20001
+float64,20001,320,"A @ x, columns contiguous",0,0,0,20001
+float64,20001,320,A.T @ y,NaN,0,0,320
+float64,20001,320,A.T @ y,inf,0,0,320
+float64,20001,320,A.T @ y,1e30,0,0,320
+float64,20001,320,A.T @ y,0,0,0,320
+float64,20001,320,y @ A,NaN,0,0,320
+float64,20001,320,y @ A,inf,0,0,320
+float64,20001,320,y @ A,1e30,0,0,320
+float64,20001,320,y @ A,0,0,0,320
+float64,20001,320,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+float64,20001,320,"A @ x, A strided (no BLAS)",inf,0,0,20001
+float64,20001,320,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+float64,20001,320,"A @ x, A strided (no BLAS)",0,0,0,20001
+float64,20001,320,"A @ x, x strided",NaN,0,0,20001
+float64,20001,320,"A @ x, x strided",inf,0,0,20001
+float64,20001,320,"A @ x, x strided",1e30,0,0,20001
+float64,20001,320,"A @ x, x strided",0,0,0,20001
+float64,20001,320,A @ B,NaN,0,0,120006
+float64,20001,320,A @ B,inf,0,0,120006
+float64,20001,320,A @ B,1e30,0,0,120006
+float64,20001,320,A @ B,0,0,0,120006
+float64,20001,320,A @ one column,NaN,0,0,20001
+float64,20001,320,A @ one column,inf,0,0,20001
+float64,20001,320,A @ one column,1e30,0,0,20001
+float64,20001,320,A @ one column,0,0,0,20001
+float64,20001,320,one row @ B,NaN,0,0,6
+float64,20001,320,one row @ B,inf,0,0,6
+float64,20001,320,one row @ B,1e30,0,0,6
+float64,20001,320,one row @ B,0,0,0,6
+float64,20001,320,stack of matrices @ B,NaN,0,0,240012
+float64,20001,320,stack of matrices @ B,inf,0,0,240012
+float64,20001,320,stack of matrices @ B,1e30,0,0,240012
+float64,20001,320,stack of matrices @ B,0,0,0,240012
+float64,20001,320,x . x,NaN,0,0,1
+float64,20001,320,x . x,inf,0,0,1
+float64,20001,320,x . x,1e30,0,0,1
+float64,20001,320,x . x,0,0,0,1
+complex64,2,2,"A @ x, rows contiguous",NaN,0,0,2
+complex64,2,2,"A @ x, rows contiguous",inf,0,0,2
+complex64,2,2,"A @ x, rows contiguous",1e30,0,0,2
+complex64,2,2,"A @ x, rows contiguous",0,0,0,2
+complex64,2,2,"A @ x, columns contiguous",NaN,0,0,2
+complex64,2,2,"A @ x, columns contiguous",inf,0,0,2
+complex64,2,2,"A @ x, columns contiguous",1e30,0,0,2
+complex64,2,2,"A @ x, columns contiguous",0,0,0,2
+complex64,2,2,A.T @ y,NaN,0,0,2
+complex64,2,2,A.T @ y,inf,0,0,2
+complex64,2,2,A.T @ y,1e30,0,0,2
+complex64,2,2,A.T @ y,0,0,0,2
+complex64,2,2,y @ A,NaN,0,0,2
+complex64,2,2,y @ A,inf,0,0,2
+complex64,2,2,y @ A,1e30,0,0,2
+complex64,2,2,y @ A,0,0,0,2
+complex64,2,2,"A @ x, A strided (no BLAS)",NaN,0,0,2
+complex64,2,2,"A @ x, A strided (no BLAS)",inf,0,0,2
+complex64,2,2,"A @ x, A strided (no BLAS)",1e30,0,0,2
+complex64,2,2,"A @ x, A strided (no BLAS)",0,0,0,2
+complex64,2,2,"A @ x, x strided",NaN,0,0,2
+complex64,2,2,"A @ x, x strided",inf,0,0,2
+complex64,2,2,"A @ x, x strided",1e30,0,0,2
+complex64,2,2,"A @ x, x strided",0,0,0,2
+complex64,2,2,A @ B,NaN,0,0,12
+complex64,2,2,A @ B,inf,0,0,12
+complex64,2,2,A @ B,1e30,0,0,12
+complex64,2,2,A @ B,0,0,0,12
+complex64,2,2,A @ A.T,NaN,0,0,4
+complex64,2,2,A @ A.T,inf,0,0,4
+complex64,2,2,A @ A.T,1e30,0,0,4
+complex64,2,2,A @ A.T,0,0,0,4
+complex64,2,2,A @ one column,NaN,0,0,2
+complex64,2,2,A @ one column,inf,0,0,2
+complex64,2,2,A @ one column,1e30,0,0,2
+complex64,2,2,A @ one column,0,0,0,2
+complex64,2,2,one row @ B,NaN,0,0,6
+complex64,2,2,one row @ B,inf,0,0,6
+complex64,2,2,one row @ B,1e30,0,0,6
+complex64,2,2,one row @ B,0,0,0,6
+complex64,2,2,stack of matrices @ B,NaN,0,0,24
+complex64,2,2,stack of matrices @ B,inf,0,0,24
+complex64,2,2,stack of matrices @ B,1e30,0,0,24
+complex64,2,2,stack of matrices @ B,0,0,0,24
+complex64,2,2,x . x,NaN,0,0,1
+complex64,2,2,x . x,inf,0,0,1
+complex64,2,2,x . x,1e30,0,0,1
+complex64,2,2,x . x,0,0,0,1
+complex64,4,4,"A @ x, rows contiguous",NaN,0,0,4
+complex64,4,4,"A @ x, rows contiguous",inf,0,0,4
+complex64,4,4,"A @ x, rows contiguous",1e30,0,0,4
+complex64,4,4,"A @ x, rows contiguous",0,0,0,4
+complex64,4,4,"A @ x, columns contiguous",NaN,0,0,4
+complex64,4,4,"A @ x, columns contiguous",inf,0,0,4
+complex64,4,4,"A @ x, columns contiguous",1e30,0,0,4
+complex64,4,4,"A @ x, columns contiguous",0,0,0,4
+complex64,4,4,A.T @ y,NaN,0,0,4
+complex64,4,4,A.T @ y,inf,0,0,4
+complex64,4,4,A.T @ y,1e30,0,0,4
+complex64,4,4,A.T @ y,0,0,0,4
+complex64,4,4,y @ A,NaN,0,0,4
+complex64,4,4,y @ A,inf,0,0,4
+complex64,4,4,y @ A,1e30,0,0,4
+complex64,4,4,y @ A,0,0,0,4
+complex64,4,4,"A @ x, A strided (no BLAS)",NaN,0,0,4
+complex64,4,4,"A @ x, A strided (no BLAS)",inf,0,0,4
+complex64,4,4,"A @ x, A strided (no BLAS)",1e30,0,0,4
+complex64,4,4,"A @ x, A strided (no BLAS)",0,0,0,4
+complex64,4,4,"A @ x, x strided",NaN,0,0,4
+complex64,4,4,"A @ x, x strided",inf,0,0,4
+complex64,4,4,"A @ x, x strided",1e30,0,0,4
+complex64,4,4,"A @ x, x strided",0,0,0,4
+complex64,4,4,A @ B,NaN,0,0,24
+complex64,4,4,A @ B,inf,0,0,24
+complex64,4,4,A @ B,1e30,0,0,24
+complex64,4,4,A @ B,0,0,0,24
+complex64,4,4,A @ A.T,NaN,0,0,16
+complex64,4,4,A @ A.T,inf,0,0,16
+complex64,4,4,A @ A.T,1e30,0,0,16
+complex64,4,4,A @ A.T,0,0,0,16
+complex64,4,4,A @ one column,NaN,0,0,4
+complex64,4,4,A @ one column,inf,0,0,4
+complex64,4,4,A @ one column,1e30,0,0,4
+complex64,4,4,A @ one column,0,0,0,4
+complex64,4,4,one row @ B,NaN,0,0,6
+complex64,4,4,one row @ B,inf,0,0,6
+complex64,4,4,one row @ B,1e30,0,0,6
+complex64,4,4,one row @ B,0,0,0,6
+complex64,4,4,stack of matrices @ B,NaN,0,0,48
+complex64,4,4,stack of matrices @ B,inf,0,0,48
+complex64,4,4,stack of matrices @ B,1e30,0,0,48
+complex64,4,4,stack of matrices @ B,0,0,0,48
+complex64,4,4,x . x,NaN,0,0,1
+complex64,4,4,x . x,inf,0,0,1
+complex64,4,4,x . x,1e30,0,0,1
+complex64,4,4,x . x,0,0,0,1
+complex64,8,8,"A @ x, rows contiguous",NaN,0,0,8
+complex64,8,8,"A @ x, rows contiguous",inf,0,0,8
+complex64,8,8,"A @ x, rows contiguous",1e30,0,0,8
+complex64,8,8,"A @ x, rows contiguous",0,0,0,8
+complex64,8,8,"A @ x, columns contiguous",NaN,0,0,8
+complex64,8,8,"A @ x, columns contiguous",inf,0,0,8
+complex64,8,8,"A @ x, columns contiguous",1e30,0,0,8
+complex64,8,8,"A @ x, columns contiguous",0,0,0,8
+complex64,8,8,A.T @ y,NaN,0,0,8
+complex64,8,8,A.T @ y,inf,0,0,8
+complex64,8,8,A.T @ y,1e30,0,0,8
+complex64,8,8,A.T @ y,0,0,0,8
+complex64,8,8,y @ A,NaN,0,0,8
+complex64,8,8,y @ A,inf,0,0,8
+complex64,8,8,y @ A,1e30,0,0,8
+complex64,8,8,y @ A,0,0,0,8
+complex64,8,8,"A @ x, A strided (no BLAS)",NaN,0,0,8
+complex64,8,8,"A @ x, A strided (no BLAS)",inf,0,0,8
+complex64,8,8,"A @ x, A strided (no BLAS)",1e30,0,0,8
+complex64,8,8,"A @ x, A strided (no BLAS)",0,0,0,8
+complex64,8,8,"A @ x, x strided",NaN,0,0,8
+complex64,8,8,"A @ x, x strided",inf,0,0,8
+complex64,8,8,"A @ x, x strided",1e30,0,0,8
+complex64,8,8,"A @ x, x strided",0,0,0,8
+complex64,8,8,A @ B,NaN,0,0,48
+complex64,8,8,A @ B,inf,0,0,48
+complex64,8,8,A @ B,1e30,0,0,48
+complex64,8,8,A @ B,0,0,0,48
+complex64,8,8,A @ A.T,NaN,0,0,64
+complex64,8,8,A @ A.T,inf,0,0,64
+complex64,8,8,A @ A.T,1e30,0,0,64
+complex64,8,8,A @ A.T,0,0,0,64
+complex64,8,8,A @ one column,NaN,0,0,8
+complex64,8,8,A @ one column,inf,0,0,8
+complex64,8,8,A @ one column,1e30,0,0,8
+complex64,8,8,A @ one column,0,0,0,8
+complex64,8,8,one row @ B,NaN,0,0,6
+complex64,8,8,one row @ B,inf,0,0,6
+complex64,8,8,one row @ B,1e30,0,0,6
+complex64,8,8,one row @ B,0,0,0,6
+complex64,8,8,stack of matrices @ B,NaN,0,0,96
+complex64,8,8,stack of matrices @ B,inf,0,0,96
+complex64,8,8,stack of matrices @ B,1e30,0,0,96
+complex64,8,8,stack of matrices @ B,0,0,0,96
+complex64,8,8,x . x,NaN,0,0,1
+complex64,8,8,x . x,inf,0,0,1
+complex64,8,8,x . x,1e30,0,0,1
+complex64,8,8,x . x,0,0,0,1
+complex64,16,16,"A @ x, rows contiguous",NaN,0,0,16
+complex64,16,16,"A @ x, rows contiguous",inf,0,0,16
+complex64,16,16,"A @ x, rows contiguous",1e30,0,0,16
+complex64,16,16,"A @ x, rows contiguous",0,0,0,16
+complex64,16,16,"A @ x, columns contiguous",NaN,0,0,16
+complex64,16,16,"A @ x, columns contiguous",inf,0,0,16
+complex64,16,16,"A @ x, columns contiguous",1e30,0,0,16
+complex64,16,16,"A @ x, columns contiguous",0,0,0,16
+complex64,16,16,A.T @ y,NaN,0,0,16
+complex64,16,16,A.T @ y,inf,0,0,16
+complex64,16,16,A.T @ y,1e30,0,0,16
+complex64,16,16,A.T @ y,0,0,0,16
+complex64,16,16,y @ A,NaN,0,0,16
+complex64,16,16,y @ A,inf,0,0,16
+complex64,16,16,y @ A,1e30,0,0,16
+complex64,16,16,y @ A,0,0,0,16
+complex64,16,16,"A @ x, A strided (no BLAS)",NaN,0,0,16
+complex64,16,16,"A @ x, A strided (no BLAS)",inf,0,0,16
+complex64,16,16,"A @ x, A strided (no BLAS)",1e30,0,0,16
+complex64,16,16,"A @ x, A strided (no BLAS)",0,0,0,16
+complex64,16,16,"A @ x, x strided",NaN,0,0,16
+complex64,16,16,"A @ x, x strided",inf,0,0,16
+complex64,16,16,"A @ x, x strided",1e30,0,0,16
+complex64,16,16,"A @ x, x strided",0,0,0,16
+complex64,16,16,A @ B,NaN,0,0,96
+complex64,16,16,A @ B,inf,0,0,96
+complex64,16,16,A @ B,1e30,0,0,96
+complex64,16,16,A @ B,0,0,0,96
+complex64,16,16,A @ A.T,NaN,0,0,256
+complex64,16,16,A @ A.T,inf,0,0,256
+complex64,16,16,A @ A.T,1e30,0,0,256
+complex64,16,16,A @ A.T,0,0,0,256
+complex64,16,16,A @ one column,NaN,0,0,16
+complex64,16,16,A @ one column,inf,0,0,16
+complex64,16,16,A @ one column,1e30,0,0,16
+complex64,16,16,A @ one column,0,0,0,16
+complex64,16,16,one row @ B,NaN,0,0,6
+complex64,16,16,one row @ B,inf,0,0,6
+complex64,16,16,one row @ B,1e30,0,0,6
+complex64,16,16,one row @ B,0,0,0,6
+complex64,16,16,stack of matrices @ B,NaN,0,0,192
+complex64,16,16,stack of matrices @ B,inf,0,0,192
+complex64,16,16,stack of matrices @ B,1e30,0,0,192
+complex64,16,16,stack of matrices @ B,0,0,0,192
+complex64,16,16,x . x,NaN,0,0,1
+complex64,16,16,x . x,inf,0,0,1
+complex64,16,16,x . x,1e30,0,0,1
+complex64,16,16,x . x,0,0,0,1
+complex64,100,104,"A @ x, rows contiguous",NaN,0,0,100
+complex64,100,104,"A @ x, rows contiguous",inf,0,0,100
+complex64,100,104,"A @ x, rows contiguous",1e30,0,0,100
+complex64,100,104,"A @ x, rows contiguous",0,0,0,100
+complex64,100,104,"A @ x, columns contiguous",NaN,0,0,100
+complex64,100,104,"A @ x, columns contiguous",inf,0,0,100
+complex64,100,104,"A @ x, columns contiguous",1e30,0,0,100
+complex64,100,104,"A @ x, columns contiguous",0,0,0,100
+complex64,100,104,A.T @ y,NaN,0,0,104
+complex64,100,104,A.T @ y,inf,0,0,104
+complex64,100,104,A.T @ y,1e30,0,0,104
+complex64,100,104,A.T @ y,0,0,0,104
+complex64,100,104,y @ A,NaN,0,0,104
+complex64,100,104,y @ A,inf,0,0,104
+complex64,100,104,y @ A,1e30,0,0,104
+complex64,100,104,y @ A,0,0,0,104
+complex64,100,104,"A @ x, A strided (no BLAS)",NaN,0,0,100
+complex64,100,104,"A @ x, A strided (no BLAS)",inf,0,0,100
+complex64,100,104,"A @ x, A strided (no BLAS)",1e30,0,0,100
+complex64,100,104,"A @ x, A strided (no BLAS)",0,0,0,100
+complex64,100,104,"A @ x, x strided",NaN,0,0,100
+complex64,100,104,"A @ x, x strided",inf,0,0,100
+complex64,100,104,"A @ x, x strided",1e30,0,0,100
+complex64,100,104,"A @ x, x strided",0,0,0,100
+complex64,100,104,A @ B,NaN,0,0,600
+complex64,100,104,A @ B,inf,0,0,600
+complex64,100,104,A @ B,1e30,0,0,600
+complex64,100,104,A @ B,0,0,0,600
+complex64,100,104,A @ A.T,NaN,0,0,10000
+complex64,100,104,A @ A.T,inf,0,0,10000
+complex64,100,104,A @ A.T,1e30,0,0,10000
+complex64,100,104,A @ A.T,0,0,0,10000
+complex64,100,104,A @ one column,NaN,0,0,100
+complex64,100,104,A @ one column,inf,0,0,100
+complex64,100,104,A @ one column,1e30,0,0,100
+complex64,100,104,A @ one column,0,0,0,100
+complex64,100,104,one row @ B,NaN,0,0,6
+complex64,100,104,one row @ B,inf,0,0,6
+complex64,100,104,one row @ B,1e30,0,0,6
+complex64,100,104,one row @ B,0,0,0,6
+complex64,100,104,stack of matrices @ B,NaN,0,0,1200
+complex64,100,104,stack of matrices @ B,inf,0,0,1200
+complex64,100,104,stack of matrices @ B,1e30,0,0,1200
+complex64,100,104,stack of matrices @ B,0,0,0,1200
+complex64,100,104,x . x,NaN,0,0,1
+complex64,100,104,x . x,inf,0,0,1
+complex64,100,104,x . x,1e30,0,0,1
+complex64,100,104,x . x,0,0,0,1
+complex64,200,200,"A @ x, rows contiguous",NaN,0,0,200
+complex64,200,200,"A @ x, rows contiguous",inf,0,0,200
+complex64,200,200,"A @ x, rows contiguous",1e30,0,0,200
+complex64,200,200,"A @ x, rows contiguous",0,0,0,200
+complex64,200,200,"A @ x, columns contiguous",NaN,0,0,200
+complex64,200,200,"A @ x, columns contiguous",inf,0,0,200
+complex64,200,200,"A @ x, columns contiguous",1e30,0,0,200
+complex64,200,200,"A @ x, columns contiguous",0,0,0,200
+complex64,200,200,A.T @ y,NaN,0,0,200
+complex64,200,200,A.T @ y,inf,0,0,200
+complex64,200,200,A.T @ y,1e30,0,0,200
+complex64,200,200,A.T @ y,0,0,0,200
+complex64,200,200,y @ A,NaN,0,0,200
+complex64,200,200,y @ A,inf,0,0,200
+complex64,200,200,y @ A,1e30,0,0,200
+complex64,200,200,y @ A,0,0,0,200
+complex64,200,200,"A @ x, A strided (no BLAS)",NaN,0,0,200
+complex64,200,200,"A @ x, A strided (no BLAS)",inf,0,0,200
+complex64,200,200,"A @ x, A strided (no BLAS)",1e30,0,0,200
+complex64,200,200,"A @ x, A strided (no BLAS)",0,0,0,200
+complex64,200,200,"A @ x, x strided",NaN,0,0,200
+complex64,200,200,"A @ x, x strided",inf,0,0,200
+complex64,200,200,"A @ x, x strided",1e30,0,0,200
+complex64,200,200,"A @ x, x strided",0,0,0,200
+complex64,200,200,A @ B,NaN,0,0,1200
+complex64,200,200,A @ B,inf,0,0,1200
+complex64,200,200,A @ B,1e30,0,0,1200
+complex64,200,200,A @ B,0,0,0,1200
+complex64,200,200,A @ A.T,NaN,0,0,40000
+complex64,200,200,A @ A.T,inf,0,0,40000
+complex64,200,200,A @ A.T,1e30,0,0,40000
+complex64,200,200,A @ A.T,0,0,0,40000
+complex64,200,200,A @ one column,NaN,0,0,200
+complex64,200,200,A @ one column,inf,0,0,200
+complex64,200,200,A @ one column,1e30,0,0,200
+complex64,200,200,A @ one column,0,0,0,200
+complex64,200,200,one row @ B,NaN,0,0,6
+complex64,200,200,one row @ B,inf,0,0,6
+complex64,200,200,one row @ B,1e30,0,0,6
+complex64,200,200,one row @ B,0,0,0,6
+complex64,200,200,stack of matrices @ B,NaN,0,0,2400
+complex64,200,200,stack of matrices @ B,inf,0,0,2400
+complex64,200,200,stack of matrices @ B,1e30,0,0,2400
+complex64,200,200,stack of matrices @ B,0,0,0,2400
+complex64,200,200,x . x,NaN,0,0,1
+complex64,200,200,x . x,inf,0,0,1
+complex64,200,200,x . x,1e30,0,0,1
+complex64,200,200,x . x,0,0,0,1
+complex64,373,20,"A @ x, rows contiguous",NaN,0,0,373
+complex64,373,20,"A @ x, rows contiguous",inf,0,0,373
+complex64,373,20,"A @ x, rows contiguous",1e30,0,0,373
+complex64,373,20,"A @ x, rows contiguous",0,0,0,373
+complex64,373,20,"A @ x, columns contiguous",NaN,0,0,373
+complex64,373,20,"A @ x, columns contiguous",inf,0,0,373
+complex64,373,20,"A @ x, columns contiguous",1e30,0,0,373
+complex64,373,20,"A @ x, columns contiguous",0,0,0,373
+complex64,373,20,A.T @ y,NaN,0,0,20
+complex64,373,20,A.T @ y,inf,0,0,20
+complex64,373,20,A.T @ y,1e30,0,0,20
+complex64,373,20,A.T @ y,0,0,0,20
+complex64,373,20,y @ A,NaN,0,0,20
+complex64,373,20,y @ A,inf,0,0,20
+complex64,373,20,y @ A,1e30,0,0,20
+complex64,373,20,y @ A,0,0,0,20
+complex64,373,20,"A @ x, A strided (no BLAS)",NaN,0,0,373
+complex64,373,20,"A @ x, A strided (no BLAS)",inf,0,0,373
+complex64,373,20,"A @ x, A strided (no BLAS)",1e30,0,0,373
+complex64,373,20,"A @ x, A strided (no BLAS)",0,0,0,373
+complex64,373,20,"A @ x, x strided",NaN,0,0,373
+complex64,373,20,"A @ x, x strided",inf,0,0,373
+complex64,373,20,"A @ x, x strided",1e30,0,0,373
+complex64,373,20,"A @ x, x strided",0,0,0,373
+complex64,373,20,A @ B,NaN,0,0,2238
+complex64,373,20,A @ B,inf,0,0,2238
+complex64,373,20,A @ B,1e30,0,0,2238
+complex64,373,20,A @ B,0,0,0,2238
+complex64,373,20,A @ A.T,NaN,0,0,139129
+complex64,373,20,A @ A.T,inf,0,0,139129
+complex64,373,20,A @ A.T,1e30,0,0,139129
+complex64,373,20,A @ A.T,0,0,0,139129
+complex64,373,20,A @ one column,NaN,0,0,373
+complex64,373,20,A @ one column,inf,0,0,373
+complex64,373,20,A @ one column,1e30,0,0,373
+complex64,373,20,A @ one column,0,0,0,373
+complex64,373,20,one row @ B,NaN,0,0,6
+complex64,373,20,one row @ B,inf,0,0,6
+complex64,373,20,one row @ B,1e30,0,0,6
+complex64,373,20,one row @ B,0,0,0,6
+complex64,373,20,stack of matrices @ B,NaN,0,0,4476
+complex64,373,20,stack of matrices @ B,inf,0,0,4476
+complex64,373,20,stack of matrices @ B,1e30,0,0,4476
+complex64,373,20,stack of matrices @ B,0,0,0,4476
+complex64,373,20,x . x,NaN,0,0,1
+complex64,373,20,x . x,inf,0,0,1
+complex64,373,20,x . x,1e30,0,0,1
+complex64,373,20,x . x,0,0,0,1
+complex64,2000,30,"A @ x, rows contiguous",NaN,0,0,2000
+complex64,2000,30,"A @ x, rows contiguous",inf,0,0,2000
+complex64,2000,30,"A @ x, rows contiguous",1e30,0,0,2000
+complex64,2000,30,"A @ x, rows contiguous",0,0,0,2000
+complex64,2000,30,"A @ x, columns contiguous",NaN,0,0,2000
+complex64,2000,30,"A @ x, columns contiguous",inf,0,0,2000
+complex64,2000,30,"A @ x, columns contiguous",1e30,0,0,2000
+complex64,2000,30,"A @ x, columns contiguous",0,0,0,2000
+complex64,2000,30,A.T @ y,NaN,0,0,30
+complex64,2000,30,A.T @ y,inf,0,0,30
+complex64,2000,30,A.T @ y,1e30,0,0,30
+complex64,2000,30,A.T @ y,0,0,0,30
+complex64,2000,30,y @ A,NaN,0,0,30
+complex64,2000,30,y @ A,inf,0,0,30
+complex64,2000,30,y @ A,1e30,0,0,30
+complex64,2000,30,y @ A,0,0,0,30
+complex64,2000,30,"A @ x, A strided (no BLAS)",NaN,0,0,2000
+complex64,2000,30,"A @ x, A strided (no BLAS)",inf,0,0,2000
+complex64,2000,30,"A @ x, A strided (no BLAS)",1e30,0,0,2000
+complex64,2000,30,"A @ x, A strided (no BLAS)",0,0,0,2000
+complex64,2000,30,"A @ x, x strided",NaN,0,0,2000
+complex64,2000,30,"A @ x, x strided",inf,0,0,2000
+complex64,2000,30,"A @ x, x strided",1e30,0,0,2000
+complex64,2000,30,"A @ x, x strided",0,0,0,2000
+complex64,2000,30,A @ B,NaN,0,0,12000
+complex64,2000,30,A @ B,inf,0,0,12000
+complex64,2000,30,A @ B,1e30,0,0,12000
+complex64,2000,30,A @ B,0,0,0,12000
+complex64,2000,30,A @ one column,NaN,0,0,2000
+complex64,2000,30,A @ one column,inf,0,0,2000
+complex64,2000,30,A @ one column,1e30,0,0,2000
+complex64,2000,30,A @ one column,0,0,0,2000
+complex64,2000,30,one row @ B,NaN,0,0,6
+complex64,2000,30,one row @ B,inf,0,0,6
+complex64,2000,30,one row @ B,1e30,0,0,6
+complex64,2000,30,one row @ B,0,0,0,6
+complex64,2000,30,stack of matrices @ B,NaN,0,0,24000
+complex64,2000,30,stack of matrices @ B,inf,0,0,24000
+complex64,2000,30,stack of matrices @ B,1e30,0,0,24000
+complex64,2000,30,stack of matrices @ B,0,0,0,24000
+complex64,2000,30,x . x,NaN,0,0,1
+complex64,2000,30,x . x,inf,0,0,1
+complex64,2000,30,x . x,1e30,0,0,1
+complex64,2000,30,x . x,0,0,0,1
+complex64,20001,80,"A @ x, rows contiguous",NaN,0,0,20001
+complex64,20001,80,"A @ x, rows contiguous",inf,0,0,20001
+complex64,20001,80,"A @ x, rows contiguous",1e30,0,0,20001
+complex64,20001,80,"A @ x, rows contiguous",0,0,0,20001
+complex64,20001,80,"A @ x, columns contiguous",NaN,0,0,20001
+complex64,20001,80,"A @ x, columns contiguous",inf,0,0,20001
+complex64,20001,80,"A @ x, columns contiguous",1e30,0,0,20001
+complex64,20001,80,"A @ x, columns contiguous",0,0,0,20001
+complex64,20001,80,A.T @ y,NaN,0,0,80
+complex64,20001,80,A.T @ y,inf,0,0,80
+complex64,20001,80,A.T @ y,1e30,0,0,80
+complex64,20001,80,A.T @ y,0,0,0,80
+complex64,20001,80,y @ A,NaN,0,0,80
+complex64,20001,80,y @ A,inf,0,0,80
+complex64,20001,80,y @ A,1e30,0,0,80
+complex64,20001,80,y @ A,0,0,0,80
+complex64,20001,80,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+complex64,20001,80,"A @ x, A strided (no BLAS)",inf,0,0,20001
+complex64,20001,80,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+complex64,20001,80,"A @ x, A strided (no BLAS)",0,0,0,20001
+complex64,20001,80,"A @ x, x strided",NaN,0,0,20001
+complex64,20001,80,"A @ x, x strided",inf,0,0,20001
+complex64,20001,80,"A @ x, x strided",1e30,0,0,20001
+complex64,20001,80,"A @ x, x strided",0,0,0,20001
+complex64,20001,80,A @ B,NaN,0,0,120006
+complex64,20001,80,A @ B,inf,0,0,120006
+complex64,20001,80,A @ B,1e30,0,0,120006
+complex64,20001,80,A @ B,0,0,0,120006
+complex64,20001,80,A @ one column,NaN,0,0,20001
+complex64,20001,80,A @ one column,inf,0,0,20001
+complex64,20001,80,A @ one column,1e30,0,0,20001
+complex64,20001,80,A @ one column,0,0,0,20001
+complex64,20001,80,one row @ B,NaN,0,0,6
+complex64,20001,80,one row @ B,inf,0,0,6
+complex64,20001,80,one row @ B,1e30,0,0,6
+complex64,20001,80,one row @ B,0,0,0,6
+complex64,20001,80,stack of matrices @ B,NaN,0,0,240012
+complex64,20001,80,stack of matrices @ B,inf,0,0,240012
+complex64,20001,80,stack of matrices @ B,1e30,0,0,240012
+complex64,20001,80,stack of matrices @ B,0,0,0,240012
+complex64,20001,80,x . x,NaN,0,0,1
+complex64,20001,80,x . x,inf,0,0,1
+complex64,20001,80,x . x,1e30,0,0,1
+complex64,20001,80,x . x,0,0,0,1
+complex64,20001,320,"A @ x, rows contiguous",NaN,0,0,20001
+complex64,20001,320,"A @ x, rows contiguous",inf,0,0,20001
+complex64,20001,320,"A @ x, rows contiguous",1e30,0,0,20001
+complex64,20001,320,"A @ x, rows contiguous",0,0,0,20001
+complex64,20001,320,"A @ x, columns contiguous",NaN,0,0,20001
+complex64,20001,320,"A @ x, columns contiguous",inf,0,0,20001
+complex64,20001,320,"A @ x, columns contiguous",1e30,0,0,20001
+complex64,20001,320,"A @ x, columns contiguous",0,0,0,20001
+complex64,20001,320,A.T @ y,NaN,0,0,320
+complex64,20001,320,A.T @ y,inf,0,0,320
+complex64,20001,320,A.T @ y,1e30,0,0,320
+complex64,20001,320,A.T @ y,0,0,0,320
+complex64,20001,320,y @ A,NaN,0,0,320
+complex64,20001,320,y @ A,inf,0,0,320
+complex64,20001,320,y @ A,1e30,0,0,320
+complex64,20001,320,y @ A,0,0,0,320
+complex64,20001,320,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+complex64,20001,320,"A @ x, A strided (no BLAS)",inf,0,0,20001
+complex64,20001,320,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+complex64,20001,320,"A @ x, A strided (no BLAS)",0,0,0,20001
+complex64,20001,320,"A @ x, x strided",NaN,0,0,20001
+complex64,20001,320,"A @ x, x strided",inf,0,0,20001
+complex64,20001,320,"A @ x, x strided",1e30,0,0,20001
+complex64,20001,320,"A @ x, x strided",0,0,0,20001
+complex64,20001,320,A @ B,NaN,0,0,120006
+complex64,20001,320,A @ B,inf,0,0,120006
+complex64,20001,320,A @ B,1e30,0,0,120006
+complex64,20001,320,A @ B,0,0,0,120006
+complex64,20001,320,A @ one column,NaN,0,0,20001
+complex64,20001,320,A @ one column,inf,0,0,20001
+complex64,20001,320,A @ one column,1e30,0,0,20001
+complex64,20001,320,A @ one column,0,0,0,20001
+complex64,20001,320,one row @ B,NaN,0,0,6
+complex64,20001,320,one row @ B,inf,0,0,6
+complex64,20001,320,one row @ B,1e30,0,0,6
+complex64,20001,320,one row @ B,0,0,0,6
+complex64,20001,320,stack of matrices @ B,NaN,0,0,240012
+complex64,20001,320,stack of matrices @ B,inf,0,0,240012
+complex64,20001,320,stack of matrices @ B,1e30,0,0,240012
+complex64,20001,320,stack of matrices @ B,0,0,0,240012
+complex64,20001,320,x . x,NaN,0,0,1
+complex64,20001,320,x . x,inf,0,0,1
+complex64,20001,320,x . x,1e30,0,0,1
+complex64,20001,320,x . x,0,0,0,1
+complex128,2,2,"A @ x, rows contiguous",NaN,0,0,2
+complex128,2,2,"A @ x, rows contiguous",inf,0,0,2
+complex128,2,2,"A @ x, rows contiguous",1e30,0,0,2
+complex128,2,2,"A @ x, rows contiguous",0,0,0,2
+complex128,2,2,"A @ x, columns contiguous",NaN,0,0,2
+complex128,2,2,"A @ x, columns contiguous",inf,0,0,2
+complex128,2,2,"A @ x, columns contiguous",1e30,0,0,2
+complex128,2,2,"A @ x, columns contiguous",0,0,0,2
+complex128,2,2,A.T @ y,NaN,0,0,2
+complex128,2,2,A.T @ y,inf,0,0,2
+complex128,2,2,A.T @ y,1e30,0,0,2
+complex128,2,2,A.T @ y,0,0,0,2
+complex128,2,2,y @ A,NaN,0,0,2
+complex128,2,2,y @ A,inf,0,0,2
+complex128,2,2,y @ A,1e30,0,0,2
+complex128,2,2,y @ A,0,0,0,2
+complex128,2,2,"A @ x, A strided (no BLAS)",NaN,0,0,2
+complex128,2,2,"A @ x, A strided (no BLAS)",inf,0,0,2
+complex128,2,2,"A @ x, A strided (no BLAS)",1e30,0,0,2
+complex128,2,2,"A @ x, A strided (no BLAS)",0,0,0,2
+complex128,2,2,"A @ x, x strided",NaN,0,0,2
+complex128,2,2,"A @ x, x strided",inf,0,0,2
+complex128,2,2,"A @ x, x strided",1e30,0,0,2
+complex128,2,2,"A @ x, x strided",0,0,0,2
+complex128,2,2,A @ B,NaN,0,0,12
+complex128,2,2,A @ B,inf,0,0,12
+complex128,2,2,A @ B,1e30,0,0,12
+complex128,2,2,A @ B,0,0,0,12
+complex128,2,2,A @ A.T,NaN,0,0,4
+complex128,2,2,A @ A.T,inf,0,0,4
+complex128,2,2,A @ A.T,1e30,0,0,4
+complex128,2,2,A @ A.T,0,0,0,4
+complex128,2,2,A @ one column,NaN,0,0,2
+complex128,2,2,A @ one column,inf,0,0,2
+complex128,2,2,A @ one column,1e30,0,0,2
+complex128,2,2,A @ one column,0,0,0,2
+complex128,2,2,one row @ B,NaN,0,0,6
+complex128,2,2,one row @ B,inf,0,0,6
+complex128,2,2,one row @ B,1e30,0,0,6
+complex128,2,2,one row @ B,0,0,0,6
+complex128,2,2,stack of matrices @ B,NaN,0,0,24
+complex128,2,2,stack of matrices @ B,inf,0,0,24
+complex128,2,2,stack of matrices @ B,1e30,0,0,24
+complex128,2,2,stack of matrices @ B,0,0,0,24
+complex128,2,2,x . x,NaN,0,0,1
+complex128,2,2,x . x,inf,0,0,1
+complex128,2,2,x . x,1e30,0,0,1
+complex128,2,2,x . x,0,0,0,1
+complex128,4,4,"A @ x, rows contiguous",NaN,0,0,4
+complex128,4,4,"A @ x, rows contiguous",inf,0,0,4
+complex128,4,4,"A @ x, rows contiguous",1e30,0,0,4
+complex128,4,4,"A @ x, rows contiguous",0,0,0,4
+complex128,4,4,"A @ x, columns contiguous",NaN,0,0,4
+complex128,4,4,"A @ x, columns contiguous",inf,0,0,4
+complex128,4,4,"A @ x, columns contiguous",1e30,0,0,4
+complex128,4,4,"A @ x, columns contiguous",0,0,0,4
+complex128,4,4,A.T @ y,NaN,0,0,4
+complex128,4,4,A.T @ y,inf,0,0,4
+complex128,4,4,A.T @ y,1e30,0,0,4
+complex128,4,4,A.T @ y,0,0,0,4
+complex128,4,4,y @ A,NaN,0,0,4
+complex128,4,4,y @ A,inf,0,0,4
+complex128,4,4,y @ A,1e30,0,0,4
+complex128,4,4,y @ A,0,0,0,4
+complex128,4,4,"A @ x, A strided (no BLAS)",NaN,0,0,4
+complex128,4,4,"A @ x, A strided (no BLAS)",inf,0,0,4
+complex128,4,4,"A @ x, A strided (no BLAS)",1e30,0,0,4
+complex128,4,4,"A @ x, A strided (no BLAS)",0,0,0,4
+complex128,4,4,"A @ x, x strided",NaN,0,0,4
+complex128,4,4,"A @ x, x strided",inf,0,0,4
+complex128,4,4,"A @ x, x strided",1e30,0,0,4
+complex128,4,4,"A @ x, x strided",0,0,0,4
+complex128,4,4,A @ B,NaN,0,0,24
+complex128,4,4,A @ B,inf,0,0,24
+complex128,4,4,A @ B,1e30,0,0,24
+complex128,4,4,A @ B,0,0,0,24
+complex128,4,4,A @ A.T,NaN,0,0,16
+complex128,4,4,A @ A.T,inf,0,0,16
+complex128,4,4,A @ A.T,1e30,0,0,16
+complex128,4,4,A @ A.T,0,0,0,16
+complex128,4,4,A @ one column,NaN,0,0,4
+complex128,4,4,A @ one column,inf,0,0,4
+complex128,4,4,A @ one column,1e30,0,0,4
+complex128,4,4,A @ one column,0,0,0,4
+complex128,4,4,one row @ B,NaN,0,0,6
+complex128,4,4,one row @ B,inf,0,0,6
+complex128,4,4,one row @ B,1e30,0,0,6
+complex128,4,4,one row @ B,0,0,0,6
+complex128,4,4,stack of matrices @ B,NaN,0,0,48
+complex128,4,4,stack of matrices @ B,inf,0,0,48
+complex128,4,4,stack of matrices @ B,1e30,0,0,48
+complex128,4,4,stack of matrices @ B,0,0,0,48
+complex128,4,4,x . x,NaN,0,0,1
+complex128,4,4,x . x,inf,0,0,1
+complex128,4,4,x . x,1e30,0,0,1
+complex128,4,4,x . x,0,0,0,1
+complex128,8,8,"A @ x, rows contiguous",NaN,0,0,8
+complex128,8,8,"A @ x, rows contiguous",inf,0,0,8
+complex128,8,8,"A @ x, rows contiguous",1e30,0,0,8
+complex128,8,8,"A @ x, rows contiguous",0,0,0,8
+complex128,8,8,"A @ x, columns contiguous",NaN,0,0,8
+complex128,8,8,"A @ x, columns contiguous",inf,0,0,8
+complex128,8,8,"A @ x, columns contiguous",1e30,0,0,8
+complex128,8,8,"A @ x, columns contiguous",0,0,0,8
+complex128,8,8,A.T @ y,NaN,0,0,8
+complex128,8,8,A.T @ y,inf,0,0,8
+complex128,8,8,A.T @ y,1e30,0,0,8
+complex128,8,8,A.T @ y,0,0,0,8
+complex128,8,8,y @ A,NaN,0,0,8
+complex128,8,8,y @ A,inf,0,0,8
+complex128,8,8,y @ A,1e30,0,0,8
+complex128,8,8,y @ A,0,0,0,8
+complex128,8,8,"A @ x, A strided (no BLAS)",NaN,0,0,8
+complex128,8,8,"A @ x, A strided (no BLAS)",inf,0,0,8
+complex128,8,8,"A @ x, A strided (no BLAS)",1e30,0,0,8
+complex128,8,8,"A @ x, A strided (no BLAS)",0,0,0,8
+complex128,8,8,"A @ x, x strided",NaN,0,0,8
+complex128,8,8,"A @ x, x strided",inf,0,0,8
+complex128,8,8,"A @ x, x strided",1e30,0,0,8
+complex128,8,8,"A @ x, x strided",0,0,0,8
+complex128,8,8,A @ B,NaN,0,0,48
+complex128,8,8,A @ B,inf,0,0,48
+complex128,8,8,A @ B,1e30,0,0,48
+complex128,8,8,A @ B,0,0,0,48
+complex128,8,8,A @ A.T,NaN,0,0,64
+complex128,8,8,A @ A.T,inf,0,0,64
+complex128,8,8,A @ A.T,1e30,0,0,64
+complex128,8,8,A @ A.T,0,0,0,64
+complex128,8,8,A @ one column,NaN,0,0,8
+complex128,8,8,A @ one column,inf,0,0,8
+complex128,8,8,A @ one column,1e30,0,0,8
+complex128,8,8,A @ one column,0,0,0,8
+complex128,8,8,one row @ B,NaN,0,0,6
+complex128,8,8,one row @ B,inf,0,0,6
+complex128,8,8,one row @ B,1e30,0,0,6
+complex128,8,8,one row @ B,0,0,0,6
+complex128,8,8,stack of matrices @ B,NaN,0,0,96
+complex128,8,8,stack of matrices @ B,inf,0,0,96
+complex128,8,8,stack of matrices @ B,1e30,0,0,96
+complex128,8,8,stack of matrices @ B,0,0,0,96
+complex128,8,8,x . x,NaN,0,0,1
+complex128,8,8,x . x,inf,0,0,1
+complex128,8,8,x . x,1e30,0,0,1
+complex128,8,8,x . x,0,0,0,1
+complex128,16,16,"A @ x, rows contiguous",NaN,0,0,16
+complex128,16,16,"A @ x, rows contiguous",inf,0,0,16
+complex128,16,16,"A @ x, rows contiguous",1e30,0,0,16
+complex128,16,16,"A @ x, rows contiguous",0,0,0,16
+complex128,16,16,"A @ x, columns contiguous",NaN,0,0,16
+complex128,16,16,"A @ x, columns contiguous",inf,0,0,16
+complex128,16,16,"A @ x, columns contiguous",1e30,0,0,16
+complex128,16,16,"A @ x, columns contiguous",0,0,0,16
+complex128,16,16,A.T @ y,NaN,0,0,16
+complex128,16,16,A.T @ y,inf,0,0,16
+complex128,16,16,A.T @ y,1e30,0,0,16
+complex128,16,16,A.T @ y,0,0,0,16
+complex128,16,16,y @ A,NaN,0,0,16
+complex128,16,16,y @ A,inf,0,0,16
+complex128,16,16,y @ A,1e30,0,0,16
+complex128,16,16,y @ A,0,0,0,16
+complex128,16,16,"A @ x, A strided (no BLAS)",NaN,0,0,16
+complex128,16,16,"A @ x, A strided (no BLAS)",inf,0,0,16
+complex128,16,16,"A @ x, A strided (no BLAS)",1e30,0,0,16
+complex128,16,16,"A @ x, A strided (no BLAS)",0,0,0,16
+complex128,16,16,"A @ x, x strided",NaN,0,0,16
+complex128,16,16,"A @ x, x strided",inf,0,0,16
+complex128,16,16,"A @ x, x strided",1e30,0,0,16
+complex128,16,16,"A @ x, x strided",0,0,0,16
+complex128,16,16,A @ B,NaN,0,0,96
+complex128,16,16,A @ B,inf,0,0,96
+complex128,16,16,A @ B,1e30,0,0,96
+complex128,16,16,A @ B,0,0,0,96
+complex128,16,16,A @ A.T,NaN,0,0,256
+complex128,16,16,A @ A.T,inf,0,0,256
+complex128,16,16,A @ A.T,1e30,0,0,256
+complex128,16,16,A @ A.T,0,0,0,256
+complex128,16,16,A @ one column,NaN,0,0,16
+complex128,16,16,A @ one column,inf,0,0,16
+complex128,16,16,A @ one column,1e30,0,0,16
+complex128,16,16,A @ one column,0,0,0,16
+complex128,16,16,one row @ B,NaN,0,0,6
+complex128,16,16,one row @ B,inf,0,0,6
+complex128,16,16,one row @ B,1e30,0,0,6
+complex128,16,16,one row @ B,0,0,0,6
+complex128,16,16,stack of matrices @ B,NaN,0,0,192
+complex128,16,16,stack of matrices @ B,inf,0,0,192
+complex128,16,16,stack of matrices @ B,1e30,0,0,192
+complex128,16,16,stack of matrices @ B,0,0,0,192
+complex128,16,16,x . x,NaN,0,0,1
+complex128,16,16,x . x,inf,0,0,1
+complex128,16,16,x . x,1e30,0,0,1
+complex128,16,16,x . x,0,0,0,1
+complex128,100,104,"A @ x, rows contiguous",NaN,0,0,100
+complex128,100,104,"A @ x, rows contiguous",inf,0,0,100
+complex128,100,104,"A @ x, rows contiguous",1e30,0,0,100
+complex128,100,104,"A @ x, rows contiguous",0,0,0,100
+complex128,100,104,"A @ x, columns contiguous",NaN,0,0,100
+complex128,100,104,"A @ x, columns contiguous",inf,0,0,100
+complex128,100,104,"A @ x, columns contiguous",1e30,0,0,100
+complex128,100,104,"A @ x, columns contiguous",0,0,0,100
+complex128,100,104,A.T @ y,NaN,0,0,104
+complex128,100,104,A.T @ y,inf,0,0,104
+complex128,100,104,A.T @ y,1e30,0,0,104
+complex128,100,104,A.T @ y,0,0,0,104
+complex128,100,104,y @ A,NaN,0,0,104
+complex128,100,104,y @ A,inf,0,0,104
+complex128,100,104,y @ A,1e30,0,0,104
+complex128,100,104,y @ A,0,0,0,104
+complex128,100,104,"A @ x, A strided (no BLAS)",NaN,0,0,100
+complex128,100,104,"A @ x, A strided (no BLAS)",inf,0,0,100
+complex128,100,104,"A @ x, A strided (no BLAS)",1e30,0,0,100
+complex128,100,104,"A @ x, A strided (no BLAS)",0,0,0,100
+complex128,100,104,"A @ x, x strided",NaN,0,0,100
+complex128,100,104,"A @ x, x strided",inf,0,0,100
+complex128,100,104,"A @ x, x strided",1e30,0,0,100
+complex128,100,104,"A @ x, x strided",0,0,0,100
+complex128,100,104,A @ B,NaN,0,0,600
+complex128,100,104,A @ B,inf,0,0,600
+complex128,100,104,A @ B,1e30,0,0,600
+complex128,100,104,A @ B,0,0,0,600
+complex128,100,104,A @ A.T,NaN,0,0,10000
+complex128,100,104,A @ A.T,inf,0,0,10000
+complex128,100,104,A @ A.T,1e30,0,0,10000
+complex128,100,104,A @ A.T,0,0,0,10000
+complex128,100,104,A @ one column,NaN,0,0,100
+complex128,100,104,A @ one column,inf,0,0,100
+complex128,100,104,A @ one column,1e30,0,0,100
+complex128,100,104,A @ one column,0,0,0,100
+complex128,100,104,one row @ B,NaN,0,0,6
+complex128,100,104,one row @ B,inf,0,0,6
+complex128,100,104,one row @ B,1e30,0,0,6
+complex128,100,104,one row @ B,0,0,0,6
+complex128,100,104,stack of matrices @ B,NaN,0,0,1200
+complex128,100,104,stack of matrices @ B,inf,0,0,1200
+complex128,100,104,stack of matrices @ B,1e30,0,0,1200
+complex128,100,104,stack of matrices @ B,0,0,0,1200
+complex128,100,104,x . x,NaN,0,0,1
+complex128,100,104,x . x,inf,0,0,1
+complex128,100,104,x . x,1e30,0,0,1
+complex128,100,104,x . x,0,0,0,1
+complex128,200,200,"A @ x, rows contiguous",NaN,0,0,200
+complex128,200,200,"A @ x, rows contiguous",inf,0,0,200
+complex128,200,200,"A @ x, rows contiguous",1e30,0,0,200
+complex128,200,200,"A @ x, rows contiguous",0,0,0,200
+complex128,200,200,"A @ x, columns contiguous",NaN,0,0,200
+complex128,200,200,"A @ x, columns contiguous",inf,0,0,200
+complex128,200,200,"A @ x, columns contiguous",1e30,0,0,200
+complex128,200,200,"A @ x, columns contiguous",0,0,0,200
+complex128,200,200,A.T @ y,NaN,0,0,200
+complex128,200,200,A.T @ y,inf,0,0,200
+complex128,200,200,A.T @ y,1e30,0,0,200
+complex128,200,200,A.T @ y,0,0,0,200
+complex128,200,200,y @ A,NaN,0,0,200
+complex128,200,200,y @ A,inf,0,0,200
+complex128,200,200,y @ A,1e30,0,0,200
+complex128,200,200,y @ A,0,0,0,200
+complex128,200,200,"A @ x, A strided (no BLAS)",NaN,0,0,200
+complex128,200,200,"A @ x, A strided (no BLAS)",inf,0,0,200
+complex128,200,200,"A @ x, A strided (no BLAS)",1e30,0,0,200
+complex128,200,200,"A @ x, A strided (no BLAS)",0,0,0,200
+complex128,200,200,"A @ x, x strided",NaN,0,0,200
+complex128,200,200,"A @ x, x strided",inf,0,0,200
+complex128,200,200,"A @ x, x strided",1e30,0,0,200
+complex128,200,200,"A @ x, x strided",0,0,0,200
+complex128,200,200,A @ B,NaN,0,0,1200
+complex128,200,200,A @ B,inf,0,0,1200
+complex128,200,200,A @ B,1e30,0,0,1200
+complex128,200,200,A @ B,0,0,0,1200
+complex128,200,200,A @ A.T,NaN,0,0,40000
+complex128,200,200,A @ A.T,inf,0,0,40000
+complex128,200,200,A @ A.T,1e30,0,0,40000
+complex128,200,200,A @ A.T,0,0,0,40000
+complex128,200,200,A @ one column,NaN,0,0,200
+complex128,200,200,A @ one column,inf,0,0,200
+complex128,200,200,A @ one column,1e30,0,0,200
+complex128,200,200,A @ one column,0,0,0,200
+complex128,200,200,one row @ B,NaN,0,0,6
+complex128,200,200,one row @ B,inf,0,0,6
+complex128,200,200,one row @ B,1e30,0,0,6
+complex128,200,200,one row @ B,0,0,0,6
+complex128,200,200,stack of matrices @ B,NaN,0,0,2400
+complex128,200,200,stack of matrices @ B,inf,0,0,2400
+complex128,200,200,stack of matrices @ B,1e30,0,0,2400
+complex128,200,200,stack of matrices @ B,0,0,0,2400
+complex128,200,200,x . x,NaN,0,0,1
+complex128,200,200,x . x,inf,0,0,1
+complex128,200,200,x . x,1e30,0,0,1
+complex128,200,200,x . x,0,0,0,1
+complex128,373,20,"A @ x, rows contiguous",NaN,0,0,373
+complex128,373,20,"A @ x, rows contiguous",inf,0,0,373
+complex128,373,20,"A @ x, rows contiguous",1e30,0,0,373
+complex128,373,20,"A @ x, rows contiguous",0,0,0,373
+complex128,373,20,"A @ x, columns contiguous",NaN,0,0,373
+complex128,373,20,"A @ x, columns contiguous",inf,0,0,373
+complex128,373,20,"A @ x, columns contiguous",1e30,0,0,373
+complex128,373,20,"A @ x, columns contiguous",0,0,0,373
+complex128,373,20,A.T @ y,NaN,0,0,20
+complex128,373,20,A.T @ y,inf,0,0,20
+complex128,373,20,A.T @ y,1e30,0,0,20
+complex128,373,20,A.T @ y,0,0,0,20
+complex128,373,20,y @ A,NaN,0,0,20
+complex128,373,20,y @ A,inf,0,0,20
+complex128,373,20,y @ A,1e30,0,0,20
+complex128,373,20,y @ A,0,0,0,20
+complex128,373,20,"A @ x, A strided (no BLAS)",NaN,0,0,373
+complex128,373,20,"A @ x, A strided (no BLAS)",inf,0,0,373
+complex128,373,20,"A @ x, A strided (no BLAS)",1e30,0,0,373
+complex128,373,20,"A @ x, A strided (no BLAS)",0,0,0,373
+complex128,373,20,"A @ x, x strided",NaN,0,0,373
+complex128,373,20,"A @ x, x strided",inf,0,0,373
+complex128,373,20,"A @ x, x strided",1e30,0,0,373
+complex128,373,20,"A @ x, x strided",0,0,0,373
+complex128,373,20,A @ B,NaN,0,0,2238
+complex128,373,20,A @ B,inf,0,0,2238
+complex128,373,20,A @ B,1e30,0,0,2238
+complex128,373,20,A @ B,0,0,0,2238
+complex128,373,20,A @ A.T,NaN,0,0,139129
+complex128,373,20,A @ A.T,inf,0,0,139129
+complex128,373,20,A @ A.T,1e30,0,0,139129
+complex128,373,20,A @ A.T,0,0,0,139129
+complex128,373,20,A @ one column,NaN,0,0,373
+complex128,373,20,A @ one column,inf,0,0,373
+complex128,373,20,A @ one column,1e30,0,0,373
+complex128,373,20,A @ one column,0,0,0,373
+complex128,373,20,one row @ B,NaN,0,0,6
+complex128,373,20,one row @ B,inf,0,0,6
+complex128,373,20,one row @ B,1e30,0,0,6
+complex128,373,20,one row @ B,0,0,0,6
+complex128,373,20,stack of matrices @ B,NaN,0,0,4476
+complex128,373,20,stack of matrices @ B,inf,0,0,4476
+complex128,373,20,stack of matrices @ B,1e30,0,0,4476
+complex128,373,20,stack of matrices @ B,0,0,0,4476
+complex128,373,20,x . x,NaN,0,0,1
+complex128,373,20,x . x,inf,0,0,1
+complex128,373,20,x . x,1e30,0,0,1
+complex128,373,20,x . x,0,0,0,1
+complex128,2000,30,"A @ x, rows contiguous",NaN,0,0,2000
+complex128,2000,30,"A @ x, rows contiguous",inf,0,0,2000
+complex128,2000,30,"A @ x, rows contiguous",1e30,0,0,2000
+complex128,2000,30,"A @ x, rows contiguous",0,0,0,2000
+complex128,2000,30,"A @ x, columns contiguous",NaN,0,0,2000
+complex128,2000,30,"A @ x, columns contiguous",inf,0,0,2000
+complex128,2000,30,"A @ x, columns contiguous",1e30,0,0,2000
+complex128,2000,30,"A @ x, columns contiguous",0,0,0,2000
+complex128,2000,30,A.T @ y,NaN,0,0,30
+complex128,2000,30,A.T @ y,inf,0,0,30
+complex128,2000,30,A.T @ y,1e30,0,0,30
+complex128,2000,30,A.T @ y,0,0,0,30
+complex128,2000,30,y @ A,NaN,0,0,30
+complex128,2000,30,y @ A,inf,0,0,30
+complex128,2000,30,y @ A,1e30,0,0,30
+complex128,2000,30,y @ A,0,0,0,30
+complex128,2000,30,"A @ x, A strided (no BLAS)",NaN,0,0,2000
+complex128,2000,30,"A @ x, A strided (no BLAS)",inf,0,0,2000
+complex128,2000,30,"A @ x, A strided (no BLAS)",1e30,0,0,2000
+complex128,2000,30,"A @ x, A strided (no BLAS)",0,0,0,2000
+complex128,2000,30,"A @ x, x strided",NaN,0,0,2000
+complex128,2000,30,"A @ x, x strided",inf,0,0,2000
+complex128,2000,30,"A @ x, x strided",1e30,0,0,2000
+complex128,2000,30,"A @ x, x strided",0,0,0,2000
+complex128,2000,30,A @ B,NaN,0,0,12000
+complex128,2000,30,A @ B,inf,0,0,12000
+complex128,2000,30,A @ B,1e30,0,0,12000
+complex128,2000,30,A @ B,0,0,0,12000
+complex128,2000,30,A @ one column,NaN,0,0,2000
+complex128,2000,30,A @ one column,inf,0,0,2000
+complex128,2000,30,A @ one column,1e30,0,0,2000
+complex128,2000,30,A @ one column,0,0,0,2000
+complex128,2000,30,one row @ B,NaN,0,0,6
+complex128,2000,30,one row @ B,inf,0,0,6
+complex128,2000,30,one row @ B,1e30,0,0,6
+complex128,2000,30,one row @ B,0,0,0,6
+complex128,2000,30,stack of matrices @ B,NaN,0,0,24000
+complex128,2000,30,stack of matrices @ B,inf,0,0,24000
+complex128,2000,30,stack of matrices @ B,1e30,0,0,24000
+complex128,2000,30,stack of matrices @ B,0,0,0,24000
+complex128,2000,30,x . x,NaN,0,0,1
+complex128,2000,30,x . x,inf,0,0,1
+complex128,2000,30,x . x,1e30,0,0,1
+complex128,2000,30,x . x,0,0,0,1
+complex128,20001,80,"A @ x, rows contiguous",NaN,0,0,20001
+complex128,20001,80,"A @ x, rows contiguous",inf,0,0,20001
+complex128,20001,80,"A @ x, rows contiguous",1e30,0,0,20001
+complex128,20001,80,"A @ x, rows contiguous",0,0,0,20001
+complex128,20001,80,"A @ x, columns contiguous",NaN,0,0,20001
+complex128,20001,80,"A @ x, columns contiguous",inf,0,0,20001
+complex128,20001,80,"A @ x, columns contiguous",1e30,0,0,20001
+complex128,20001,80,"A @ x, columns contiguous",0,0,0,20001
+complex128,20001,80,A.T @ y,NaN,0,0,80
+complex128,20001,80,A.T @ y,inf,0,0,80
+complex128,20001,80,A.T @ y,1e30,0,0,80
+complex128,20001,80,A.T @ y,0,0,0,80
+complex128,20001,80,y @ A,NaN,0,0,80
+complex128,20001,80,y @ A,inf,0,0,80
+complex128,20001,80,y @ A,1e30,0,0,80
+complex128,20001,80,y @ A,0,0,0,80
+complex128,20001,80,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+complex128,20001,80,"A @ x, A strided (no BLAS)",inf,0,0,20001
+complex128,20001,80,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+complex128,20001,80,"A @ x, A strided (no BLAS)",0,0,0,20001
+complex128,20001,80,"A @ x, x strided",NaN,0,0,20001
+complex128,20001,80,"A @ x, x strided",inf,0,0,20001
+complex128,20001,80,"A @ x, x strided",1e30,0,0,20001
+complex128,20001,80,"A @ x, x strided",0,0,0,20001
+complex128,20001,80,A @ B,NaN,0,0,120006
+complex128,20001,80,A @ B,inf,0,0,120006
+complex128,20001,80,A @ B,1e30,0,0,120006
+complex128,20001,80,A @ B,0,0,0,120006
+complex128,20001,80,A @ one column,NaN,0,0,20001
+complex128,20001,80,A @ one column,inf,0,0,20001
+complex128,20001,80,A @ one column,1e30,0,0,20001
+complex128,20001,80,A @ one column,0,0,0,20001
+complex128,20001,80,one row @ B,NaN,0,0,6
+complex128,20001,80,one row @ B,inf,0,0,6
+complex128,20001,80,one row @ B,1e30,0,0,6
+complex128,20001,80,one row @ B,0,0,0,6
+complex128,20001,80,stack of matrices @ B,NaN,0,0,240012
+complex128,20001,80,stack of matrices @ B,inf,0,0,240012
+complex128,20001,80,stack of matrices @ B,1e30,0,0,240012
+complex128,20001,80,stack of matrices @ B,0,0,0,240012
+complex128,20001,80,x . x,NaN,0,0,1
+complex128,20001,80,x . x,inf,0,0,1
+complex128,20001,80,x . x,1e30,0,0,1
+complex128,20001,80,x . x,0,0,0,1
+complex128,20001,320,"A @ x, rows contiguous",NaN,0,0,20001
+complex128,20001,320,"A @ x, rows contiguous",inf,0,0,20001
+complex128,20001,320,"A @ x, rows contiguous",1e30,0,0,20001
+complex128,20001,320,"A @ x, rows contiguous",0,0,0,20001
+complex128,20001,320,"A @ x, columns contiguous",NaN,0,0,20001
+complex128,20001,320,"A @ x, columns contiguous",inf,0,0,20001
+complex128,20001,320,"A @ x, columns contiguous",1e30,0,0,20001
+complex128,20001,320,"A @ x, columns contiguous",0,0,0,20001
+complex128,20001,320,A.T @ y,NaN,0,0,320
+complex128,20001,320,A.T @ y,inf,0,0,320
+complex128,20001,320,A.T @ y,1e30,0,0,320
+complex128,20001,320,A.T @ y,0,0,0,320
+complex128,20001,320,y @ A,NaN,0,0,320
+complex128,20001,320,y @ A,inf,0,0,320
+complex128,20001,320,y @ A,1e30,0,0,320
+complex128,20001,320,y @ A,0,0,0,320
+complex128,20001,320,"A @ x, A strided (no BLAS)",NaN,0,0,20001
+complex128,20001,320,"A @ x, A strided (no BLAS)",inf,0,0,20001
+complex128,20001,320,"A @ x, A strided (no BLAS)",1e30,0,0,20001
+complex128,20001,320,"A @ x, A strided (no BLAS)",0,0,0,20001
+complex128,20001,320,"A @ x, x strided",NaN,0,0,20001
+complex128,20001,320,"A @ x, x strided",inf,0,0,20001
+complex128,20001,320,"A @ x, x strided",1e30,0,0,20001
+complex128,20001,320,"A @ x, x strided",0,0,0,20001
+complex128,20001,320,A @ B,NaN,0,0,120006
+complex128,20001,320,A @ B,inf,0,0,120006
+complex128,20001,320,A @ B,1e30,0,0,120006
+complex128,20001,320,A @ B,0,0,0,120006
+complex128,20001,320,A @ one column,NaN,0,0,20001
+complex128,20001,320,A @ one column,inf,0,0,20001
+complex128,20001,320,A @ one column,1e30,0,0,20001
+complex128,20001,320,A @ one column,0,0,0,20001
+complex128,20001,320,one row @ B,NaN,0,0,6
+complex128,20001,320,one row @ B,inf,0,0,6
+complex128,20001,320,one row @ B,1e30,0,0,6
+complex128,20001,320,one row @ B,0,0,0,6
+complex128,20001,320,stack of matrices @ B,NaN,0,0,240012
+complex128,20001,320,stack of matrices @ B,inf,0,0,240012
+complex128,20001,320,stack of matrices @ B,1e30,0,0,240012
+complex128,20001,320,stack of matrices @ B,0,0,0,240012
+complex128,20001,320,x . x,NaN,0,0,1
+complex128,20001,320,x . x,inf,0,0,1
+complex128,20001,320,x . x,1e30,0,0,1
+complex128,20001,320,x . x,0,0,0,1

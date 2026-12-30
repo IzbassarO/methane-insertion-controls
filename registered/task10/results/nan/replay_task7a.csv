@@ -1,0 +1,16 @@
+target,finished,stopped_at_network,seconds,float32_matrix_vector,of_faulty_size,float64_matrix_vector,float32_matrix_matrix,float64_matrix_matrix,nan_created,nan_came_in,files_written,identical,largest_difference,last_line
+task7a.absorption,True,False,102,0,0,54,0,24,0,0,3,3,0.0,
+task7a.fields,True,False,60,0,0,329,0,14,0,0,2,2,0.0,
+task7a.physics,True,False,97,0,0,609,0,652169,0,0,3,3,0.0,
+task7a.experiment design,True,False,14,0,0,209,0,4,0,0,1,1,0.0,
+task7a.analysis,True,False,89,0,0,287,0,406,0,0,8,8,0.0,
+task7a.posthoc,False,True,27,0,0,609,0,5049,0,0,0,0,,RuntimeError: BLOCKED: the replay may not use the network
+task7a.lattice analyse,True,False,20,0,0,209,0,3428,0,0,1,1,0.0,
+task7a/verify/recompute.py,True,False,26,0,0,45,0,130,0,0,2,2,0.0,
+task7a/verify/compare.py,True,False,67,0,0,323,0,504,0,0,3,3,0.0,
+task7a/verify/artefact/predict.py 60,True,False,11,0,0,632,0,90,0,0,0,0,,
+task7a/verify/artefact/verify.py,False,True,24,0,0,609,0,493,0,0,1,0,,RuntimeError: BLOCKED: the replay may not use the network
+task7a/verify/artefact/generalise.py,False,True,17,0,0,609,0,5660,0,0,1,0,,RuntimeError: BLOCKED: the replay may not use the network
+task7a/verify/artefact/mechanism.py 76,False,True,21,0,0,609,0,3349,0,0,1,0,,RuntimeError: BLOCKED: the replay may not use the network
+task7a/verify/artefact/training_like.py,True,False,25,0,0,289,0,293480,0,0,1,1,0.0,
+task7a.figures,True,False,16,0,0,209,0,27611,0,0,14,14,0.0,

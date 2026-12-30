@@ -1,0 +1,25 @@
+target,file,compared_with_stored
+task4a.analysis dev,task4a/results/confirmatory_dev.csv,identical
+task4a.analysis dev,task4a/results/rates_dev.csv,identical
+task4a.analysis dev,task4a/results/availability_dev.csv,identical
+task4a.analysis dev,task4a/results/verdict_dev.json,identical
+task4a.analysis dev,task4a/results/contrasts_dev.csv,identical
+task4a.analysis test,task4a/results/availability_test.csv,identical
+task4a.analysis test,task4a/results/contrasts_test.csv,identical
+task4a.analysis test,task4a/results/confirmatory_test.csv,identical
+task4a.analysis test,task4a/results/verdict_test.json,identical
+task4a.analysis test,task4a/results/rates_test.csv,identical
+task4a.power,task4a/results/power.csv,identical
+task4a.power,task4a/results/power_go.csv,identical
+task4a.releases local,task4a/results/releases_local_match_posthoc.csv,identical
+task4a.releases local,task4a/results/releases_minus_blanks_posthoc.csv,identical
+task4a.figures test,task4a/figures/fig4_insertion.pdf,identical
+task4a.figures test,task4a/figures/fig4_insertion.png,identical
+task4a.figures test,task4a/figures/fig3_wind_and_availability.png,identical
+task4a.figures test,task4a/figures/fig3_wind_and_availability.pdf,identical
+task4a.figures test,task4a/figures/fig5_real_releases.pdf,identical
+task4a.figures test,task4a/figures/fig5_real_releases.png,identical
+task4a.figures test,task4a/figures/fig1_effects.png,identical
+task4a.figures test,task4a/figures/fig2_curves.pdf,identical
+task4a.figures test,task4a/figures/fig2_curves.png,identical
+task4a.figures test,task4a/figures/fig1_effects.pdf,identical
