@@ -1,0 +1,109 @@
+run,threshold,overpasses_used,measure,overpasses,estimate,low,high
+"no insertion, seed 101",0.5,no release,any alert,49,0.0004049238743116294,0.0,0.0012147716229348883
+"no insertion, seed 101",0.5,no release,localized within 500 m of the release,49,0.0004049238743116294,0.0,0.0012147716229348883
+"no insertion, seed 101",0.5,release,any alert,80,0.06458333333333333,0.02410590277777778,0.11408854166666656
+"no insertion, seed 101",0.5,release,localized within 500 m of the release,80,0.05828373015873016,0.01929563492063492,0.10669642857142855
+"no insertion, seed 101",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.03581603581603581,0.0015262515262515263,0.08852258852258851
+"no insertion, seed 101",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.028306878306878305,0.0,0.08412698412698412
+"no insertion, seed 101",5% false alarms,no release,any alert,49,0.0069646906381600265,0.0012147716229348883,0.015063168124392614
+"no insertion, seed 101",5% false alarms,no release,localized within 500 m of the release,49,0.0069646906381600265,0.0012147716229348883,0.015063168124392614
+"no insertion, seed 101",5% false alarms,release,any alert,80,0.07881944444444444,0.03536706349206349,0.1308531746031746
+"no insertion, seed 101",5% false alarms,release,localized within 500 m of the release,80,0.07251984126984128,0.030505952380952384,0.12326388888888888
+"no insertion, seed 101",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.06145706145706146,0.014346764346764348,0.12281237281237281
+"no insertion, seed 101",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.03756613756613757,0.0,0.10238095238095239
+"10 m insertion, seed 101",0.5,no release,any alert,49,0.12155814706835115,0.06219428247489471,0.1937176060900549
+"10 m insertion, seed 101",0.5,no release,localized within 500 m of the release,49,0.06268221574344023,0.029802397149335923,0.10625202461937155
+"10 m insertion, seed 101",0.5,release,any alert,80,0.2565476190476191,0.18372891865079366,0.3338802083333332
+"10 m insertion, seed 101",0.5,release,localized within 500 m of the release,80,0.18754960317460317,0.12286706349206349,0.25823412698412695
+"10 m insertion, seed 101",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.14936914936914938,0.07956857956857956,0.2307692307692308
+"10 m insertion, seed 101",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.1994708994708995,0.05238095238095238,0.3772552910052905
+"10 m insertion, seed 101",5% false alarms,no release,any alert,49,0.06041464204729511,0.022918691286038226,0.10779073534175575
+"10 m insertion, seed 101",5% false alarms,no release,localized within 500 m of the release,49,0.030936183997408485,0.010932944606413994,0.055636540330417886
+"10 m insertion, seed 101",5% false alarms,release,any alert,80,0.14523809523809525,0.09176587301587302,0.2052579365079365
+"10 m insertion, seed 101",5% false alarms,release,localized within 500 m of the release,80,0.10942460317460319,0.06205357142857143,0.16443576388888878
+"10 m insertion, seed 101",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.06644281644281644,0.03194953194953195,0.10561914936914917
+"10 m insertion, seed 101",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.1037037037037037,0.000529100529100529,0.23650793650793653
+"20 m-grid insertion, seed 101",0.5,no release,any alert,49,0.12908973113054747,0.06672942986718496,0.2024619371558147
+"20 m-grid insertion, seed 101",0.5,no release,localized within 500 m of the release,49,0.0701328150307742,0.030855199222546162,0.11969549724651765
+"20 m-grid insertion, seed 101",0.5,release,any alert,80,0.23229166666666665,0.16478174603174606,0.3040687003968253
+"20 m-grid insertion, seed 101",0.5,release,localized within 500 m of the release,80,0.16200396825396826,0.10322420634920634,0.22708457341269833
+"20 m-grid insertion, seed 101",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.1163003663003663,0.05718101343101342,0.18630698005697985
+"20 m-grid insertion, seed 101",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.18015873015873016,0.043915343915343914,0.34497354497354493
+"20 m-grid insertion, seed 101",5% false alarms,no release,any alert,49,0.059442824748947194,0.022349773242630388,0.10665694849368319
+"20 m-grid insertion, seed 101",5% false alarms,no release,localized within 500 m of the release,49,0.03620019436345967,0.013200518302559118,0.06673145448655654
+"20 m-grid insertion, seed 101",5% false alarms,release,any alert,80,0.14672619047619045,0.09181547619047618,0.20793650793650792
+"20 m-grid insertion, seed 101",5% false alarms,release,localized within 500 m of the release,80,0.11145833333333333,0.06319444444444444,0.1671130952380952
+"20 m-grid insertion, seed 101",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.06868131868131869,0.03286528286528286,0.10958485958485958
+"20 m-grid insertion, seed 101",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.11031746031746031,0.000529100529100529,0.25000661375661326
+"no insertion, seed 102",0.5,no release,any alert,49,0.045351473922902494,0.013929381276320053,0.0847910592808552
+"no insertion, seed 102",0.5,no release,localized within 500 m of the release,49,0.034742468415937804,0.008665370910268871,0.06875607385811468
+"no insertion, seed 102",0.5,release,any alert,80,0.14975198412698412,0.09062375992063491,0.2163702876984126
+"no insertion, seed 102",0.5,release,localized within 500 m of the release,80,0.13864087301587302,0.08174603174603175,0.20287822420634907
+"no insertion, seed 102",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.10378510378510378,0.041819291819291816,0.1766381766381766
+"no insertion, seed 102",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.1894179894179894,0.04285714285714285,0.3584656084656085
+"no insertion, seed 102",5% false alarms,no release,any alert,49,0.04494655004859087,0.013929381276320053,0.08398121153223195
+"no insertion, seed 102",5% false alarms,no release,localized within 500 m of the release,49,0.034742468415937804,0.008665370910268871,0.06875607385811468
+"no insertion, seed 102",5% false alarms,release,any alert,80,0.13492063492063494,0.07941344246031745,0.19851314484126975
+"no insertion, seed 102",5% false alarms,release,localized within 500 m of the release,80,0.12380952380952381,0.07063492063492063,0.1857638888888889
+"no insertion, seed 102",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.0810948310948311,0.03184778184778185,0.14092389092389093
+"no insertion, seed 102",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.18783068783068782,0.04259259259259259,0.3558201058201058
+"10 m insertion, seed 102",0.5,no release,any alert,49,0.11597019760285067,0.06203433754454162,0.1787333981211532
+"10 m insertion, seed 102",0.5,no release,localized within 500 m of the release,49,0.07912212504049239,0.03790087463556851,0.12957563977972142
+"10 m insertion, seed 102",0.5,release,any alert,80,0.23789682539682538,0.17003968253968255,0.3104675099206348
+"10 m insertion, seed 102",0.5,release,localized within 500 m of the release,80,0.1845238095238095,0.12336185515873015,0.2523809523809524
+"10 m insertion, seed 102",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.15893365893365893,0.08435083435083435,0.2410459910459911
+"10 m insertion, seed 102",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.23015873015873015,0.07142857142857142,0.42090608465608415
+"10 m insertion, seed 102",5% false alarms,no release,any alert,49,0.04729510851959831,0.015630061548428893,0.08543893747975381
+"10 m insertion, seed 102",5% false alarms,no release,localized within 500 m of the release,49,0.036038224813735024,0.01004211208292841,0.06859410430839002
+"10 m insertion, seed 102",5% false alarms,release,any alert,80,0.1474702380952381,0.09146825396825396,0.21081349206349204
+"10 m insertion, seed 102",5% false alarms,release,localized within 500 m of the release,80,0.13754960317460319,0.08239087301587303,0.19985119047619046
+"10 m insertion, seed 102",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.12403337403337404,0.057285307285307285,0.20075295075295072
+"10 m insertion, seed 102",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.1552910052910053,0.047089947089947085,0.29444444444444445
+"20 m-grid insertion, seed 102",0.5,no release,any alert,49,0.14310009718172984,0.08195659216067379,0.2127490281827015
+"20 m-grid insertion, seed 102",0.5,no release,localized within 500 m of the release,49,0.09750566893424036,0.050937398769031424,0.1521724165856817
+"20 m-grid insertion, seed 102",0.5,release,any alert,80,0.2368551587301587,0.16716269841269843,0.31116071428571423
+"20 m-grid insertion, seed 102",0.5,release,localized within 500 m of the release,80,0.19052579365079364,0.12941468253968255,0.25808655753968246
+"20 m-grid insertion, seed 102",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.15435490435490434,0.08353683353683353,0.2328067765567763
+"20 m-grid insertion, seed 102",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.2238095238095238,0.07380952380952381,0.4
+"20 m-grid insertion, seed 102",5% false alarms,no release,any alert,49,0.05774214447683835,0.023323615160349857,0.09815354713313897
+"20 m-grid insertion, seed 102",5% false alarms,no release,localized within 500 m of the release,49,0.047376093294460644,0.017654680919987044,0.0826044703595724
+"20 m-grid insertion, seed 102",5% false alarms,release,any alert,80,0.14513888888888887,0.08953373015873017,0.20734126984126985
+"20 m-grid insertion, seed 102",5% false alarms,release,localized within 500 m of the release,80,0.12981150793650795,0.07762896825396826,0.19012896825396824
+"20 m-grid insertion, seed 102",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.10459910459910461,0.04670075295075295,0.17205942205942207
+"20 m-grid insertion, seed 102",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.14603174603174604,0.0373015873015873,0.28572089947089885
+"no insertion, seed 103",0.5,no release,any alert,49,0.024457402008422415,0.0012147716229348883,0.05628441852931649
+"no insertion, seed 103",0.5,no release,localized within 500 m of the release,49,0.014253320375769355,0.0,0.037495950761256884
+"no insertion, seed 103",0.5,release,any alert,80,0.08244047619047619,0.03943452380952381,0.13328497023809513
+"no insertion, seed 103",0.5,release,localized within 500 m of the release,80,0.07445436507936508,0.032688492063492065,0.12400917658730148
+"no insertion, seed 103",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.0292022792022792,0.0,0.06766381766381767
+"no insertion, seed 103",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.0947089947089947,0.000529100529100529,0.2222222222222222
+"no insertion, seed 103",5% false alarms,no release,any alert,49,0.03595724003887269,0.0070436507936507955,0.07264334305150631
+"no insertion, seed 103",5% false alarms,no release,localized within 500 m of the release,49,0.02575315840621963,0.00137674117265954,0.05652939747327485
+"no insertion, seed 103",5% false alarms,release,any alert,80,0.09756944444444446,0.051736111111111115,0.1495052083333332
+"no insertion, seed 103",5% false alarms,release,localized within 500 m of the release,80,0.08953373015873016,0.04528769841269842,0.1409734623015872
+"no insertion, seed 103",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.05636955636955637,0.014346764346764348,0.10765160765160765
+"no insertion, seed 103",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.09894179894179894,0.007936507936507936,0.22302248677248618
+"10 m insertion, seed 103",0.5,no release,any alert,49,0.05174927113702624,0.02186588921282799,0.08867832847424685
+"10 m insertion, seed 103",0.5,no release,localized within 500 m of the release,49,0.03296080336896663,0.010447035957240038,0.06211532231940395
+"10 m insertion, seed 103",0.5,release,any alert,80,0.14875992063492066,0.09488963293650793,0.2087313988095237
+"10 m insertion, seed 103",0.5,release,localized within 500 m of the release,80,0.12306547619047618,0.07152777777777777,0.18204489087301576
+"10 m insertion, seed 103",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.0878103378103378,0.032153032153032154,0.15364265364265361
+"10 m insertion, seed 103",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.11111111111111112,0.014814814814814814,0.24179894179894176
+"10 m insertion, seed 103",5% false alarms,no release,any alert,49,0.03166504697116942,0.008098477486232589,0.062196307094266275
+"10 m insertion, seed 103",5% false alarms,no release,localized within 500 m of the release,49,0.02656300615484289,0.0051830255911888565,0.05515063168124393
+"10 m insertion, seed 103",5% false alarms,release,any alert,80,0.12628968253968254,0.07415550595238095,0.1851202876984126
+"10 m insertion, seed 103",5% false alarms,release,localized within 500 m of the release,80,0.11483134920634921,0.06393725198412697,0.17311507936507936
+"10 m insertion, seed 103",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.07498982498982498,0.023705229955229952,0.13756613756613756
+"10 m insertion, seed 103",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.10978835978835978,0.013492063492063493,0.24047619047619045
+"20 m-grid insertion, seed 103",0.5,no release,any alert,49,0.06316812439261418,0.027615808228053127,0.10625404923874293
+"20 m-grid insertion, seed 103",0.5,no release,localized within 500 m of the release,49,0.032636864269517334,0.01020408163265306,0.06187236799481697
+"20 m-grid insertion, seed 103",0.5,release,any alert,80,0.14330357142857145,0.08883928571428572,0.20416666666666666
+"20 m-grid insertion, seed 103",0.5,release,localized within 500 m of the release,80,0.12172619047619049,0.0695436507936508,0.1827876984126984
+"20 m-grid insertion, seed 103",0.5,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.08424908424908424,0.028591778591778586,0.14977614977614978
+"20 m-grid insertion, seed 103",0.5,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.1478835978835979,0.023544973544973546,0.29656746031745973
+"20 m-grid insertion, seed 103",5% false alarms,no release,any alert,49,0.02648202137998056,0.005344995140913507,0.055069646906381595
+"20 m-grid insertion, seed 103",5% false alarms,no release,localized within 500 m of the release,49,0.02081308713961775,0.0022675736961451248,0.04737609329446064
+"20 m-grid insertion, seed 103",5% false alarms,release,any alert,80,0.11959325396825397,0.06904761904761905,0.1774813988095237
+"20 m-grid insertion, seed 103",5% false alarms,release,localized within 500 m of the release,80,0.10749007936507937,0.057836061507936506,0.16498015873015875
+"20 m-grid insertion, seed 103",5% false alarms,"release, 0.5-1.0 t/h",localized within 500 m of the release,39,0.07295482295482295,0.02177197802197802,0.13532763532763534
+"20 m-grid insertion, seed 103",5% false alarms,"release, 1.0-1.7 t/h",localized within 500 m of the release,15,0.10925925925925925,0.016666666666666666,0.2388888888888889

@@ -1,0 +1,37 @@
+quantity,network,image,value,low,high
+area under the ROC curve against unchanged images,MARS-S2L,incompatible texture,0.9826132581992252,0.9740063589049548,0.9937719142797132
+area under the ROC curve against unchanged images,MARS-S2L,compatible texture,0.5222563232683337,0.505954490977093,0.5365715028305753
+area under the ROC curve against unchanged images,MARS-S2L,sensor-consistent,0.8185640664419351,0.7768027666340086,0.8575990544330561
+area under the ROC curve against unchanged images,"MARS-S2L, trained without simulated plumes",incompatible texture,0.4998418733693191,0.4992109314805732,0.5008617904960119
+area under the ROC curve against unchanged images,"MARS-S2L, trained without simulated plumes",compatible texture,0.504510202761466,0.4998173505949121,0.5085918591854222
+area under the ROC curve against unchanged images,"MARS-S2L, trained without simulated plumes",sensor-consistent,0.678384808343336,0.6484315807132174,0.7382173160891012
+threshold that gives 24 alerts in 373 unchanged images,MARS-S2L,nothing added,0.46972351520844313,,
+localized at this threshold,MARS-S2L,sensor-consistent,0.4450402144772118,,
+localized at this threshold,MARS-S2L,10 m injection,0.9410187667560321,,
+localized at this threshold,MARS-S2L,incompatible texture,0.9463806970509383,,
+threshold that gives 24 alerts in 373 unchanged images,"MARS-S2L, trained without simulated plumes",nothing added,0.05003472857538327,,
+localized at this threshold,"MARS-S2L, trained without simulated plumes",sensor-consistent,0.2707774798927614,,
+localized at this threshold,"MARS-S2L, trained without simulated plumes",10 m injection,0.30831099195710454,,
+localized at this threshold,"MARS-S2L, trained without simulated plumes",incompatible texture,0.021447721179624665,,
+threshold that gives 24 alerts in 373 unchanged images,"CH4Net, trained with simulated plumes",nothing added,0.6293876432041543,,
+localized at this threshold,"CH4Net, trained with simulated plumes",sensor-consistent,0.05630026809651475,,
+localized at this threshold,"CH4Net, trained with simulated plumes",10 m injection,0.9892761394101877,,
+localized at this threshold,"CH4Net, trained with simulated plumes",incompatible texture,0.9973190348525469,,
+threshold that gives 24 alerts in 373 unchanged images,"CH4Net, trained without simulated plumes",nothing added,0.572767074481817,,
+localized at this threshold,"CH4Net, trained without simulated plumes",sensor-consistent,0.024128686327077747,,
+localized at this threshold,"CH4Net, trained without simulated plumes",10 m injection,0.02680965147453083,,
+localized at this threshold,"CH4Net, trained without simulated plumes",incompatible texture,0.013404825737265416,,
+share of alerts,all,nothing added,0.064343163538874,,
+"same localized decision as in the first experiment, images of 373",MARS-S2L,incompatible part of 10 m injection,366.0,,
+"same localized decision as in the first experiment, images of 373",MARS-S2L,incompatible texture,371.0,,
+"same localized decision as in the first experiment, images of 373",MARS-S2L,compatible texture,367.0,,
+"primary contrast, sites resampled, regimes fixed",MARS-S2L,10 m injection - sensor-consistent,0.5460523863457155,0.4616681267221465,0.6110860918655374
+other sites farther than 50 km: number,MARS-S2L,localized,115.0,,
+other sites within 50 km: number,MARS-S2L,localized,187.0,,
+farther than 50 km: H1,MARS-S2L,localized,0.8347826086956521,,
+farther than 50 km: H2,MARS-S2L,localized,0.6260869565217392,,
+farther than 50 km: 10 m injection,MARS-S2L,localized,0.7913043478260869,,
+farther than 50 km: compatible,MARS-S2L,localized,0.06086956521739131,,
+farther than 50 km: incompatible,MARS-S2L,localized,0.8956521739130435,,
+farther than 50 km: nothing,MARS-S2L,localized,0.02608695652173913,,
+farther than 50 km: sensor-consistent,MARS-S2L,localized,0.16521739130434782,,

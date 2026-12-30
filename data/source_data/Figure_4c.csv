@@ -1,0 +1,9 @@
+image,images,localized_images,localized_percent,low_percent,high_percent
+10 m injection,1121,1071,95.5397,92.4081,98.6713
+"10 m injection, compatible part",1121,593,52.8992,41.0098,64.7885
+sensor-consistent,1121,468,41.7484,28.2045,55.2924
+sensor-consistent + incompatible part of 10 m injection,1121,1064,94.9153,91.1553,98.6752
+incompatible part of 10 m injection,373,339,90.8847,83.4695,98.2999
+incompatible texture,373,353,94.6381,89.0298,100.2463
+compatible texture,373,11,2.9491,-1.2853,7.1834
+nothing added,1121,20,1.7841,-0.0635,3.6317

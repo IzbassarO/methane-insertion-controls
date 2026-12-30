@@ -1,0 +1,6 @@
+image,score_best_reference,localized
+nothing added,0.0333,False
+10 m injection,0.9964,True
+"10 m injection, compatible part",0.6999,True
+incompatible texture,0.9995,True
+compatible texture,0.0407,False

@@ -1,0 +1,15 @@
+plume_fields,pathway,localized_percent,low_percent,high_percent
+MethaNet LES,10 m injection,95.7999,93.0756,98.5241
+MethaNet LES,20 m averaging,45.6394,33.5439,57.7349
+MethaNet LES,sensor-consistent,41.1985,28.7459,53.6511
+MethaNet LES,10 m response,64.8475,53.0239,76.6711
+MicroHH LES,10 m injection,99.4642,98.4116,100.5167
+MicroHH LES,20 m averaging,67.783,51.967,83.5989
+MicroHH LES,sensor-consistent,64.501,48.34,80.662
+MicroHH LES,10 m response,84.1929,74.3244,94.0614
+Gaussian plume,10 m injection,88.5027,84.9765,92.9421
+Gaussian plume,20 m averaging,42.7807,34.5572,53.6233
+Gaussian plume,sensor-consistent,35.8289,26.6498,47.9101
+Gaussian plume,10 m response,51.0695,42.5388,62.5
+WRF-LES,10 m injection,46.8806,30.5331,63.2281
+WRF-LES,sensor-consistent,23.0838,9.9842,36.1834

@@ -1,0 +1,7 @@
+network,sites,real_plumes_found_percent,low_percent,high_percent,seed_101_percent,seed_102_percent,seed_103_percent
+"Retrained, no insertion",all sites,65.2687,53.7879,72.5407,66.4492,65.1445,64.2125
+"Retrained, no insertion",new sites,43.4524,24.3331,67.7966,44.6429,44.6429,41.0714
+"Retrained, 10 m insertion",all sites,68.0957,57.965,73.9123,68.4063,68.9655,66.9152
+"Retrained, 10 m insertion",new sites,58.0357,36.4286,81.4815,59.8214,57.1429,57.1429
+"Retrained, 20 m-grid insertion",all sites,68.9345,59.0743,74.269,68.5927,69.7111,68.4995
+"Retrained, 20 m-grid insertion",new sites,58.631,37.4426,82.1429,59.8214,58.0357,58.0357

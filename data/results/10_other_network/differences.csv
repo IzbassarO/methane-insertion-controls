@@ -1,0 +1,13 @@
+measure,difference,estimate,low,high
+localized,"10 m injection, 20 t/h - nothing added",0.005362,-0.012931,0.01692
+localized,incompatible texture - compatible texture,0.0,0.0,0.0
+localized,incompatible texture - nothing added,0.0,0.0,0.0
+localized,compatible texture - nothing added,0.0,0.0,0.0
+localized,10 m injection - sensor-consistent,0.0,0.0,0.0
+localized,10 m injection - nothing added,0.0,0.0,0.0
+alert,"10 m injection, 20 t/h - nothing added",-0.040214,-0.079848,-0.014286
+alert,incompatible texture - compatible texture,0.0,0.0,0.0
+alert,incompatible texture - nothing added,-0.002681,-0.010453,0.0
+alert,compatible texture - nothing added,-0.002681,-0.010453,0.0
+alert,10 m injection - sensor-consistent,0.002681,0.0,0.009853
+alert,10 m injection - nothing added,0.0,-0.012862,0.010676

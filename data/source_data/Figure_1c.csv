@@ -1,0 +1,5 @@
+pathway,peak_outside_20m_grid_b12_percent,rms_outside_20m_grid_in_plume_mask_b12_percent
+10 m injection,1.0082,0.111
+20 m averaging,0.0159,0.0056
+10 m response,0.1236,0.019
+sensor-consistent,0.0183,0.0062

@@ -1,0 +1,7 @@
+hypothesis,limit,contrast,measure,first,second,sites,groups,site_regime_pairs,estimate,low,high,wind_regimes,percentile_low,percentile_high,p_one_sided,p_holm,confirmed,direction_reproduced,note
+H1,0.1,10 m injection - sensor-consistent,localized,0.957999,0.411985,374.0,104.0,3738,0.546014,0.442454,0.649574,10,0.451477,0.621622,5e-05,5e-05,True,True,
+S1,0.0,10 m injection - 10 m response,localized,0.957999,0.648475,374.0,104.0,3738,0.309524,0.214646,0.404402,10,0.227348,0.384596,5e-05,0.00025,True,,
+S2,0.0,10 m injection - 20 m averaging,localized,0.957999,0.456394,374.0,104.0,3738,0.501605,0.399645,0.603565,10,0.409556,0.576215,5e-05,0.00025,True,,
+S3,0.0,(10 m injection - 10 m response) - (10 m response - sensor-consistent),localized,,,,,3738,0.073034,-0.027812,0.173879,10,-0.008824,0.157398,0.067893,0.067893,False,,
+S4,0.0,10 m injection - sensor-consistent,localized,0.994642,0.64501,374.0,104.0,1493,0.349632,0.187717,0.511546,4,0.271611,0.445191,0.003155,0.00631,True,,
+S5,0.0,10 m injection - sensor-consistent,localized,0.975401,0.516043,374.0,104.0,1870,0.459358,0.314924,0.603793,5,0.367554,0.550482,0.000454,0.001362,True,,absorption x1.2

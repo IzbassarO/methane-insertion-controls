@@ -1,0 +1,89 @@
+setting,band,satellite,scenario,radiance_loss_percent
+reference,B12,S2A,added to the lowest 500 m,4.2647
+reference,B12,S2A,whole column scaled,3.5795
+reference,B12,S2A,"lowest 500 m, no solar weighting",4.5805
+reference,B12,S2A,"lowest 500 m, methane only",5.2427
+reference,B12,S2A,"package table, same mass",4.1634
+reference,B12,S2A,"lowest 500 m, rectangular window",4.2061
+reference,B12,S2A,"whole column scaled, rectangular window",3.5268
+reference,B12,S2A,"Varon et al. 2021, as printed",3.5
+reference,B12,S2B,added to the lowest 500 m,3.3081
+reference,B12,S2B,whole column scaled,2.7767
+reference,B12,S2B,"lowest 500 m, no solar weighting",3.6106
+reference,B12,S2B,"lowest 500 m, methane only",3.9876
+reference,B12,S2B,"package table, same mass",3.1949
+reference,B12,S2B,"lowest 500 m, rectangular window",3.3122
+reference,B12,S2B,"whole column scaled, rectangular window",2.7804
+reference,B12,S2B,"Varon et al. 2021, as printed",2.7
+reference,B12,S2C,added to the lowest 500 m,3.64
+reference,B12,S2C,whole column scaled,3.0495
+reference,B12,S2C,"lowest 500 m, no solar weighting",3.9746
+reference,B12,S2C,"lowest 500 m, methane only",4.4701
+reference,B12,S2C,"package table, same mass",3.5277
+reference,B11,S2A,added to the lowest 500 m,0.6773
+reference,B11,S2A,whole column scaled,0.5573
+reference,B11,S2A,"lowest 500 m, no solar weighting",0.706
+reference,B11,S2A,"lowest 500 m, methane only",0.8711
+reference,B11,S2A,"package table, same mass",0.677
+reference,B11,S2A,"lowest 500 m, rectangular window",0.673
+reference,B11,S2A,"whole column scaled, rectangular window",0.5531
+reference,B11,S2B,added to the lowest 500 m,0.6146
+reference,B11,S2B,whole column scaled,0.5049
+reference,B11,S2B,"lowest 500 m, no solar weighting",0.6437
+reference,B11,S2B,"lowest 500 m, methane only",0.7865
+reference,B11,S2B,"package table, same mass",0.6144
+reference,B11,S2B,"lowest 500 m, rectangular window",0.6403
+reference,B11,S2B,"whole column scaled, rectangular window",0.5259
+reference,B11,S2C,added to the lowest 500 m,0.6617
+reference,B11,S2C,whole column scaled,0.5435
+reference,B11,S2C,"lowest 500 m, no solar weighting",0.6918
+reference,B11,S2C,"lowest 500 m, methane only",0.8547
+reference,B11,S2C,"package table, same mass",0.6596
+step 0.005 cm-1,B12,S2A,added to the lowest 500 m,4.2648
+step 0.005 cm-1,B12,S2A,whole column scaled,3.5795
+step 0.005 cm-1,B12,S2B,added to the lowest 500 m,3.3081
+step 0.005 cm-1,B12,S2B,whole column scaled,2.7767
+step 0.005 cm-1,B12,S2C,added to the lowest 500 m,3.64
+step 0.005 cm-1,B12,S2C,whole column scaled,3.0495
+step 0.005 cm-1,B11,S2A,added to the lowest 500 m,0.6773
+step 0.005 cm-1,B11,S2A,whole column scaled,0.5573
+step 0.005 cm-1,B11,S2B,added to the lowest 500 m,0.6146
+step 0.005 cm-1,B11,S2B,whole column scaled,0.5049
+step 0.005 cm-1,B11,S2C,added to the lowest 500 m,0.6617
+step 0.005 cm-1,B11,S2C,whole column scaled,0.5435
+wings 10 cm-1,B12,S2A,added to the lowest 500 m,4.2524
+wings 10 cm-1,B12,S2A,whole column scaled,3.5725
+wings 10 cm-1,B12,S2B,added to the lowest 500 m,3.2988
+wings 10 cm-1,B12,S2B,whole column scaled,2.7714
+wings 10 cm-1,B12,S2C,added to the lowest 500 m,3.6294
+wings 10 cm-1,B12,S2C,whole column scaled,3.0436
+wings 10 cm-1,B11,S2A,added to the lowest 500 m,0.6749
+wings 10 cm-1,B11,S2A,whole column scaled,0.556
+wings 10 cm-1,B11,S2B,added to the lowest 500 m,0.6125
+wings 10 cm-1,B11,S2B,whole column scaled,0.5037
+wings 10 cm-1,B11,S2C,added to the lowest 500 m,0.6594
+wings 10 cm-1,B11,S2C,whole column scaled,0.5422
+surface 850 hPa,B12,S2A,added to the lowest 500 m,4.0811
+surface 850 hPa,B12,S2A,whole column scaled,3.4023
+surface 850 hPa,B12,S2B,added to the lowest 500 m,3.1587
+surface 850 hPa,B12,S2B,whole column scaled,2.6351
+surface 850 hPa,B12,S2C,added to the lowest 500 m,3.4775
+surface 850 hPa,B12,S2C,whole column scaled,2.8942
+surface 850 hPa,B11,S2A,added to the lowest 500 m,0.6448
+surface 850 hPa,B11,S2A,whole column scaled,0.53
+surface 850 hPa,B11,S2B,added to the lowest 500 m,0.5847
+surface 850 hPa,B11,S2B,whole column scaled,0.4799
+surface 850 hPa,B11,S2C,added to the lowest 500 m,0.6297
+surface 850 hPa,B11,S2C,whole column scaled,0.5166
+CO2 330 ppm,B12,S2A,added to the lowest 500 m,4.2633
+CO2 330 ppm,B12,S2A,whole column scaled,3.5783
+CO2 330 ppm,B12,S2B,added to the lowest 500 m,3.3044
+CO2 330 ppm,B12,S2B,whole column scaled,2.7735
+CO2 330 ppm,B12,S2C,added to the lowest 500 m,3.6367
+CO2 330 ppm,B12,S2C,whole column scaled,3.0468
+CO2 330 ppm,B11,S2A,added to the lowest 500 m,0.6741
+CO2 330 ppm,B11,S2A,whole column scaled,0.5547
+CO2 330 ppm,B11,S2B,added to the lowest 500 m,0.6117
+CO2 330 ppm,B11,S2B,whole column scaled,0.5025
+CO2 330 ppm,B11,S2C,added to the lowest 500 m,0.6586
+CO2 330 ppm,B11,S2C,whole column scaled,0.5409

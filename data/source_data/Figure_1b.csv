@@ -1,0 +1,5 @@
+pathway,peak_reduction_b12_percent,mean_reduction_in_plume_mask_b12_percent
+10 m injection,3.247,0.236
+20 m averaging,1.7384,0.2364
+10 m response,1.6112,0.2353
+sensor-consistent,1.3356,0.2358

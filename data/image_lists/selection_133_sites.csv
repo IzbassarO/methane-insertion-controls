@@ -1,0 +1,7 @@
+step,sites,new_to_network,countries
+Sentinel-2 sites of 2024,1247,623,37
+onshore,1191,596,36
+not used in an earlier experiment,633,370,33
+>= 3 km from every used site,458,298,32
+with a date that has >= 5 past references,145,60,18
+one site per group closer than 2.83 km,135,57,18

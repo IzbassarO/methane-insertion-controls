@@ -1,0 +1,9 @@
+study,outcome,prespecified_criterion_met,difference_percentage_points,low_percentage_points,high_percentage_points
+"Study 1: 209 sites, any date","Decisions that change, threshold 0.5",True,-9.5153,-12.3842,-6.745
+"Study 1: 209 sites, any date","Localized detections, threshold 0.5",True,-4.33,-5.594,-3.1404
+"Study 1: 209 sites, any date","Decisions that change, calibrated threshold",True,-6.8039,-9.6824,-3.747
+"Study 1: 209 sites, any date","Localized detections, calibrated threshold",False,0.0465,-1.8655,1.8602
+"Study 2: 133 sites, earlier dates only","Localized detections, calibrated threshold",False,0.2193,-5.2837,5.1471
+"Study 2: 133 sites, earlier dates only","Localized detections, threshold 0.5",True,-6.391,-9.2106,-1.5783
+"Study 2: 133 sites, earlier dates only","Missed with every three of five, threshold 0.5",True,6.3596,3.2407,7.7428
+Field: 153 locations,"Localized responses, threshold 0.5",False,-2.7233,-7.8162,1.5755

@@ -1,0 +1,10 @@
+rate_class,share,localized_percent,low_percent,high_percent
+0.5-1.0 t/h,"Predicted, 10 m injection",97.8582,95.5072,99.6958
+0.5-1.0 t/h,"Predicted, 10 m response",48.777,39.4556,58.1483
+0.5-1.0 t/h,"Predicted, sensor-consistent",13.837,9.3661,18.8167
+0.5-1.0 t/h,Observed,17.2568,8.6487,26.8216
+1.0-1.7 t/h,"Predicted, 10 m injection",100.0,100.0,100.0
+1.0-1.7 t/h,"Predicted, 10 m response",74.4788,63.6267,84.6853
+1.0-1.7 t/h,"Predicted, sensor-consistent",30.963,20.9681,41.6827
+1.0-1.7 t/h,Observed,19.2858,7.1422,33.9948
+no release,"Observed, no release",3.3933,1.0366,6.3897

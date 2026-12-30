@@ -1,0 +1,199 @@
+measure,threshold,condition,training,estimate,low,high,low_exact,high_exact,low_groups,high_groups,seed_101,seed_102,seed_103
+alert,0.5,nothing added,no insertion,3.21716,1.8072,5.30874,1.79641,5.33911,1.92897,5.19386,3.48525,2.94906,3.21716
+alert,0.5,nothing added,10 m insertion,9.20465,5.17688,12.55509,5.16796,12.56704,5.55556,11.25771,11.26005,9.91957,6.43432
+alert,0.5,nothing added,20 m-grid insertion,8.57909,5.12247,11.5566,5.11628,11.53846,5.43634,10.41245,10.45576,8.84718,6.43432
+alert,0.5,nothing added,10 m insertion - no insertion,5.98749,1.92924,9.65684,1.92044,9.63855,2.32558,8.20167,7.7748,6.97051,3.21716
+alert,0.5,nothing added,20 m-grid insertion - no insertion,5.36193,1.74591,8.69571,1.76871,8.70241,1.98194,7.46442,6.97051,5.89812,3.21716
+alert,0.5,nothing added,10 m insertion - 20 m-grid insertion,0.62556,-0.7326,1.86126,-0.73529,1.87638,-0.4717,1.33333,0.80429,1.07239,0.0
+localized,0.5,nothing added,no insertion,0.89366,0.123,2.04966,0.11737,2.03443,0.23981,1.82799,1.34048,0.53619,0.80429
+localized,0.5,nothing added,10 m insertion,1.87668,0.82814,3.09865,0.82919,3.10559,1.07095,2.81866,2.14477,1.87668,1.60858
+localized,0.5,nothing added,20 m-grid insertion,1.60858,0.67202,2.58503,0.67751,2.57511,0.84034,2.37469,1.60858,1.60858,1.60858
+localized,0.5,nothing added,10 m insertion - no insertion,0.98302,-0.31848,2.21239,-0.31746,2.2293,0.23639,1.77305,0.80429,1.34048,0.80429
+localized,0.5,nothing added,20 m-grid insertion - no insertion,0.71492,-0.57471,1.79111,-0.57803,1.79325,-0.14684,1.42147,0.2681,1.07239,0.80429
+localized,0.5,nothing added,10 m insertion - 20 m-grid insertion,0.2681,-0.13523,0.93113,-0.14368,0.93458,0.0,0.69991,0.53619,0.2681,0.0
+alert,0.5,10 m injection,no insertion,28.32889,19.85015,40.4853,19.85817,40.45893,20.18709,39.40268,27.61396,31.9035,25.4692
+alert,0.5,10 m injection,10 m insertion,45.84447,35.82536,57.14286,35.84311,57.14284,38.82188,55.13639,50.13401,49.86591,37.53351
+alert,0.5,10 m injection,20 m-grid insertion,41.28685,32.51847,51.2002,32.47587,51.19763,34.74258,49.86124,42.89542,45.84447,35.12064
+alert,0.5,10 m injection,10 m insertion - no insertion,17.51559,10.68904,23.9653,10.69767,23.99686,11.6915,20.73282,22.52004,17.96241,12.06431
+alert,0.5,10 m injection,20 m-grid insertion - no insertion,12.95796,7.04397,18.31766,7.11296,18.29932,7.60517,16.3789,15.28146,13.94098,9.65145
+alert,0.5,10 m injection,10 m insertion - 20 m-grid insertion,4.55763,1.64935,8.17125,1.63399,8.18965,2.97787,6.38529,7.23859,4.02144,2.41286
+localized,0.5,10 m injection,no insertion,25.82666,17.80446,37.35859,17.78775,37.34061,18.16986,36.22766,25.2011,29.49063,22.78823
+localized,0.5,10 m injection,10 m insertion,39.32081,30.24503,50.71441,30.25458,50.74182,31.82839,49.42767,41.55494,43.16352,33.24398
+localized,0.5,10 m injection,20 m-grid insertion,34.76318,26.67846,44.68878,26.64069,44.75888,27.94275,44.00874,35.65684,38.3378,30.29492
+localized,0.5,10 m injection,10 m insertion - no insertion,13.49416,8.89482,17.28844,8.84773,17.33689,9.54357,15.6281,16.35384,13.67288,10.45575
+localized,0.5,10 m injection,20 m-grid insertion - no insertion,8.93653,5.25525,11.99425,5.22647,12.00978,5.69512,10.84719,10.45573,8.84716,7.50669
+localized,0.5,10 m injection,10 m insertion - 20 m-grid insertion,4.55763,2.32897,7.1943,2.3224,7.21649,3.08119,6.21624,5.89811,4.82572,2.94905
+alert,0.5,sensor-consistent,no insertion,25.29047,17.60348,35.9204,17.63668,36.05441,17.82675,35.51289,25.7373,27.07777,23.05633
+alert,0.5,sensor-consistent,10 m insertion,38.51653,29.78708,48.14853,29.85863,48.40182,32.45818,46.57038,42.89542,41.28685,31.36731
+alert,0.5,sensor-consistent,20 m-grid insertion,38.3378,30.50829,47.35547,30.55554,47.41906,32.32702,46.2412,40.48256,41.55494,32.97588
+alert,0.5,sensor-consistent,10 m insertion - no insertion,13.22606,6.75229,19.33145,6.76506,19.30704,7.82919,16.66667,17.15813,14.20907,8.31098
+alert,0.5,sensor-consistent,20 m-grid insertion - no insertion,13.04733,6.75098,18.10901,6.82068,18.10289,7.7319,16.44906,14.74527,14.47717,9.91955
+alert,0.5,sensor-consistent,10 m insertion - 20 m-grid insertion,0.17873,-2.28948,2.96614,-2.3077,2.9595,-1.05545,1.35135,2.41286,-0.2681,-1.60857
+localized,0.5,sensor-consistent,no insertion,22.78823,15.47325,32.9133,15.51912,33.01485,15.89741,32.32331,22.78823,25.4692,20.10726
+localized,0.5,sensor-consistent,10 m insertion,31.6354,24.22362,41.16404,24.19353,41.33331,25.4694,40.31533,34.31636,33.78017,26.80968
+localized,0.5,sensor-consistent,20 m-grid insertion,30.92048,23.73173,40.34499,23.69669,40.3955,24.57828,39.65539,31.9035,33.78017,27.07777
+localized,0.5,sensor-consistent,10 m insertion - no insertion,8.84717,4.65106,12.46477,4.64286,12.49999,5.26903,10.99139,11.52813,8.31097,6.70242
+localized,0.5,sensor-consistent,20 m-grid insertion - no insertion,8.13225,4.24236,10.99833,4.28016,10.9882,4.83086,10.06712,9.11527,8.31097,6.97052
+localized,0.5,sensor-consistent,10 m insertion - 20 m-grid insertion,0.71492,-1.17302,2.93502,-1.16279,2.91777,-0.28014,1.69972,2.41286,0.0,-0.2681
+alert,0.5,incompatible texture,no insertion,3.21716,1.8072,5.30874,1.79641,5.33911,1.92897,5.19386,3.48525,2.94906,3.21716
+alert,0.5,incompatible texture,10 m insertion,9.20465,5.17688,12.55509,5.16796,12.56704,5.55556,11.25771,11.26005,9.91957,6.43432
+alert,0.5,incompatible texture,20 m-grid insertion,8.57909,5.12247,11.5566,5.11628,11.53846,5.43634,10.41245,10.45576,8.84718,6.43432
+alert,0.5,incompatible texture,10 m insertion - no insertion,5.98749,1.92924,9.65684,1.92044,9.63855,2.32558,8.20167,7.7748,6.97051,3.21716
+alert,0.5,incompatible texture,20 m-grid insertion - no insertion,5.36193,1.74591,8.69571,1.76871,8.70241,1.98194,7.46442,6.97051,5.89812,3.21716
+alert,0.5,incompatible texture,10 m insertion - 20 m-grid insertion,0.62556,-0.7326,1.86126,-0.73529,1.87638,-0.4717,1.33333,0.80429,1.07239,0.0
+localized,0.5,incompatible texture,no insertion,0.89366,0.123,2.04966,0.11737,2.03443,0.23981,1.82799,1.34048,0.53619,0.80429
+localized,0.5,incompatible texture,10 m insertion,1.96604,0.86957,3.3105,0.87719,3.32262,1.15741,2.96296,2.14477,2.14477,1.60858
+localized,0.5,incompatible texture,20 m-grid insertion,1.60858,0.67202,2.58503,0.67751,2.57511,0.84034,2.37469,1.60858,1.60858,1.60858
+localized,0.5,incompatible texture,10 m insertion - no insertion,1.07239,-0.29679,2.4757,-0.30211,2.50482,0.3125,1.91023,0.80429,1.60858,0.80429
+localized,0.5,incompatible texture,20 m-grid insertion - no insertion,0.71492,-0.57471,1.79111,-0.57803,1.79325,-0.14684,1.42147,0.2681,1.07239,0.80429
+localized,0.5,incompatible texture,10 m insertion - 20 m-grid insertion,0.35746,-0.05429,1.22324,-0.05889,1.23916,0.06887,0.88235,0.53619,0.53619,0.0
+alert,5% of images without a plume,nothing added,no insertion,3.93208,1.86823,6.60074,1.85728,6.63265,2.14424,6.23888,3.75335,2.94906,5.09383
+alert,5% of images without a plume,nothing added,10 m insertion,4.46828,1.55039,6.87219,1.55367,6.8583,1.6835,6.37088,5.09383,3.48525,4.82574
+alert,5% of images without a plume,nothing added,20 m-grid insertion,4.46828,1.52672,6.93822,1.50602,6.96849,1.65165,6.46931,5.36193,3.48525,4.55764
+alert,5% of images without a plume,nothing added,10 m insertion - no insertion,0.53619,-2.85344,3.22581,-2.85714,3.23779,-2.5,2.78526,1.34048,0.53619,-0.2681
+alert,5% of images without a plume,nothing added,20 m-grid insertion - no insertion,0.53619,-2.77778,3.34094,-2.80702,3.35869,-2.49349,2.73478,1.60858,0.53619,-0.53619
+alert,5% of images without a plume,nothing added,10 m insertion - 20 m-grid insertion,0.0,-0.83682,0.99911,-0.82559,1.0101,-0.58687,0.73667,-0.2681,0.0,0.2681
+localized,5% of images without a plume,nothing added,no insertion,1.07239,0.25156,2.31028,0.24752,2.32242,0.3633,2.08333,1.34048,0.53619,1.34048
+localized,5% of images without a plume,nothing added,10 m insertion,0.89366,0.15576,1.65485,0.15576,1.65485,0.29762,1.40264,1.07239,0.53619,1.07239
+localized,5% of images without a plume,nothing added,20 m-grid insertion,1.07239,0.202,1.81654,0.18761,1.81818,0.31742,1.56863,1.07239,0.80429,1.34048
+localized,5% of images without a plume,nothing added,10 m insertion - no insertion,-0.17873,-1.50001,0.75377,-1.50235,0.75758,-1.27715,0.54201,-0.2681,0.0,-0.2681
+localized,5% of images without a plume,nothing added,20 m-grid insertion - no insertion,0.0,-1.40845,0.84098,-1.40485,0.84034,-1.21212,0.65857,-0.2681,0.2681,0.0
+localized,5% of images without a plume,nothing added,10 m insertion - 20 m-grid insertion,-0.17873,-0.54518,0.30675,-0.54348,0.30722,-0.42348,0.23754,0.0,-0.2681,-0.2681
+alert,5% of images without a plume,10 m injection,no insertion,30.47365,20.70612,43.98494,20.73079,43.96932,20.87109,43.4082,32.70778,29.75873,28.95444
+alert,5% of images without a plume,10 m injection,10 m insertion,34.04826,26.60254,43.90256,26.6486,43.8967,27.17672,43.5833,36.72922,32.17159,33.24398
+alert,5% of images without a plume,10 m injection,20 m-grid insertion,32.08223,24.17831,40.85212,24.16919,40.83335,24.45886,40.6061,32.97588,32.70778,30.56302
+alert,5% of images without a plume,10 m injection,10 m insertion - no insertion,3.57461,-3.45241,9.43002,-3.46021,9.44702,-2.38095,8.64374,4.02144,2.41286,4.28953
+alert,5% of images without a plume,10 m injection,20 m-grid insertion - no insertion,1.60857,-6.91565,6.77505,-6.9061,6.75264,-5.09462,6.28469,0.2681,2.94905,1.60857
+alert,5% of images without a plume,10 m injection,10 m insertion - 20 m-grid insertion,1.96604,-0.542,5.72208,-0.56645,5.74713,0.94936,4.80112,3.75334,-0.53619,2.68096
+localized,5% of images without a plume,10 m injection,no insertion,28.06079,18.84052,40.63185,18.88619,40.59831,19.07701,40.18418,30.02683,28.15016,26.00539
+localized,5% of images without a plume,10 m injection,10 m insertion,30.38429,23.62287,40.14871,23.67602,40.18264,23.88061,39.96794,31.6354,29.75873,29.75873
+localized,5% of images without a plume,10 m injection,20 m-grid insertion,28.50762,21.21896,37.30952,21.25279,37.33767,21.41524,37.10942,28.68635,29.49063,27.34587
+localized,5% of images without a plume,10 m injection,10 m insertion - no insertion,2.3235,-3.42682,7.00759,-3.38688,6.98199,-2.35446,6.33223,1.60857,1.60857,3.75334
+localized,5% of images without a plume,10 m injection,20 m-grid insertion - no insertion,0.44683,-6.19547,4.34783,-6.11621,4.36433,-4.7619,3.82888,-1.34048,1.34048,1.34048
+localized,5% of images without a plume,10 m injection,10 m insertion - 20 m-grid insertion,1.87667,-0.14685,5.06414,-0.12579,5.06757,0.93771,4.42342,2.94905,0.2681,2.41286
+alert,5% of images without a plume,sensor-consistent,no insertion,26.54158,18.2409,38.72715,18.20809,38.75434,18.37602,38.35625,28.68635,25.2011,25.7373
+alert,5% of images without a plume,sensor-consistent,10 m insertion,28.41825,21.60487,35.82114,21.61695,35.80643,22.01767,35.48385,30.29492,26.80968,28.15016
+alert,5% of images without a plume,sensor-consistent,20 m-grid insertion,28.32889,21.80289,36.7463,21.82412,36.71875,22.06436,36.54771,28.68635,28.15016,28.15016
+alert,5% of images without a plume,sensor-consistent,10 m insertion - no insertion,1.87667,-5.98298,6.71,-5.98591,6.73822,-4.86806,6.32486,1.60857,1.60857,2.41286
+alert,5% of images without a plume,sensor-consistent,20 m-grid insertion - no insertion,1.7873,-5.69406,6.68264,-5.71429,6.65584,-4.02777,6.34935,0.0,2.94905,2.41286
+alert,5% of images without a plume,sensor-consistent,10 m insertion - 20 m-grid insertion,0.08937,-2.82372,1.82879,-2.86739,1.81951,-1.99538,0.96386,1.60857,-1.34048,0.0
+localized,5% of images without a plume,sensor-consistent,no insertion,23.94999,16.22515,35.06265,16.26764,35.10738,16.42959,34.83724,25.2011,23.86062,22.78823
+localized,5% of images without a plume,sensor-consistent,10 m insertion,25.11173,19.18887,32.38711,19.16666,32.35295,19.40101,32.22222,26.00539,24.39681,24.93301
+localized,5% of images without a plume,sensor-consistent,20 m-grid insertion,25.11174,19.06893,33.33332,19.1022,33.33333,19.25415,33.12759,24.93301,25.4692,24.93301
+localized,5% of images without a plume,sensor-consistent,10 m insertion - no insertion,1.16175,-5.11909,4.99061,-5.18018,4.96206,-4.32784,4.53248,0.80429,0.53619,2.14478
+localized,5% of images without a plume,sensor-consistent,20 m-grid insertion - no insertion,1.16175,-4.41185,4.77859,-4.45168,4.77272,-3.4921,4.34488,-0.2681,1.60858,2.14478
+localized,5% of images without a plume,sensor-consistent,10 m insertion - 20 m-grid insertion,-0.0,-2.5641,1.65119,-2.58621,1.61943,-1.84544,0.92792,1.07238,-1.07239,0.0
+alert,5% of images without a plume,incompatible texture,no insertion,3.84272,1.87663,6.57113,1.8617,6.58915,2.13675,6.21891,3.48525,2.94906,5.09383
+alert,5% of images without a plume,incompatible texture,10 m insertion,4.46828,1.55039,6.87219,1.55367,6.85921,1.6835,6.36857,5.09383,3.48525,4.82574
+alert,5% of images without a plume,incompatible texture,20 m-grid insertion,4.55764,1.52143,6.94679,1.5015,6.98324,1.65017,6.47964,5.36193,3.48525,4.82574
+alert,5% of images without a plume,incompatible texture,10 m insertion - no insertion,0.62556,-2.80112,3.25479,-2.81863,3.25711,-2.48366,2.78726,1.60858,0.53619,-0.2681
+alert,5% of images without a plume,incompatible texture,20 m-grid insertion - no insertion,0.71492,-2.73042,3.36618,-2.76817,3.38164,-2.46914,2.74208,1.87668,0.53619,-0.2681
+alert,5% of images without a plume,incompatible texture,10 m insertion - 20 m-grid insertion,-0.08937,-0.84034,1.00554,-0.83333,1.01523,-0.59985,0.7391,-0.2681,0.0,0.0
+localized,5% of images without a plume,incompatible texture,no insertion,1.07239,0.24999,2.30354,0.24631,2.3166,0.35842,2.07783,1.34048,0.53619,1.34048
+localized,5% of images without a plume,incompatible texture,10 m insertion,0.89366,0.15504,1.65017,0.15576,1.65094,0.29762,1.39616,1.07239,0.53619,1.07239
+localized,5% of images without a plume,incompatible texture,20 m-grid insertion,1.07239,0.18988,1.82648,0.17825,1.83091,0.31447,1.58046,1.07239,0.80429,1.34048
+localized,5% of images without a plume,incompatible texture,10 m insertion - no insertion,-0.17873,-1.4966,0.75378,-1.49661,0.76142,-1.27592,0.55006,-0.2681,0.0,-0.2681
+localized,5% of images without a plume,incompatible texture,20 m-grid insertion - no insertion,0.0,-1.40058,0.84541,-1.39785,0.85034,-1.19581,0.66446,-0.2681,0.2681,0.0
+localized,5% of images without a plume,incompatible texture,10 m insertion - 20 m-grid insertion,-0.17873,-0.55556,0.29816,-0.55556,0.3003,-0.43574,0.23642,0.0,-0.2681,-0.2681
+alert,5% of the 373 unchanged images,nothing added,no insertion,4.82574,4.2328,4.98866,4.22886,4.98866,4.3137,4.98339,4.82574,4.82574,4.82574
+alert,5% of the 373 unchanged images,nothing added,10 m insertion,4.82574,4.21604,4.98866,4.21941,4.98915,4.30504,4.98442,4.82574,4.82574,4.82574
+alert,5% of the 373 unchanged images,nothing added,20 m-grid insertion,4.82574,4.22701,4.98915,4.21179,4.98915,4.29686,4.98534,4.82574,4.82574,4.82574
+alert,5% of the 373 unchanged images,nothing added,10 m insertion - no insertion,0.0,-0.4735,0.45455,-0.46512,0.46168,-0.3663,0.35088,0.0,0.0,0.0
+alert,5% of the 373 unchanged images,nothing added,20 m-grid insertion - no insertion,0.0,-0.45666,0.46686,-0.46136,0.46296,-0.35214,0.35461,0.0,0.0,0.0
+alert,5% of the 373 unchanged images,nothing added,10 m insertion - 20 m-grid insertion,0.0,-0.43199,0.42328,-0.42918,0.42735,-0.32051,0.31449,0.0,0.0,0.0
+localized,5% of the 373 unchanged images,nothing added,no insertion,1.25112,0.32154,2.13333,0.31746,2.13904,0.43629,1.94553,1.60858,0.80429,1.34048
+localized,5% of the 373 unchanged images,nothing added,10 m insertion,0.89366,0.41321,1.80626,0.41152,1.82421,0.60168,1.65913,0.80429,0.80429,1.07239
+localized,5% of the 373 unchanged images,nothing added,20 m-grid insertion,1.16175,0.42824,1.76246,0.42735,1.76835,0.59102,1.5568,1.07239,1.07239,1.34048
+localized,5% of the 373 unchanged images,nothing added,10 m insertion - no insertion,-0.35746,-1.17436,0.93336,-1.17117,0.95238,-0.9009,0.62502,-0.80429,0.0,-0.2681
+localized,5% of the 373 unchanged images,nothing added,20 m-grid insertion - no insertion,-0.08937,-1.13316,0.89686,-1.13766,0.92879,-0.86424,0.62893,-0.53619,0.2681,0.0
+localized,5% of the 373 unchanged images,nothing added,10 m insertion - 20 m-grid insertion,-0.2681,-0.54348,0.5435,-0.55096,0.55096,-0.43011,0.41667,-0.2681,-0.2681,-0.2681
+alert,5% of the 373 unchanged images,10 m injection,no insertion,35.12064,25.98282,47.48428,25.96586,47.55081,27.30098,45.84799,36.99731,39.67827,28.68635
+alert,5% of the 373 unchanged images,10 m injection,10 m insertion,35.7462,27.64793,50.1578,27.64705,50.24692,28.26311,49.56656,34.85255,38.87399,33.51207
+alert,5% of the 373 unchanged images,10 m injection,20 m-grid insertion,33.24398,25.79184,45.80253,25.73365,45.91836,26.44441,44.8276,30.56302,36.99731,32.17159
+alert,5% of the 373 unchanged images,10 m injection,10 m insertion - no insertion,0.62556,-3.52035,10.34482,-3.53304,10.43894,-2.33284,9.1473,-2.14477,-0.80429,4.82572
+alert,5% of the 373 unchanged images,10 m injection,20 m-grid insertion - no insertion,-1.87667,-6.6092,5.67906,-6.66668,5.68785,-5.44052,4.66933,-6.4343,-2.68096,3.48524
+alert,5% of the 373 unchanged images,10 m injection,10 m insertion - 20 m-grid insertion,2.50223,-0.3601,8.228,-0.39801,8.30038,0.63534,7.18123,4.28953,1.87667,1.34048
+localized,5% of the 373 unchanged images,10 m injection,no insertion,31.9035,22.74618,43.96153,22.78225,43.98491,24.15026,42.39161,33.51207,36.46112,25.7373
+localized,5% of the 373 unchanged images,10 m injection,10 m insertion,31.81413,23.84154,45.67935,23.79518,45.80247,24.32976,45.31593,30.29492,35.12064,30.02683
+localized,5% of the 373 unchanged images,10 m injection,20 m-grid insertion,29.3119,21.96971,41.64006,21.92395,41.6974,22.5287,40.77147,26.80968,32.97588,28.15016
+localized,5% of the 373 unchanged images,10 m injection,10 m insertion - no insertion,-0.08937,-4.15341,9.64195,-4.16666,9.77012,-2.91672,8.48274,-3.21715,-1.34048,4.28953
+localized,5% of the 373 unchanged images,10 m injection,20 m-grid insertion - no insertion,-2.59159,-6.69404,5.19134,-6.79612,5.22387,-5.61059,4.22814,-6.70239,-3.48524,2.41286
+localized,5% of the 373 unchanged images,10 m injection,10 m insertion - 20 m-grid insertion,2.50223,0.0,7.3794,0.0,7.40741,0.90696,6.45841,3.48524,2.14477,1.87667
+alert,5% of the 373 unchanged images,sensor-consistent,no insertion,30.38429,23.0273,40.63498,22.97809,40.61538,23.82012,39.67719,31.9035,33.51207,25.7373
+alert,5% of the 373 unchanged images,sensor-consistent,10 m insertion,29.40127,22.67187,41.16346,22.71759,41.19361,23.40964,40.6337,28.15016,31.9035,28.15016
+alert,5% of the 373 unchanged images,sensor-consistent,20 m-grid insertion,30.20556,23.48303,40.78809,23.45134,40.83599,23.96501,40.30424,27.61396,32.43969,30.56302
+alert,5% of the 373 unchanged images,sensor-consistent,10 m insertion - no insertion,-0.98302,-4.95726,6.34343,-4.96633,6.44718,-4.02047,5.72141,-3.75334,-1.60857,2.41286
+alert,5% of the 373 unchanged images,sensor-consistent,20 m-grid insertion - no insertion,-0.17873,-5.08132,6.19844,-5.08733,6.19047,-3.96345,5.30309,-4.28953,-1.07238,4.82572
+alert,5% of the 373 unchanged images,sensor-consistent,10 m insertion - 20 m-grid insertion,-0.80429,-3.08642,3.90392,-3.07397,3.88473,-2.37205,3.18361,0.53619,-0.53619,-2.41286
+localized,5% of the 373 unchanged images,sensor-consistent,no insertion,26.89904,19.53221,37.03705,19.51219,37.05235,20.36194,36.232,27.88206,30.02683,22.78823
+localized,5% of the 373 unchanged images,sensor-consistent,10 m insertion,25.91603,19.25738,36.59159,19.2689,36.70558,19.80264,36.37833,24.66491,28.15016,24.93301
+localized,5% of the 373 unchanged images,sensor-consistent,20 m-grid insertion,26.45222,19.72782,36.66666,19.6998,36.74627,20.17353,36.31848,24.12872,28.68635,26.54158
+localized,5% of the 373 unchanged images,sensor-consistent,10 m insertion - no insertion,-0.98301,-5.07252,5.76135,-5.09709,5.8997,-4.13847,4.98286,-3.21715,-1.87667,2.14478
+localized,5% of the 373 unchanged images,sensor-consistent,20 m-grid insertion - no insertion,-0.44682,-5.01395,5.65895,-5.0029,5.67375,-4.11738,4.86559,-3.75334,-1.34048,3.75335
+localized,5% of the 373 unchanged images,sensor-consistent,10 m insertion - 20 m-grid insertion,-0.53619,-2.58708,2.79331,-2.6087,2.81294,-2.03107,2.22222,0.53619,-0.53619,-1.60857
+alert,5% of the 373 unchanged images,incompatible texture,no insertion,5.00447,4.3758,5.49172,4.36782,5.4878,4.47329,5.34351,4.82574,5.09383,5.09383
+alert,5% of the 373 unchanged images,incompatible texture,10 m insertion,4.9151,4.47425,5.64819,4.47531,5.66536,4.60317,5.55556,4.82574,4.82574,5.09383
+alert,5% of the 373 unchanged images,incompatible texture,20 m-grid insertion,5.09383,4.43425,5.66242,4.42774,5.66239,4.5584,5.53459,4.82574,5.09383,5.36193
+alert,5% of the 373 unchanged images,incompatible texture,10 m insertion - no insertion,-0.08937,-0.64518,0.90634,-0.63857,0.91864,-0.43668,0.74909,0.0,-0.2681,0.0
+alert,5% of the 373 unchanged images,incompatible texture,20 m-grid insertion - no insertion,0.08937,-0.68376,0.90441,-0.68426,0.90909,-0.47395,0.73421,0.0,0.0,0.2681
+alert,5% of the 373 unchanged images,incompatible texture,10 m insertion - 20 m-grid insertion,-0.17873,-0.69085,0.77524,-0.70258,0.78201,-0.53981,0.62657,0.0,-0.2681,-0.2681
+localized,5% of the 373 unchanged images,incompatible texture,no insertion,1.25112,0.32572,2.17865,0.31974,2.17865,0.43715,1.97532,1.60858,0.80429,1.34048
+localized,5% of the 373 unchanged images,incompatible texture,10 m insertion,0.89366,0.46759,2.14648,0.46574,2.16285,0.6734,1.95261,0.80429,0.80429,1.07239
+localized,5% of the 373 unchanged images,incompatible texture,20 m-grid insertion,1.25112,0.48485,1.95363,0.47847,1.95122,0.66858,1.72145,1.07239,1.07239,1.60858
+localized,5% of the 373 unchanged images,incompatible texture,10 m insertion - no insertion,-0.35746,-1.12994,1.19522,-1.1245,1.21457,-0.8299,0.84123,-0.80429,0.0,-0.2681
+localized,5% of the 373 unchanged images,incompatible texture,20 m-grid insertion - no insertion,0.0,-1.09092,1.03806,-1.08401,1.05582,-0.7716,0.7215,-0.53619,0.2681,0.2681
+localized,5% of the 373 unchanged images,incompatible texture,10 m insertion - 20 m-grid insertion,-0.35746,-0.57225,0.75758,-0.57252,0.76923,-0.44843,0.59,-0.2681,-0.2681,-0.53619
+area under the ROC curve,none: against nothing added,10 m injection,no insertion,71.49432,67.56831,78.50847,67.58247,78.5141,67.7638,78.40341,71.25114,72.56934,70.66248
+area under the ROC curve,none: against nothing added,10 m injection,10 m insertion,80.07628,75.87352,85.2886,75.87198,85.27349,75.99898,85.22377,79.79501,80.92346,79.51038
+area under the ROC curve,none: against nothing added,10 m injection,20 m-grid insertion,78.98976,74.82541,84.10243,74.82544,84.12154,74.93018,84.02296,78.55012,80.00633,78.41284
+area under the ROC curve,none: against nothing added,10 m injection,10 m insertion - no insertion,8.58196,5.91156,9.71118,5.90558,9.70858,6.09935,9.49016,8.54387,8.35412,8.8479
+area under the ROC curve,none: against nothing added,10 m injection,20 m-grid insertion - no insertion,7.49544,4.74773,8.55248,4.7321,8.56489,4.90438,8.36077,7.29898,7.43698,7.75036
+area under the ROC curve,none: against nothing added,10 m injection,10 m insertion - 20 m-grid insertion,1.08652,0.53922,1.81885,0.53844,1.82235,0.63356,1.73648,1.24489,0.91713,1.09754
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,no insertion,76.13941,71.00259,82.01893,71.05263,82.02615,71.79474,81.70886,77.4799,76.67561,74.26274
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,10 m insertion,76.67561,71.99992,82.91816,71.99032,82.91667,72.17126,82.79579,76.67561,77.2118,76.13941
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,20 m-grid insertion,75.33512,70.6422,81.71236,70.62044,81.73913,70.97791,81.33333,76.9437,75.33512,73.72654
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,10 m insertion - no insertion,0.53619,-3.01375,4.42804,-3.0303,4.39718,-2.06612,3.57556,-0.80429,0.53619,1.87668
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,20 m-grid insertion - no insertion,-0.80429,-3.8801,3.33352,-3.92157,3.30882,-3.22284,2.3704,-0.53619,-1.34048,-0.53619
+area under the ROC curve,"none: same scene, share above nothing added",10 m injection,10 m insertion - 20 m-grid insertion,1.34048,-1.15442,3.39428,-1.16505,3.38983,-0.29243,2.60166,-0.2681,1.87668,2.41287
+area under the ROC curve,none: against nothing added,sensor-consistent,no insertion,69.7348,66.05105,76.37179,66.06354,76.3762,66.16388,76.32044,69.60303,70.31604,69.28534
+area under the ROC curve,none: against nothing added,sensor-consistent,10 m insertion,76.51676,72.44181,81.72901,72.43567,81.70108,72.49813,81.65573,76.27813,77.00551,76.26663
+area under the ROC curve,none: against nothing added,sensor-consistent,20 m-grid insertion,77.10566,73.05415,82.20262,73.03878,82.18052,73.10257,82.11793,76.6562,77.76955,76.89123
+area under the ROC curve,none: against nothing added,sensor-consistent,10 m insertion - no insertion,6.78196,4.28993,7.84259,4.27396,7.85166,4.44685,7.66778,6.6751,6.68948,6.98129
+area under the ROC curve,none: against nothing added,sensor-consistent,20 m-grid insertion - no insertion,7.37086,4.72527,8.37908,4.72547,8.38085,4.91349,8.21677,7.05317,7.45351,7.60589
+area under the ROC curve,none: against nothing added,sensor-consistent,10 m insertion - 20 m-grid insertion,-0.5889,-1.10735,0.1373,-1.10519,0.14764,-0.97963,0.08096,-0.37807,-0.76404,-0.6246
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,no insertion,75.15639,70.58824,80.4137,70.61804,80.4428,71.20093,80.03678,76.67561,75.33512,73.45845
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,10 m insertion,72.74352,67.65491,79.85749,67.66283,79.88506,67.79976,79.6068,73.45845,72.38606,72.38606
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,20 m-grid insertion,73.99464,69.03621,80.62022,69.0411,80.63063,69.29548,80.34982,75.06703,72.65416,74.26274
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,10 m insertion - no insertion,-2.41287,-6.08882,3.18736,-6.08575,3.19149,-5.56923,2.37099,-3.21716,-2.94906,-1.07239
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,20 m-grid insertion - no insertion,-1.16175,-5.07054,3.93036,-5.07246,3.88889,-4.32099,2.89257,-1.60858,-2.68097,0.80429
+area under the ROC curve,"none: same scene, share above nothing added",sensor-consistent,10 m insertion - 20 m-grid insertion,-1.25112,-3.20632,1.7134,-3.20781,1.71429,-2.59839,1.28205,-1.60858,-0.2681,-1.87668
+area under the ROC curve,none: against nothing added,incompatible texture,no insertion,49.98886,49.89527,50.0391,49.89651,50.03785,49.90926,50.02122,49.96945,49.99173,50.00539
+area under the ROC curve,none: against nothing added,incompatible texture,10 m insertion,49.99437,49.91253,50.04052,49.91156,50.04012,49.92542,50.03034,50.00252,49.97736,50.00323
+area under the ROC curve,none: against nothing added,incompatible texture,20 m-grid insertion,50.00323,49.94031,50.06284,49.9393,50.06299,49.95346,50.0486,49.99677,49.98814,50.0248
+area under the ROC curve,none: against nothing added,incompatible texture,10 m insertion - no insertion,0.00551,-0.07212,0.09549,-0.07122,0.09642,-0.05596,0.08158,0.03306,-0.01438,-0.00216
+area under the ROC curve,none: against nothing added,incompatible texture,20 m-grid insertion - no insertion,0.01438,-0.04538,0.12019,-0.04492,0.1208,-0.0297,0.10748,0.02731,-0.00359,0.01941
+area under the ROC curve,none: against nothing added,incompatible texture,10 m insertion - 20 m-grid insertion,-0.00886,-0.07549,0.02324,-0.07497,0.02344,-0.06344,0.01204,0.00575,-0.01078,-0.02156
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,no insertion,48.79357,44.10253,52.36821,44.11765,52.35109,45.00703,51.14788,48.52547,46.91689,50.93834
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,10 m insertion,48.7042,42.22222,53.52393,42.21364,53.491,43.58954,52.1147,50.13405,45.04022,50.93834
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,20 m-grid insertion,50.75961,44.71545,56.12538,44.71545,56.13334,46.88793,53.69887,51.20644,45.84451,55.22788
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,10 m insertion - no insertion,-0.08937,-6.2993,5.29604,-6.32911,5.37037,-5.42889,4.44463,1.60858,-1.87668,0.0
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,20 m-grid insertion - no insertion,1.96604,-3.40429,7.80155,-3.38983,7.77778,-2.0167,6.61479,2.68097,-1.07239,4.28954
+area under the ROC curve,"none: same scene, share above nothing added",incompatible texture,10 m insertion - 20 m-grid insertion,-2.05541,-6.77226,1.66261,-6.72978,1.63551,-6.00006,0.72806,-1.07239,-0.80429,-4.28954
+area under the ROC curve,"real, all",,no insertion,89.21117,83.68829,92.10131,83.69452,92.10365,83.77958,92.0429,88.68571,89.82265,89.12516
+area under the ROC curve,"real, all",,10 m insertion,90.76031,87.83774,92.55502,87.85183,92.55319,87.87981,92.52733,90.75449,91.05085,90.47558
+area under the ROC curve,"real, all",,20 m-grid insertion,90.91452,87.96172,92.68751,87.98122,92.68211,88.01575,92.64534,91.00938,91.22846,90.50572
+area under the ROC curve,"real, all",,10 m insertion - no insertion,1.54914,-0.06644,4.88538,-0.06229,4.85351,0.00073,4.69399,2.06878,1.22821,1.35042
+area under the ROC curve,"real, all",,20 m-grid insertion - no insertion,1.70334,-0.00879,5.15124,-0.0003,5.09966,0.07778,4.91772,2.32367,1.40581,1.38055
+area under the ROC curve,"real, all",,10 m insertion - 20 m-grid insertion,-0.15421,-0.45615,0.18188,-0.45759,0.18101,-0.40987,0.13503,-0.25489,-0.1776,-0.03013
+area under the ROC curve,"real, new sites, all negatives",,no insertion,78.86974,63.51683,91.93218,63.52343,91.91475,63.84197,91.72973,77.26101,79.6619,79.68631
+area under the ROC curve,"real, new sites, all negatives",,10 m insertion,86.16786,78.56646,94.57556,78.56782,94.5817,78.71623,94.54761,87.10179,85.4497,85.95208
+area under the ROC curve,"real, new sites, all negatives",,20 m-grid insertion,86.77282,79.3149,94.76774,79.32474,94.78375,79.42077,94.74675,87.62292,86.34167,86.35387
+area under the ROC curve,"real, new sites, all negatives",,10 m insertion - no insertion,7.29812,-1.27416,17.55762,-1.30386,17.43088,-0.96249,16.58894,9.84077,5.7878,6.26577
+area under the ROC curve,"real, new sites, all negatives",,20 m-grid insertion - no insertion,7.90308,-1.49001,18.73775,-1.52445,18.62682,-1.06773,17.84582,10.3619,6.67976,6.66756
+area under the ROC curve,"real, new sites, all negatives",,10 m insertion - 20 m-grid insertion,-0.60496,-1.65406,0.42107,-1.65842,0.42368,-1.34257,0.2829,-0.52113,-0.89196,-0.40179
+area under the ROC curve,"real, new sites only",,no insertion,77.38961,62.23023,91.2984,62.31459,91.27088,62.68593,91.13625,75.40204,78.21881,78.54798
+area under the ROC curve,"real, new sites only",,10 m insertion,85.45464,77.50808,94.34133,77.50544,94.36723,77.60787,94.33675,86.40612,84.85326,85.10453
+area under the ROC curve,"real, new sites only",,20 m-grid insertion,86.1878,78.46877,94.62126,78.45479,94.61517,78.55917,94.57972,86.99327,85.93876,85.63137
+area under the ROC curve,"real, new sites only",,10 m insertion - no insertion,8.06503,-1.45846,17.71345,-1.49584,17.73404,-1.29547,16.63442,11.00409,6.63445,6.55655
+area under the ROC curve,"real, new sites only",,20 m-grid insertion - no insertion,8.79819,-1.54127,19.05571,-1.54112,19.05961,-1.27812,18.06106,11.59123,7.71995,7.08339
+area under the ROC curve,"real, new sites only",,10 m insertion - 20 m-grid insertion,-0.73316,-1.87096,0.3039,-1.87559,0.29724,-1.56213,0.18975,-0.58714,-1.0855,-0.52684

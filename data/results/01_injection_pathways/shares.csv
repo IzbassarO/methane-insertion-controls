@@ -1,0 +1,29 @@
+experiment,rate_kg_h,subset,pathway,measure,estimate,low,high
+main,1500.0,all,10 m injection,localized,0.957999,0.930756,0.985241
+main,1500.0,all,20 m averaging,localized,0.456394,0.335439,0.577349
+main,1500.0,all,sensor-consistent,localized,0.411985,0.287459,0.536511
+main,1500.0,all,10 m response,localized,0.648475,0.530239,0.766711
+MicroHH,1500.0,all,10 m injection,localized,0.994642,0.984116,1.005167
+MicroHH,1500.0,all,20 m averaging,localized,0.67783,0.51967,0.835989
+MicroHH,1500.0,all,sensor-consistent,localized,0.64501,0.4834,0.80662
+MicroHH,1500.0,all,10 m response,localized,0.841929,0.743244,0.940614
+WRF-LES,1500.0,all,10 m injection,localized,0.468806,0.305331,0.632281
+WRF-LES,1500.0,all,sensor-consistent,localized,0.230838,0.099842,0.361834
+Gaussian plume,1500.0,all,10 m injection,localized,0.885027,0.849765,0.929421
+Gaussian plume,1500.0,all,20 m averaging,localized,0.427807,0.345572,0.536233
+Gaussian plume,1500.0,all,sensor-consistent,localized,0.358289,0.266498,0.479101
+Gaussian plume,1500.0,all,10 m response,localized,0.510695,0.425388,0.625
+main,1500.0,five regimes,10 m injection,localized,0.962567,0.920188,1.004945
+main,1500.0,five regimes,20 m averaging,localized,0.470588,0.303032,0.638144
+main,1500.0,five regimes,sensor-consistent,localized,0.429412,0.25177,0.607053
+main,1500.0,five regimes,10 m response,localized,0.66631,0.49738,0.83524
+emission rate,1000.0,all,10 m injection,localized,0.924599,0.857095,0.992103
+emission rate,1000.0,all,sensor-consistent,localized,0.248128,0.081846,0.414411
+emission rate,2000.0,all,10 m injection,localized,0.980214,0.954597,1.005831
+emission rate,2000.0,all,sensor-consistent,localized,0.565775,0.413512,0.718039
+emission rate,3000.0,all,10 m injection,localized,0.991979,0.97924,1.004718
+emission rate,3000.0,all,sensor-consistent,localized,0.73262,0.608208,0.857032
+emission rate,5000.0,all,10 m injection,localized,0.996791,0.987873,1.00571
+emission rate,5000.0,all,sensor-consistent,localized,0.864706,0.780688,0.948724
+nothing added,0.0,all,nothing added,localized,0.017389,0.002679,0.032099
+nothing added,0.0,all,nothing added,alert,0.069288,0.025479,0.114552

@@ -1,0 +1,13 @@
+measure,condition,images,count,estimate,low,high,median_score
+localized,nothing added,373,6,0.016086,0.003676,0.025,0.261371
+localized,compatible texture,373,6,0.016086,0.003676,0.025,0.262577
+localized,incompatible texture,373,6,0.016086,0.003676,0.025,0.26178
+localized,sensor-consistent,373,6,0.016086,0.003676,0.025,0.261286
+localized,10 m injection,373,6,0.016086,0.003676,0.025,0.260775
+localized,"10 m injection, 20 t/h",373,8,0.021448,0.0,0.036631,0.225273
+alert,nothing added,373,114,0.30563,0.216534,0.354167,0.261371
+alert,compatible texture,373,113,0.302949,0.213591,0.351817,0.262577
+alert,incompatible texture,373,113,0.302949,0.213591,0.351817,0.26178
+alert,sensor-consistent,373,113,0.302949,0.212871,0.351648,0.261286
+alert,10 m injection,373,114,0.30563,0.216077,0.353198,0.260775
+alert,"10 m injection, 20 t/h",373,99,0.265416,0.167883,0.324851,0.225273

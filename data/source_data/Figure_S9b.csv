@@ -1,0 +1,21 @@
+detector,rule,references_used,localized_percent
+MARS-S2L,best single reference,1,10.5664
+MARS-S2L,best single reference,2,10.8932
+MARS-S2L,best single reference,3,11.5468
+MARS-S2L,best single reference,4,11.5468
+MARS-S2L,best single reference,5,11.5468
+MARS-S2L,"mean of scores, calibrated threshold",1,11.5468
+MARS-S2L,"mean of scores, calibrated threshold",2,14.1612
+MARS-S2L,"mean of scores, calibrated threshold",3,14.7059
+MARS-S2L,"mean of scores, calibrated threshold",4,14.0523
+MARS-S2L,"mean of scores, calibrated threshold",5,11.8736
+MBMP,best single reference,1,0.8715
+MBMP,best single reference,2,0.6536
+MBMP,best single reference,3,0.6536
+MBMP,best single reference,4,0.6536
+MBMP,best single reference,5,0.6536
+MBMP,"mean of scores, calibrated threshold",1,0.8715
+MBMP,"mean of scores, calibrated threshold",2,0.0
+MBMP,"mean of scores, calibrated threshold",3,0.0
+MBMP,"mean of scores, calibrated threshold",4,0.6536
+MBMP,"mean of scores, calibrated threshold",5,0.6536

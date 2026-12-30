@@ -1,0 +1,21 @@
+percentile,image,score_best_reference,localized
+10,10 m injection,0.8746,True
+10,sensor-consistent,0.0376,False
+10,"10 m injection, compatible part",0.0619,False
+10,incompatible texture,0.9999,True
+10,compatible texture,0.1621,False
+30,10 m injection,0.9766,True
+30,sensor-consistent,0.0305,False
+30,"10 m injection, compatible part",0.164,False
+30,incompatible texture,1.0,True
+30,compatible texture,0.0247,False
+70,10 m injection,0.9897,True
+70,sensor-consistent,0.0003,False
+70,"10 m injection, compatible part",0.0016,False
+70,incompatible texture,0.9997,True
+70,compatible texture,0.0003,False
+90,10 m injection,0.9994,True
+90,sensor-consistent,0.0034,False
+90,"10 m injection, compatible part",0.027,False
+90,incompatible texture,0.9998,True
+90,compatible texture,0.0003,False

@@ -1,0 +1,23 @@
+network,image,images,localized_images,localized_percent,low_percent,high_percent
+"CH4Net, trained with simulated plumes",10 m injection,373,369,98.928,97.925,99.699
+"CH4Net, trained without simulated plumes",10 m injection,373,11,2.949,1.548,5.485
+"CH4Net, trained with simulated plumes",sensor-consistent,373,23,6.166,3.039,10.714
+"CH4Net, trained without simulated plumes",sensor-consistent,373,10,2.681,1.345,5.019
+"CH4Net, trained with simulated plumes",incompatible part of 10 m injection,373,370,99.196,97.983,100.0
+"CH4Net, trained without simulated plumes",incompatible part of 10 m injection,373,6,1.609,0.619,3.137
+"CH4Net, trained with simulated plumes",incompatible texture,373,373,100.0,100.0,100.0
+"CH4Net, trained without simulated plumes",incompatible texture,373,6,1.609,0.59,3.15
+"CH4Net, trained with simulated plumes",incompatible texture in a disk,373,373,100.0,100.0,100.0
+"CH4Net, trained without simulated plumes",incompatible texture in a disk,373,6,1.609,0.615,3.137
+"CH4Net, trained with simulated plumes",incompatible texture in B12 only,373,372,99.732,98.893,100.0
+"CH4Net, trained without simulated plumes",incompatible texture in B12 only,373,6,1.609,0.628,3.175
+"CH4Net, trained with simulated plumes",compatible texture,373,5,1.34,0.228,3.021
+"CH4Net, trained without simulated plumes",compatible texture,373,6,1.609,0.627,3.147
+"CH4Net, trained with simulated plumes","compatible texture, amplitude x2",373,8,2.145,0.436,4.808
+"CH4Net, trained without simulated plumes","compatible texture, amplitude x2",373,6,1.609,0.61,3.155
+"CH4Net, trained with simulated plumes","compatible texture, amplitude x4",373,4,1.072,0.0,2.696
+"CH4Net, trained without simulated plumes","compatible texture, amplitude x4",373,5,1.34,0.386,2.827
+"CH4Net, trained with simulated plumes","compatible texture, amplitude x8",373,1,0.268,0.0,0.548
+"CH4Net, trained without simulated plumes","compatible texture, amplitude x8",373,6,1.609,0.563,3.433
+"CH4Net, trained with simulated plumes",nothing added,373,6,1.609,0.474,3.019
+"CH4Net, trained without simulated plumes",nothing added,373,6,1.609,0.585,3.152

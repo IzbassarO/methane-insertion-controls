@@ -1,0 +1,5 @@
+threshold_type,measure,rate_kg_h,sites,estimate,low,high,standard_error,standard_deviation,p,p_holm,confirmed_below_zero
+threshold 0.5,changed decisions,-1,209,-0.095153,-0.123842,-0.06745,0.014338,0.207261,0.0001,0.0004,True
+threshold 0.5,localized,-1,209,-0.0433,-0.05594,-0.031404,0.0063,0.090939,0.0001,0.0004,True
+calibrated threshold,changed decisions,-1,209,-0.068039,-0.096824,-0.03747,0.015131,0.203636,0.0001,0.0004,True
+calibrated threshold,localized,-1,209,0.000465,-0.018655,0.018602,0.009483,0.087987,0.974551,0.974551,False

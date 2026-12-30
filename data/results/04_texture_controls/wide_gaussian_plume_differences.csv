@@ -1,0 +1,4 @@
+contrast,estimate,low,high,wind_regimes,p_one_sided
+10 m injection - sensor-consistent,0.35338,0.24444,0.44286,1,5e-05
+"10 m injection, compatible part - sensor-consistent",0.09774,0.04346,0.17391,1,0.002
+"10 m injection - 10 m injection, compatible part",0.25564,0.15278,0.32857,1,5e-05

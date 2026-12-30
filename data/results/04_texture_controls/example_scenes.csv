@@ -1,0 +1,46 @@
+quantile,site,image,score_best_reference,share_in_mask,localized,peak_reduction_b12_percent,rms_change_in_mask_percent
+0.1,N077a,nothing added,0.1717,0.27,False,0.0,0.0
+0.1,N077a,10 m injection,0.8746,0.8958,True,9.4071,0.6163
+0.1,N077a,20 m averaging,0.0472,0.26,False,3.8735,0.4811
+0.1,N077a,10 m response,0.0486,0.25,False,4.1107,0.4849
+0.1,N077a,sensor-consistent,0.0376,0.25,False,3.083,0.4423
+0.1,N077a,"10 m injection, compatible part",0.0619,0.27,False,6.0908,0.5851
+0.1,N077a,incompatible part of 10 m injection,0.1059,0.66,False,3.6143,0.1678
+0.1,N077a,incompatible texture,0.9999,1.0,True,0.4511,0.1318
+0.1,N077a,compatible texture,0.1621,0.23,False,0.5033,0.1307
+0.3,N014a,nothing added,0.033,0.0,False,0.0,0.0
+0.3,N014a,10 m injection,0.9766,1.0,True,7.4148,0.413
+0.3,N014a,20 m averaging,0.0549,1.0,False,3.7641,0.3278
+0.3,N014a,10 m response,0.3086,1.0,False,3.2622,0.3138
+0.3,N014a,sensor-consistent,0.0305,1.0,False,2.6976,0.2951
+0.3,N014a,"10 m injection, compatible part",0.164,1.0,False,5.5226,0.3882
+0.3,N014a,incompatible part of 10 m injection,0.9872,1.0,True,3.8512,0.1416
+0.3,N014a,incompatible texture,1.0,1.0,True,0.5859,0.1543
+0.3,N014a,compatible texture,0.0247,0.0,False,0.5342,0.1507
+0.5,N070a,nothing added,0.0333,0.0,False,0.0,0.0
+0.5,N070a,10 m injection,0.9964,1.0,True,3.247,0.4475
+0.5,N070a,20 m averaging,0.0145,1.0,False,1.7384,0.3708
+0.5,N070a,10 m response,0.0237,1.0,False,1.6112,0.3561
+0.5,N070a,sensor-consistent,0.0104,0.0,False,1.3356,0.3357
+0.5,N070a,"10 m injection, compatible part",0.6999,1.0,True,2.4847,0.4339
+0.5,N070a,incompatible part of 10 m injection,0.9957,1.0,True,1.0082,0.111
+0.5,N070a,incompatible texture,0.9995,1.0,True,0.4075,0.117
+0.5,N070a,compatible texture,0.0407,0.0,False,0.3659,0.1151
+0.7,T097a,nothing added,0.0003,0.0,False,0.0,0.0
+0.7,T097a,10 m injection,0.9897,0.993,True,5.3788,0.439
+0.7,T097a,20 m averaging,0.0006,1.0,False,2.6915,0.3565
+0.7,T097a,10 m response,0.9489,1.0,True,2.6221,0.3428
+0.7,T097a,sensor-consistent,0.0003,0.8,False,2.0394,0.3229
+0.7,T097a,"10 m injection, compatible part",0.0016,1.0,False,3.9926,0.4203
+0.7,T097a,incompatible part of 10 m injection,0.9924,0.9735,True,2.3158,0.1299
+0.7,T097a,incompatible texture,0.9997,1.0,True,0.4465,0.1326
+0.7,T097a,compatible texture,0.0003,0.0,False,0.458,0.1297
+0.9,N045a,nothing added,0.0003,0.04,False,0.0,0.0
+0.9,N045a,10 m injection,0.9994,1.0,True,8.1518,0.6321
+0.9,N045a,20 m averaging,0.0059,0.9802,False,4.7001,0.5363
+0.9,N045a,10 m response,0.0454,1.0,False,4.186,0.5209
+0.9,N045a,sensor-consistent,0.0034,0.96,False,3.3782,0.4947
+0.9,N045a,"10 m injection, compatible part",0.027,0.99,False,6.6354,0.6122
+0.9,N045a,incompatible part of 10 m injection,0.9963,1.0,True,3.0858,0.1649
+0.9,N045a,incompatible texture,0.9998,1.0,True,0.6229,0.1849
+0.9,N045a,compatible texture,0.0003,0.2,False,0.7117,0.1822

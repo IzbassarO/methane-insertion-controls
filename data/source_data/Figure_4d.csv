@@ -1,0 +1,7 @@
+insertion,part,excess_over_sensor_consistent_percentage_points,low_percentage_points,high_percentage_points
+10 m injection,as inserted,53.791,41.731,65.852
+10 m injection,grid-compatible part,11.151,5.426,16.876
+10 m response,as inserted,23.283,16.596,29.969
+10 m response,grid-compatible part,3.122,-0.032,6.276
+"10 m injection, wide Gaussian plume",as inserted,35.338,24.444,44.286
+"10 m injection, wide Gaussian plume",grid-compatible part,9.774,4.346,17.391

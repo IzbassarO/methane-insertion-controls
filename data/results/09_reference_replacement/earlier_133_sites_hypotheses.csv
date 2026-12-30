@@ -1,0 +1,5 @@
+hypothesis,limit,estimate,low,high,p_one_sided,group_estimate,group_low,group_high,without_largest_group_estimate,without_largest_group_low,without_largest_group_high,own_threshold_estimate,own_threshold_low,own_threshold_high,checks_hold,p_holm,confirmed
+H1,-0.05,0.002193,-0.052318,0.029135,0.030098,0.002193,-0.052837,0.051471,0.024359,-0.035354,0.058908,-0.00188,-0.053258,0.043546,False,0.030098,False
+H2,0.0,-0.06391,-0.093045,-0.036341,0.0001,-0.06391,-0.092106,-0.015783,-0.048718,-0.09779,-0.003967,,,,True,0.0002,True
+H3,0.0,0.063596,0.043546,0.085213,5e-05,0.063596,0.032407,0.077428,0.05,0.025641,0.079365,,,,True,0.0002,True
+H4,0.1,0.33584,0.269424,0.404762,5e-05,0.33584,0.240196,0.383951,0.310256,0.227273,0.397063,,,,True,0.0002,True

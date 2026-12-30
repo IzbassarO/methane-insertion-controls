@@ -1,0 +1,49 @@
+places,images,network,difference,estimate,low,high
+all,302,MARS-S2L,incompatible texture - compatible texture,0.884106,0.830935,0.922078
+all,302,MARS-S2L,10 m injection - sensor-consistent,0.63245,0.527997,0.712963
+all,302,MARS-S2L,incompatible texture - nothing added,0.900662,0.851235,0.936364
+all,302,"MARS-S2L, trained without simulated plumes",incompatible texture - compatible texture,-0.003311,-0.011952,0.0
+all,302,"MARS-S2L, trained without simulated plumes",10 m injection - sensor-consistent,0.02649,0.009009,0.05
+all,302,"MARS-S2L, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+all,302,"CH4Net, trained with simulated plumes",incompatible texture - compatible texture,0.927152,0.871679,0.964706
+all,302,"CH4Net, trained with simulated plumes",10 m injection - sensor-consistent,0.900662,0.835439,0.946701
+all,302,"CH4Net, trained with simulated plumes",incompatible texture - nothing added,0.930464,0.878542,0.966292
+all,302,"CH4Net, trained without simulated plumes",incompatible texture - compatible texture,-0.003311,-0.011905,0.0
+all,302,"CH4Net, trained without simulated plumes",10 m injection - sensor-consistent,0.003311,0.0,0.011905
+all,302,"CH4Net, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+cataloged places,153,MARS-S2L,incompatible texture - compatible texture,0.862745,0.776858,0.922481
+cataloged places,153,MARS-S2L,10 m injection - sensor-consistent,0.627451,0.46729,0.74026
+cataloged places,153,MARS-S2L,incompatible texture - nothing added,0.875817,0.789474,0.93496
+cataloged places,153,"MARS-S2L, trained without simulated plumes",incompatible texture - compatible texture,-0.006536,-0.02381,0.0
+cataloged places,153,"MARS-S2L, trained without simulated plumes",10 m injection - sensor-consistent,0.013072,0.0,0.036697
+cataloged places,153,"MARS-S2L, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+cataloged places,153,"CH4Net, trained with simulated plumes",incompatible texture - compatible texture,0.901961,0.810811,0.960784
+cataloged places,153,"CH4Net, trained with simulated plumes",10 m injection - sensor-consistent,0.888889,0.796296,0.95122
+cataloged places,153,"CH4Net, trained with simulated plumes",incompatible texture - nothing added,0.901961,0.814516,0.959187
+cataloged places,153,"CH4Net, trained without simulated plumes",incompatible texture - compatible texture,0.0,0.0,0.0
+cataloged places,153,"CH4Net, trained without simulated plumes",10 m injection - sensor-consistent,0.0,0.0,0.0
+cataloged places,153,"CH4Net, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+archive sites,149,MARS-S2L,incompatible texture - compatible texture,0.90604,0.857143,0.948529
+archive sites,149,MARS-S2L,10 m injection - sensor-consistent,0.637584,0.536232,0.730496
+archive sites,149,MARS-S2L,incompatible texture - nothing added,0.926174,0.884055,0.962406
+archive sites,149,"MARS-S2L, trained without simulated plumes",incompatible texture - compatible texture,0.0,0.0,0.0
+archive sites,149,"MARS-S2L, trained without simulated plumes",10 m injection - sensor-consistent,0.040268,0.008929,0.076923
+archive sites,149,"MARS-S2L, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+archive sites,149,"CH4Net, trained with simulated plumes",incompatible texture - compatible texture,0.95302,0.901961,0.991032
+archive sites,149,"CH4Net, trained with simulated plumes",10 m injection - sensor-consistent,0.912752,0.84,0.97006
+archive sites,149,"CH4Net, trained with simulated plumes",incompatible texture - nothing added,0.959732,0.910959,0.993865
+archive sites,149,"CH4Net, trained without simulated plumes",incompatible texture - compatible texture,-0.006711,-0.023077,0.0
+archive sites,149,"CH4Net, trained without simulated plumes",10 m injection - sensor-consistent,0.006711,0.0,0.023077
+archive sites,149,"CH4Net, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+archive sites new to the network,106,MARS-S2L,incompatible texture - compatible texture,0.924528,0.864865,0.972603
+archive sites new to the network,106,MARS-S2L,10 m injection - sensor-consistent,0.603774,0.5,0.726027
+archive sites new to the network,106,MARS-S2L,incompatible texture - nothing added,0.943396,0.890909,0.981481
+archive sites new to the network,106,"MARS-S2L, trained without simulated plumes",incompatible texture - compatible texture,0.0,0.0,0.0
+archive sites new to the network,106,"MARS-S2L, trained without simulated plumes",10 m injection - sensor-consistent,0.056604,0.012987,0.098214
+archive sites new to the network,106,"MARS-S2L, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0
+archive sites new to the network,106,"CH4Net, trained with simulated plumes",incompatible texture - compatible texture,0.943396,0.884298,0.990741
+archive sites new to the network,106,"CH4Net, trained with simulated plumes",10 m injection - sensor-consistent,0.886792,0.805825,0.962963
+archive sites new to the network,106,"CH4Net, trained with simulated plumes",incompatible texture - nothing added,0.95283,0.895652,1.0
+archive sites new to the network,106,"CH4Net, trained without simulated plumes",incompatible texture - compatible texture,-0.009434,-0.030769,0.0
+archive sites new to the network,106,"CH4Net, trained without simulated plumes",10 m injection - sensor-consistent,0.009434,0.0,0.030769
+archive sites new to the network,106,"CH4Net, trained without simulated plumes",incompatible texture - nothing added,0.0,0.0,0.0

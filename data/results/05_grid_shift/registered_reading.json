@@ -1,0 +1,22 @@
+{
+ "first_rule": {
+  "estimate": 0.8766756032171582,
+  "low": 0.8240343347639485,
+  "high": 0.9486301369863014,
+  "margin": 0.0,
+  "p": 4.999750012499375e-05,
+  "reading": "grid violation",
+  "firm": true
+ },
+ "pair": {
+  "reading": "the network notices the shifted grid at equal strength outside the grid",
+  "firm": true,
+  "texture_on_the_grid_responds": false,
+  "pattern_matters_too": false
+ },
+ "conclusion": {
+  "conclusion": "grid violation",
+  "firm": true
+ },
+ "control_above_80": false
+}

@@ -1,0 +1,23 @@
+network,image,images,localized_images,localized_percent,low_percent,high_percent
+MARS-S2L,10 m injection,373,350,93.834,91.484,97.306
+"MARS-S2L, trained without simulated plumes",10 m injection,373,81,21.716,14.015,32.773
+MARS-S2L,sensor-consistent,373,164,43.968,36.013,54.046
+"MARS-S2L, trained without simulated plumes",sensor-consistent,373,72,19.303,12.172,29.355
+MARS-S2L,incompatible part of 10 m injection,373,334,89.544,85.981,94.571
+"MARS-S2L, trained without simulated plumes",incompatible part of 10 m injection,373,3,0.804,0.0,1.778
+MARS-S2L,incompatible texture,373,353,94.638,92.063,98.312
+"MARS-S2L, trained without simulated plumes",incompatible texture,373,3,0.804,0.0,1.767
+MARS-S2L,incompatible texture in a disk,373,353,94.638,92.398,97.627
+"MARS-S2L, trained without simulated plumes",incompatible texture in a disk,373,0,0.0,0.0,0.0
+MARS-S2L,incompatible texture in B12 only,373,353,94.638,92.052,98.298
+"MARS-S2L, trained without simulated plumes",incompatible texture in B12 only,373,3,0.804,0.0,1.778
+MARS-S2L,compatible texture,373,5,1.34,0.0,2.266
+"MARS-S2L, trained without simulated plumes",compatible texture,373,1,0.268,0.0,1.028
+MARS-S2L,"compatible texture, amplitude x2",373,28,7.507,4.211,11.745
+"MARS-S2L, trained without simulated plumes","compatible texture, amplitude x2",373,1,0.268,0.0,0.546
+MARS-S2L,"compatible texture, amplitude x4",373,111,29.759,20.578,42.765
+"MARS-S2L, trained without simulated plumes","compatible texture, amplitude x4",373,3,0.804,0.0,1.563
+MARS-S2L,"compatible texture, amplitude x8",373,205,54.96,44.506,69.853
+"MARS-S2L, trained without simulated plumes","compatible texture, amplitude x8",373,9,2.413,0.626,4.971
+MARS-S2L,nothing added,373,6,1.609,0.373,2.484
+"MARS-S2L, trained without simulated plumes",nothing added,373,3,0.804,0.0,1.77

@@ -1,0 +1,11 @@
+network,condition,localized_percent,low_percent,high_percent,seed_101_percent,seed_102_percent,seed_103_percent
+Published network,incompatible texture,94.6381,92.0518,98.2674,,,
+Published network,10 m injection,93.8338,91.5077,97.2973,,,
+Starting network,incompatible texture,0.8043,0.0,1.7501,,,
+Starting network,10 m injection,21.7158,14.0449,32.6472,,,
+"Retrained, no insertion",incompatible texture,0.8937,0.1061,2.0599,1.3405,0.5362,0.8043
+"Retrained, no insertion",10 m injection,25.8266,17.8174,37.5512,25.2011,29.4906,22.7882
+"Retrained, 10 m insertion",incompatible texture,1.966,0.883,3.3226,2.1448,2.1448,1.6086
+"Retrained, 10 m insertion",10 m injection,39.3208,30.2396,50.8658,41.555,43.1635,33.244
+"Retrained, 20 m-grid insertion",incompatible texture,1.6086,0.678,2.58,1.6086,1.6086,1.6086
+"Retrained, 20 m-grid insertion",10 m injection,34.7632,26.6376,44.8773,35.6568,38.3378,30.2949

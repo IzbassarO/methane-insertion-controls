@@ -1,0 +1,243 @@
+run,condition,value,quantity
+MARS-S2L,compatible texture,0.1947551036949574,mean change of the logit against nothing added
+MARS-S2L,shifted texture,12.274598624265003,mean change of the logit against nothing added
+MARS-S2L,incompatible texture,12.78271668897877,mean change of the logit against nothing added
+MARS-S2L,texture outside both grids,12.4115220375614,mean change of the logit against nothing added
+MARS-S2L,sensor-consistent,4.525627690094687,mean change of the logit against nothing added
+MARS-S2L,10 m response,,mean change of the logit against nothing added
+MARS-S2L,10 m injection,9.643598377893202,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",compatible texture,0.04500300520868003,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",shifted texture,0.030956406329244318,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",incompatible texture,-0.001075672584874087,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",texture outside both grids,0.0005195400748227169,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",sensor-consistent,3.480007119042851,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",10 m response,,mean change of the logit against nothing added
+"MARS-S2L, trained without simulated plumes",10 m injection,3.8845574030036003,mean change of the logit against nothing added
+"no insertion, seed 101",compatible texture,0.05051546671790327,mean change of the logit against nothing added
+"no insertion, seed 101",shifted texture,0.03591151157115227,mean change of the logit against nothing added
+"no insertion, seed 101",incompatible texture,-0.002496083154879791,mean change of the logit against nothing added
+"no insertion, seed 101",texture outside both grids,0.0023161898605651744,mean change of the logit against nothing added
+"no insertion, seed 101",sensor-consistent,3.3002152199385955,mean change of the logit against nothing added
+"no insertion, seed 101",10 m response,3.4933577809361855,mean change of the logit against nothing added
+"no insertion, seed 101",10 m injection,3.6859711001899798,mean change of the logit against nothing added
+"10 m insertion, seed 101",compatible texture,0.02532406954972956,mean change of the logit against nothing added
+"10 m insertion, seed 101",shifted texture,0.010841815192000679,mean change of the logit against nothing added
+"10 m insertion, seed 101",incompatible texture,-0.0007935914446422446,mean change of the logit against nothing added
+"10 m insertion, seed 101",texture outside both grids,-3.061981620623141e-05,mean change of the logit against nothing added
+"10 m insertion, seed 101",sensor-consistent,2.689425965420127,mean change of the logit against nothing added
+"10 m insertion, seed 101",10 m response,2.8802705831625732,mean change of the logit against nothing added
+"10 m insertion, seed 101",10 m injection,3.188810607369947,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",compatible texture,0.010745139281781169,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",shifted texture,-0.0009087978310508281,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",incompatible texture,-0.0002467839506393724,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",texture outside both grids,0.00027607000190359697,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",sensor-consistent,2.6146257068619545,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",10 m response,2.7399630244999984,mean change of the logit against nothing added
+"20 m-grid insertion, seed 101",10 m injection,2.8606857934790897,mean change of the logit against nothing added
+"no insertion, seed 102",compatible texture,0.00855035635358896,mean change of the logit against nothing added
+"no insertion, seed 102",shifted texture,-0.007600925957020578,mean change of the logit against nothing added
+"no insertion, seed 102",incompatible texture,-0.0011032778130646876,mean change of the logit against nothing added
+"no insertion, seed 102",texture outside both grids,-0.0022449182591958946,mean change of the logit against nothing added
+"no insertion, seed 102",sensor-consistent,3.243779084168915,mean change of the logit against nothing added
+"no insertion, seed 102",10 m response,3.45415882529423,mean change of the logit against nothing added
+"no insertion, seed 102",10 m injection,3.6970286999034565,mean change of the logit against nothing added
+"10 m insertion, seed 102",compatible texture,0.033912105595393156,mean change of the logit against nothing added
+"10 m insertion, seed 102",shifted texture,0.0263181208920206,mean change of the logit against nothing added
+"10 m insertion, seed 102",incompatible texture,-0.0011935096645426077,mean change of the logit against nothing added
+"10 m insertion, seed 102",texture outside both grids,0.00040599617984464335,mean change of the logit against nothing added
+"10 m insertion, seed 102",sensor-consistent,2.8022046919261476,mean change of the logit against nothing added
+"10 m insertion, seed 102",10 m response,3.013119173838041,mean change of the logit against nothing added
+"10 m insertion, seed 102",10 m injection,3.373263739080734,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",compatible texture,0.01870816898017667,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",shifted texture,0.010040287357002894,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",incompatible texture,-0.000976802003803707,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",texture outside both grids,0.0012255883302170374,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",sensor-consistent,2.9012297605733703,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",10 m response,3.0499542216959763,mean change of the logit against nothing added
+"20 m-grid insertion, seed 102",10 m injection,3.240301497457942,mean change of the logit against nothing added
+"no insertion, seed 103",compatible texture,0.005468755258707704,mean change of the logit against nothing added
+"no insertion, seed 103",shifted texture,0.010406426332618585,mean change of the logit against nothing added
+"no insertion, seed 103",incompatible texture,0.002966376212063713,mean change of the logit against nothing added
+"no insertion, seed 103",texture outside both grids,-3.9813906282493746e-05,mean change of the logit against nothing added
+"no insertion, seed 103",sensor-consistent,3.1659216441927707,mean change of the logit against nothing added
+"no insertion, seed 103",10 m response,3.335581690090832,mean change of the logit against nothing added
+"no insertion, seed 103",10 m injection,3.4929964418092663,mean change of the logit against nothing added
+"10 m insertion, seed 103",compatible texture,0.025787409114096344,mean change of the logit against nothing added
+"10 m insertion, seed 103",shifted texture,0.01584280483244045,mean change of the logit against nothing added
+"10 m insertion, seed 103",incompatible texture,0.00010533441789124669,mean change of the logit against nothing added
+"10 m insertion, seed 103",texture outside both grids,0.000589224816571814,mean change of the logit against nothing added
+"10 m insertion, seed 103",sensor-consistent,2.7413856827739336,mean change of the logit against nothing added
+"10 m insertion, seed 103",10 m response,2.9247022479085136,mean change of the logit against nothing added
+"10 m insertion, seed 103",10 m injection,3.2151467208647295,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",compatible texture,0.021954554701483605,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",shifted texture,0.014873379850305428,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",incompatible texture,-8.442268774861656e-05,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",texture outside both grids,0.0007004842141461113,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",sensor-consistent,2.7754949422751953,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",10 m response,2.8898351026669618,mean change of the logit against nothing added
+"20 m-grid insertion, seed 103",10 m injection,2.9899143366464753,mean change of the logit against nothing added
+MARS-S2L,compatible texture,0.9994586601046649,largest change of the score against nothing added
+MARS-S2L,shifted texture,0.9998701504862311,largest change of the score against nothing added
+MARS-S2L,incompatible texture,0.9998386796594332,largest change of the score against nothing added
+MARS-S2L,texture outside both grids,0.9998314080114596,largest change of the score against nothing added
+"MARS-S2L, trained without simulated plumes",compatible texture,0.11313150097407743,largest change of the score against nothing added
+"MARS-S2L, trained without simulated plumes",shifted texture,0.10279758712135845,largest change of the score against nothing added
+"MARS-S2L, trained without simulated plumes",incompatible texture,0.008623526128531012,largest change of the score against nothing added
+"MARS-S2L, trained without simulated plumes",texture outside both grids,0.008753592872153604,largest change of the score against nothing added
+"no insertion, seed 101",compatible texture,0.3552729781067683,largest change of the score against nothing added
+"no insertion, seed 101",shifted texture,0.33883572998638556,largest change of the score against nothing added
+"no insertion, seed 101",incompatible texture,0.03836823407777956,largest change of the score against nothing added
+"no insertion, seed 101",texture outside both grids,0.020022347276153596,largest change of the score against nothing added
+"10 m insertion, seed 101",compatible texture,0.31198964402847196,largest change of the score against nothing added
+"10 m insertion, seed 101",shifted texture,0.3030010184659204,largest change of the score against nothing added
+"10 m insertion, seed 101",incompatible texture,0.009634647295342802,largest change of the score against nothing added
+"10 m insertion, seed 101",texture outside both grids,0.009196685064125631,largest change of the score against nothing added
+"20 m-grid insertion, seed 101",compatible texture,0.22076685597107826,largest change of the score against nothing added
+"20 m-grid insertion, seed 101",shifted texture,0.11912403128326332,largest change of the score against nothing added
+"20 m-grid insertion, seed 101",incompatible texture,0.008210273939312174,largest change of the score against nothing added
+"20 m-grid insertion, seed 101",texture outside both grids,0.010468405346728105,largest change of the score against nothing added
+"no insertion, seed 102",compatible texture,0.1346435186137569,largest change of the score against nothing added
+"no insertion, seed 102",shifted texture,0.1667688657466897,largest change of the score against nothing added
+"no insertion, seed 102",incompatible texture,0.0061275689313333714,largest change of the score against nothing added
+"no insertion, seed 102",texture outside both grids,0.01362765597264115,largest change of the score against nothing added
+"10 m insertion, seed 102",compatible texture,0.16766339047921974,largest change of the score against nothing added
+"10 m insertion, seed 102",shifted texture,0.17755795647235573,largest change of the score against nothing added
+"10 m insertion, seed 102",incompatible texture,0.01571587938110497,largest change of the score against nothing added
+"10 m insertion, seed 102",texture outside both grids,0.015973398730011468,largest change of the score against nothing added
+"20 m-grid insertion, seed 102",compatible texture,0.20224646392125578,largest change of the score against nothing added
+"20 m-grid insertion, seed 102",shifted texture,0.1924461735729892,largest change of the score against nothing added
+"20 m-grid insertion, seed 102",incompatible texture,0.019385905181479757,largest change of the score against nothing added
+"20 m-grid insertion, seed 102",texture outside both grids,0.010607048637211847,largest change of the score against nothing added
+"no insertion, seed 103",compatible texture,0.23558862944560133,largest change of the score against nothing added
+"no insertion, seed 103",shifted texture,0.2672562946947892,largest change of the score against nothing added
+"no insertion, seed 103",incompatible texture,0.010704178406058418,largest change of the score against nothing added
+"no insertion, seed 103",texture outside both grids,0.04881951852371458,largest change of the score against nothing added
+"10 m insertion, seed 103",compatible texture,0.07512620423494809,largest change of the score against nothing added
+"10 m insertion, seed 103",shifted texture,0.07836109309619133,largest change of the score against nothing added
+"10 m insertion, seed 103",incompatible texture,0.005565502870467753,largest change of the score against nothing added
+"10 m insertion, seed 103",texture outside both grids,0.009839616433509946,largest change of the score against nothing added
+"20 m-grid insertion, seed 103",compatible texture,0.15836755399345748,largest change of the score against nothing added
+"20 m-grid insertion, seed 103",shifted texture,0.14527589807926233,largest change of the score against nothing added
+"20 m-grid insertion, seed 103",incompatible texture,0.008770393525082909,largest change of the score against nothing added
+"20 m-grid insertion, seed 103",texture outside both grids,0.009850329550317838,largest change of the score against nothing added
+MARS-S2L,compatible texture,8.0,number of the 373 decisions (score > 0.5) that differ from nothing
+MARS-S2L,shifted texture,312.0,number of the 373 decisions (score > 0.5) that differ from nothing
+MARS-S2L,incompatible texture,330.0,number of the 373 decisions (score > 0.5) that differ from nothing
+MARS-S2L,texture outside both grids,325.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"MARS-S2L, trained without simulated plumes",compatible texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"MARS-S2L, trained without simulated plumes",shifted texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"MARS-S2L, trained without simulated plumes",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"MARS-S2L, trained without simulated plumes",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 101",compatible texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 101",shifted texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 101",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 101",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 101",compatible texture,3.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 101",shifted texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 101",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 101",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 101",compatible texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 101",shifted texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 101",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 101",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 102",compatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 102",shifted texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 102",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 102",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 102",compatible texture,2.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 102",shifted texture,3.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 102",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 102",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 102",compatible texture,3.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 102",shifted texture,3.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 102",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 102",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 103",compatible texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 103",shifted texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 103",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"no insertion, seed 103",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 103",compatible texture,1.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 103",shifted texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 103",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"10 m insertion, seed 103",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 103",compatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 103",shifted texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 103",incompatible texture,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+"20 m-grid insertion, seed 103",texture outside both grids,0.0,number of the 373 decisions (score > 0.5) that differ from nothing
+MARS-S2L,compatible texture,0.5222563232683337,area under the ROC curve against nothing added
+MARS-S2L,shifted texture,0.9623658618979508,area under the ROC curve against nothing added
+MARS-S2L,incompatible texture,0.9826132581992252,area under the ROC curve against nothing added
+MARS-S2L,texture outside both grids,0.980392297795571,area under the ROC curve against nothing added
+MARS-S2L,sensor-consistent,0.8185640664419351,area under the ROC curve against nothing added
+MARS-S2L,10 m response,,area under the ROC curve against nothing added
+MARS-S2L,10 m injection,0.989513329356209,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",compatible texture,0.504510202761466,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",shifted texture,0.5027276843792452,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",incompatible texture,0.4998418733693191,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",texture outside both grids,0.5000467192317921,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",sensor-consistent,0.678384808343336,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",10 m response,,area under the ROC curve against nothing added
+"MARS-S2L, trained without simulated plumes",10 m injection,0.6955487353463333,area under the ROC curve against nothing added
+"no insertion, seed 101",compatible texture,0.5045533282061971,area under the ROC curve against nothing added
+"no insertion, seed 101",shifted texture,0.5028211228428293,area under the ROC curve against nothing added
+"no insertion, seed 101",incompatible texture,0.49969452809982107,area under the ROC curve against nothing added
+"no insertion, seed 101",texture outside both grids,0.5002479713072041,area under the ROC curve against nothing added
+"no insertion, seed 101",sensor-consistent,0.6960303028124977,area under the ROC curve against nothing added
+"no insertion, seed 101",10 m response,0.7053166485779384,area under the ROC curve against nothing added
+"no insertion, seed 101",10 m injection,0.7125114102739185,area under the ROC curve against nothing added
+"10 m insertion, seed 101",compatible texture,0.5031301885300692,area under the ROC curve against nothing added
+"10 m insertion, seed 101",shifted texture,0.5013836080184577,area under the ROC curve against nothing added
+"10 m insertion, seed 101",incompatible texture,0.5000251565094265,area under the ROC curve against nothing added
+"10 m insertion, seed 101",texture outside both grids,0.49998203106469535,area under the ROC curve against nothing added
+"10 m insertion, seed 101",sensor-consistent,0.7627813036821942,area under the ROC curve against nothing added
+"10 m insertion, seed 101",10 m response,0.7767539477750863,area under the ROC curve against nothing added
+"10 m insertion, seed 101",10 m injection,0.7979501038604461,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",compatible texture,0.5002982843260572,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",shifted texture,0.4987170180192483,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",incompatible texture,0.49996765591645165,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",texture outside both grids,0.5002479713072041,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",sensor-consistent,0.7665619676702916,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",10 m response,0.7757836252686356,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 101",10 m injection,0.7855012254813878,area under the ROC curve against nothing added
+"no insertion, seed 102",compatible texture,0.5011392304983145,area under the ROC curve against nothing added
+"no insertion, seed 102",shifted texture,0.4989685831135134,area under the ROC curve against nothing added
+"no insertion, seed 102",incompatible texture,0.4999173428975986,area under the ROC curve against nothing added
+"no insertion, seed 102",texture outside both grids,0.49980234171164895,area under the ROC curve against nothing added
+"no insertion, seed 102",sensor-consistent,0.703160376341381,area under the ROC curve against nothing added
+"no insertion, seed 102",10 m response,0.7141142393030928,area under the ROC curve against nothing added
+"no insertion, seed 102",10 m injection,0.7256934212134062,area under the ROC curve against nothing added
+"10 m insertion, seed 102",compatible texture,0.5043448885566633,area under the ROC curve against nothing added
+"10 m insertion, seed 102",shifted texture,0.5032883151607501,area under the ROC curve against nothing added
+"10 m insertion, seed 102",incompatible texture,0.4997735914151615,area under the ROC curve against nothing added
+"10 m insertion, seed 102",texture outside both grids,0.5000467192317921,area under the ROC curve against nothing added
+"10 m insertion, seed 102",sensor-consistent,0.7700551286935147,area under the ROC curve against nothing added
+"10 m insertion, seed 102",10 m response,0.7858462290392371,area under the ROC curve against nothing added
+"10 m insertion, seed 102",10 m injection,0.8092345952317633,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",compatible texture,0.5026198707674173,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",shifted texture,0.5009739162935117,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",incompatible texture,0.49988140502698936,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",texture outside both grids,0.5001832831401074,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",sensor-consistent,0.7776955199850499,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",10 m response,0.7878515622192354,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 102",10 m injection,0.8000632506522724,area under the ROC curve against nothing added
+"no insertion, seed 103",compatible texture,0.499442963005556,area under the ROC curve against nothing added
+"no insertion, seed 103",shifted texture,0.49939264998670296,area under the ROC curve against nothing added
+"no insertion, seed 103",incompatible texture,0.500053906805914,area under the ROC curve against nothing added
+"no insertion, seed 103",texture outside both grids,0.49984906094344095,area under the ROC curve against nothing added
+"no insertion, seed 103",sensor-consistent,0.6928533950506365,area under the ROC curve against nothing added
+"no insertion, seed 103",10 m response,0.7004362857491968,area under the ROC curve against nothing added
+"no insertion, seed 103",10 m injection,0.7066247870681167,area under the ROC curve against nothing added
+"10 m insertion, seed 103",compatible texture,0.5043305134084195,area under the ROC curve against nothing added
+"10 m insertion, seed 103",shifted texture,0.5025551826003205,area under the ROC curve against nothing added
+"10 m insertion, seed 103",incompatible texture,0.5000323440835484,area under the ROC curve against nothing added
+"10 m insertion, seed 103",texture outside both grids,0.5000754695282795,area under the ROC curve against nothing added
+"10 m insertion, seed 103",sensor-consistent,0.7626663024962445,area under the ROC curve against nothing added
+"10 m insertion, seed 103",10 m response,0.7748779909292813,area under the ROC curve against nothing added
+"10 m insertion, seed 103",10 m injection,0.7951038245081902,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",compatible texture,0.5032667524383845,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",shifted texture,0.5028139352687074,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",incompatible texture,0.5002479713072041,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",texture outside both grids,0.5000107813611828,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",sensor-consistent,0.7689123044081392,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",10 m response,0.7768330110904269,area under the ROC curve against nothing added
+"20 m-grid insertion, seed 103",10 m injection,0.7841283988241129,area under the ROC curve against nothing added

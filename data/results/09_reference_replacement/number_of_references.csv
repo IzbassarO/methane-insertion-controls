@@ -1,0 +1,121 @@
+sample,condition,detector,references_used,rule,alert,localized,changed_against_five,new_alerts_against_five
+173 cataloged overpasses,catalog day,MARS-S2L,1,best single reference,0.1416122004357298,0.10566448801742916,0.0980392156862745,0.04901960784313725
+173 cataloged overpasses,catalog day,MARS-S2L,1,"mean of scores, threshold of the single reference",0.1416122004357298,0.10566448801742916,0.13834422657952067,0.07952069716775596
+173 cataloged overpasses,catalog day,MARS-S2L,1,"mean of scores, calibrated threshold",0.167755991285403,0.11546840958605661,0.15141612200435725,0.0708061002178649
+173 cataloged overpasses,catalog day,MARS-S2L,2,best single reference,0.1350762527233115,0.10893246187363831,0.045751633986928095,0.019607843137254898
+173 cataloged overpasses,catalog day,MARS-S2L,2,"mean of scores, threshold of the single reference",0.13834422657952067,0.10566448801742917,0.06971677559912852,0.043572984749455326
+173 cataloged overpasses,catalog day,MARS-S2L,2,"mean of scores, calibrated threshold",0.2069716775599128,0.1416122004357298,0.11220043572984748,0.0708061002178649
+173 cataloged overpasses,catalog day,MARS-S2L,3,best single reference,0.1416122004357298,0.11546840958605661,0.026143790849673196,0.013071895424836598
+173 cataloged overpasses,catalog day,MARS-S2L,3,"mean of scores, threshold of the single reference",0.11437908496732023,0.10130718954248363,0.08496732026143788,0.039215686274509796
+173 cataloged overpasses,catalog day,MARS-S2L,3,"mean of scores, calibrated threshold",0.18300653594771238,0.14705882352941174,0.0708061002178649,0.03812636165577341
+173 cataloged overpasses,catalog day,MARS-S2L,4,best single reference,0.1481481481481481,0.11546840958605661,0.019607843137254898,0.013071895424836598
+173 cataloged overpasses,catalog day,MARS-S2L,4,"mean of scores, threshold of the single reference",0.10784313725490192,0.08169934640522873,0.039215686274509796,0.013071895424836598
+173 cataloged overpasses,catalog day,MARS-S2L,4,"mean of scores, calibrated threshold",0.17973856209150324,0.1405228758169934,0.04357298474945533,0.022875816993464047
+173 cataloged overpasses,catalog day,MARS-S2L,5,best single reference,0.1416122004357298,0.11546840958605661,0.0,0.0
+173 cataloged overpasses,catalog day,MARS-S2L,5,"mean of scores, threshold of the single reference",0.12091503267973855,0.08823529411764704,0.0,0.0
+173 cataloged overpasses,catalog day,MARS-S2L,5,"mean of scores, calibrated threshold",0.17755991285403047,0.11873638344226577,0.0,0.0
+173 cataloged overpasses,catalog day,MBMP,1,best single reference,0.06644880174291937,0.008714596949891065,0.04901960784313725,0.029411764705882346
+173 cataloged overpasses,catalog day,MBMP,1,"mean of scores, threshold of the single reference",0.06644880174291937,0.008714596949891065,0.07952069716775598,0.04030501089324618
+173 cataloged overpasses,catalog day,MBMP,1,"mean of scores, calibrated threshold",0.06644880174291937,0.008714596949891065,0.059912854030501075,0.04030501089324618
+173 cataloged overpasses,catalog day,MBMP,2,best single reference,0.043572984749455326,0.006535947712418299,0.013071895424836598,0.0
+173 cataloged overpasses,catalog day,MBMP,2,"mean of scores, threshold of the single reference",0.043572984749455326,0.0,0.03050108932461873,0.0043572984749455325
+173 cataloged overpasses,catalog day,MBMP,2,"mean of scores, calibrated threshold",0.03703703703703703,0.0,0.01742919389978213,0.0043572984749455325
+173 cataloged overpasses,catalog day,MBMP,3,best single reference,0.05010893246187363,0.006535947712418299,0.006535947712418299,0.0
+173 cataloged overpasses,catalog day,MBMP,3,"mean of scores, threshold of the single reference",0.05773420479302831,0.0,0.031590413943355114,0.011982570806100216
+173 cataloged overpasses,catalog day,MBMP,3,"mean of scores, calibrated threshold",0.045751633986928095,0.0,0.013071895424836598,0.006535947712418299
+173 cataloged overpasses,catalog day,MBMP,4,best single reference,0.04357298474945533,0.006535947712418299,0.013071895424836598,0.0
+173 cataloged overpasses,catalog day,MBMP,4,"mean of scores, threshold of the single reference",0.0522875816993464,0.006535947712418299,0.026143790849673196,0.006535947712418299
+173 cataloged overpasses,catalog day,MBMP,4,"mean of scores, calibrated threshold",0.045751633986928095,0.006535947712418299,0.0,0.0
+173 cataloged overpasses,catalog day,MBMP,5,best single reference,0.05664488017429193,0.006535947712418299,0.0,0.0
+173 cataloged overpasses,catalog day,MBMP,5,"mean of scores, threshold of the single reference",0.065359477124183,0.006535947712418299,0.0,0.0
+173 cataloged overpasses,catalog day,MBMP,5,"mean of scores, calibrated threshold",0.045751633986928095,0.006535947712418299,0.0,0.0
+173 cataloged overpasses,earlier day,MARS-S2L,1,best single reference,0.10130718954248365,0.0708061002178649,0.050108932461873625,0.026143790849673196
+173 cataloged overpasses,earlier day,MARS-S2L,1,"mean of scores, threshold of the single reference",0.10130718954248365,0.0708061002178649,0.09150326797385619,0.07734204793028321
+173 cataloged overpasses,earlier day,MARS-S2L,1,"mean of scores, calibrated threshold",0.11982570806100215,0.08278867102396512,0.11546840958605661,0.07952069716775598
+173 cataloged overpasses,earlier day,MARS-S2L,2,best single reference,0.0969498910675381,0.062091503267973844,0.02832244008714596,0.013071895424836598
+173 cataloged overpasses,earlier day,MARS-S2L,2,"mean of scores, threshold of the single reference",0.09477124183006534,0.05882352941176469,0.06100217864923746,0.05882352941176469
+173 cataloged overpasses,earlier day,MARS-S2L,2,"mean of scores, calibrated threshold",0.1361655773420479,0.07843137254901958,0.08169934640522875,0.0708061002178649
+173 cataloged overpasses,earlier day,MARS-S2L,3,best single reference,0.0969498910675381,0.059912854030501075,0.015250544662309365,0.006535947712418299
+173 cataloged overpasses,earlier day,MARS-S2L,3,"mean of scores, threshold of the single reference",0.04901960784313725,0.027233115468409577,0.021786492374727663,0.01633986928104575
+173 cataloged overpasses,earlier day,MARS-S2L,3,"mean of scores, calibrated threshold",0.1034858387799564,0.065359477124183,0.05773420479302831,0.04248366013071894
+173 cataloged overpasses,earlier day,MARS-S2L,4,best single reference,0.11220043572984748,0.06427015250544661,0.013071895424836598,0.013071895424836598
+173 cataloged overpasses,earlier day,MARS-S2L,4,"mean of scores, threshold of the single reference",0.04466230936819171,0.026143790849673196,0.006535947712418299,0.006535947712418299
+173 cataloged overpasses,earlier day,MARS-S2L,4,"mean of scores, calibrated threshold",0.09586056644880173,0.04466230936819171,0.03703703703703703,0.02832244008714596
+173 cataloged overpasses,earlier day,MARS-S2L,5,best single reference,0.09912854030501086,0.06427015250544661,0.0,0.0
+173 cataloged overpasses,earlier day,MARS-S2L,5,"mean of scores, threshold of the single reference",0.03812636165577341,0.026143790849673196,0.0,0.0
+173 cataloged overpasses,earlier day,MARS-S2L,5,"mean of scores, calibrated threshold",0.07625272331154681,0.04466230936819171,0.0,0.0
+173 cataloged overpasses,earlier day,MBMP,1,best single reference,0.04248366013071895,0.019607843137254898,0.02832244008714596,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,1,"mean of scores, threshold of the single reference",0.04248366013071895,0.019607843137254898,0.04248366013071894,0.006535947712418299
+173 cataloged overpasses,earlier day,MBMP,1,"mean of scores, calibrated threshold",0.03594771241830065,0.019607843137254898,0.01633986928104575,0.0
+173 cataloged overpasses,earlier day,MBMP,2,best single reference,0.06427015250544661,0.019607843137254898,0.019607843137254898,0.019607843137254898
+173 cataloged overpasses,earlier day,MBMP,2,"mean of scores, threshold of the single reference",0.065359477124183,0.013071895424836598,0.039215686274509796,0.01633986928104575
+173 cataloged overpasses,earlier day,MBMP,2,"mean of scores, calibrated threshold",0.04901960784313725,0.013071895424836598,0.029411764705882346,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,3,best single reference,0.05773420479302831,0.019607843137254898,0.013071895424836598,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,3,"mean of scores, threshold of the single reference",0.07843137254901959,0.019607843137254898,0.0326797385620915,0.019607843137254898
+173 cataloged overpasses,earlier day,MBMP,3,"mean of scores, calibrated threshold",0.04901960784313725,0.019607843137254898,0.01633986928104575,0.006535947712418299
+173 cataloged overpasses,earlier day,MBMP,4,best single reference,0.05119825708061001,0.019607843137254898,0.019607843137254898,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,4,"mean of scores, threshold of the single reference",0.07516339869281044,0.026143790849673196,0.022875816993464047,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,4,"mean of scores, calibrated threshold",0.055555555555555546,0.013071895424836598,0.022875816993464047,0.013071895424836598
+173 cataloged overpasses,earlier day,MBMP,5,best single reference,0.04466230936819171,0.013071895424836598,0.0,0.0
+173 cataloged overpasses,earlier day,MBMP,5,"mean of scores, threshold of the single reference",0.07189542483660129,0.019607843137254898,0.0,0.0
+173 cataloged overpasses,earlier day,MBMP,5,"mean of scores, calibrated threshold",0.05228758169934639,0.019607843137254898,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,1,best single reference,0.45424836601307195,0.4248366013071896,0.05228758169934639,0.009803921568627449
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,1,"mean of scores, threshold of the single reference",0.45424836601307195,0.4248366013071896,0.12091503267973853,0.062091503267973844
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,1,"mean of scores, calibrated threshold",0.496732026143791,0.454248366013072,0.12091503267973855,0.0588235294117647
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,2,best single reference,0.4901960784313727,0.43790849673202625,0.035947712418300644,0.019607843137254898
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,2,"mean of scores, threshold of the single reference",0.47058823529411775,0.43464052287581706,0.09150326797385619,0.05555555555555554
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,2,"mean of scores, calibrated threshold",0.5522875816993466,0.5032679738562092,0.0718954248366013,0.062091503267973844
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,3,best single reference,0.49346405228758183,0.44771241830065367,0.019607843137254898,0.013071895424836598
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,3,"mean of scores, threshold of the single reference",0.4575163398692811,0.41503267973856217,0.039215686274509796,0.022875816993464047
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,3,"mean of scores, calibrated threshold",0.542483660130719,0.49346405228758183,0.04901960784313725,0.045751633986928095
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,4,best single reference,0.49346405228758183,0.454248366013072,0.006535947712418299,0.006535947712418299
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,4,"mean of scores, threshold of the single reference",0.4607843137254903,0.42483660130718964,0.029411764705882346,0.019607843137254898
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,4,"mean of scores, calibrated threshold",0.5163398692810459,0.4738562091503269,0.029411764705882346,0.022875816993464047
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,5,best single reference,0.48692810457516356,0.45424836601307195,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,5,"mean of scores, threshold of the single reference",0.4509803921568628,0.4346405228758171,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MARS-S2L,5,"mean of scores, calibrated threshold",0.5000000000000001,0.4640522875816995,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,1,best single reference,0.04466230936819171,0.021786492374727663,0.02832244008714596,0.013071895424836598
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,1,"mean of scores, threshold of the single reference",0.04466230936819171,0.021786492374727663,0.04248366013071894,0.006535947712418299
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,1,"mean of scores, calibrated threshold",0.03594771241830065,0.019607843137254898,0.022875816993464047,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,2,best single reference,0.06644880174291938,0.021786492374727663,0.019607843137254898,0.019607843137254898
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,2,"mean of scores, threshold of the single reference",0.06427015250544661,0.015250544662309365,0.035947712418300644,0.013071895424836598
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,2,"mean of scores, calibrated threshold",0.05119825708061001,0.015250544662309365,0.03812636165577341,0.015250544662309365
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,3,best single reference,0.059912854030501075,0.021786492374727663,0.013071895424836598,0.013071895424836598
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,3,"mean of scores, threshold of the single reference",0.08061002178649236,0.021786492374727663,0.0326797385620915,0.019607843137254898
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,3,"mean of scores, calibrated threshold",0.04901960784313725,0.019607843137254898,0.022875816993464047,0.006535947712418299
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,4,best single reference,0.05337690631808278,0.021786492374727663,0.019607843137254898,0.013071895424836598
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,4,"mean of scores, threshold of the single reference",0.0708061002178649,0.021786492374727663,0.01633986928104575,0.006535947712418299
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,4,"mean of scores, calibrated threshold",0.055555555555555546,0.013071895424836598,0.01633986928104575,0.006535947712418299
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,5,best single reference,0.04684095860566448,0.015250544662309365,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,5,"mean of scores, threshold of the single reference",0.07407407407407406,0.021786492374727663,0.0,0.0
+173 cataloged overpasses,earlier day + 10 m injection,MBMP,5,"mean of scores, calibrated threshold",0.0588235294117647,0.019607843137254898,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,1,best single reference,0.2396514161220043,0.20152505446623087,0.045751633986928095,0.022875816993464047
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,1,"mean of scores, threshold of the single reference",0.2396514161220043,0.20152505446623087,0.11546840958605663,0.08932461873638342
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,1,"mean of scores, calibrated threshold",0.2527233115468409,0.21459694989106748,0.11220043572984748,0.06427015250544661
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,2,best single reference,0.24291938997821344,0.20370370370370366,0.03594771241830065,0.019607843137254898
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,2,"mean of scores, threshold of the single reference",0.22984749455337689,0.18082788671023964,0.08605664488017428,0.06971677559912852
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,2,"mean of scores, calibrated threshold",0.28867102396514155,0.23311546840958602,0.10893246187363831,0.08061002178649236
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,3,best single reference,0.24400871459694984,0.21132897603485834,0.021786492374727663,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,3,"mean of scores, threshold of the single reference",0.1928104575163398,0.16666666666666663,0.05555555555555554,0.03594771241830065
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,3,"mean of scores, calibrated threshold",0.2636165577342048,0.22113289760348578,0.0708061002178649,0.04901960784313725
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,4,best single reference,0.2527233115468409,0.2069716775599128,0.013071895424836598,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,4,"mean of scores, threshold of the single reference",0.18191721132897598,0.15904139433551195,0.011982570806100216,0.008714596949891065
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,4,"mean of scores, calibrated threshold",0.2505446623093681,0.20806100217864917,0.051198257080610016,0.0326797385620915
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,5,best single reference,0.2396514161220043,0.2069716775599128,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,5,"mean of scores, threshold of the single reference",0.17647058823529407,0.16013071895424835,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MARS-S2L,5,"mean of scores, calibrated threshold",0.23638344226579516,0.1938997821350762,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,1,best single reference,0.04248366013071895,0.019607843137254898,0.02832244008714596,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,1,"mean of scores, threshold of the single reference",0.04248366013071895,0.019607843137254898,0.04248366013071894,0.006535947712418299
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,1,"mean of scores, calibrated threshold",0.03594771241830065,0.019607843137254898,0.022875816993464047,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,2,best single reference,0.06427015250544661,0.019607843137254898,0.019607843137254898,0.019607843137254898
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,2,"mean of scores, threshold of the single reference",0.06427015250544661,0.015250544662309365,0.03812636165577341,0.015250544662309365
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,2,"mean of scores, calibrated threshold",0.04901960784313725,0.013071895424836598,0.035947712418300644,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,3,best single reference,0.05773420479302831,0.019607843137254898,0.013071895424836598,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,3,"mean of scores, threshold of the single reference",0.08061002178649236,0.021786492374727663,0.03485838779956427,0.021786492374727663
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,3,"mean of scores, calibrated threshold",0.04901960784313725,0.019607843137254898,0.022875816993464047,0.006535947712418299
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,4,best single reference,0.05119825708061001,0.019607843137254898,0.019607843137254898,0.013071895424836598
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,4,"mean of scores, threshold of the single reference",0.0708061002178649,0.021786492374727663,0.018518518518518514,0.008714596949891065
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,4,"mean of scores, calibrated threshold",0.055555555555555546,0.013071895424836598,0.01633986928104575,0.006535947712418299
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,5,best single reference,0.04466230936819171,0.013071895424836598,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,5,"mean of scores, threshold of the single reference",0.07189542483660129,0.019607843137254898,0.0,0.0
+173 cataloged overpasses,earlier day + sensor-consistent,MBMP,5,"mean of scores, calibrated threshold",0.0588235294117647,0.019607843137254898,0.0,0.0

@@ -1,0 +1,7 @@
+step,plumes,places
+plumes of at least 1 t/h since 2017,4620,
+Sentinel-2 L1C within 60 minutes,591,370.0
+tile cloud below 40 %,460,311.0
+>= 2.83 km from every training and validation site of the network,309,230.0
+>= 3 km from every site used in an earlier experiment,273,206.0
+"strongest plume of an overpass, at most 3 overpasses per place",239,206.0

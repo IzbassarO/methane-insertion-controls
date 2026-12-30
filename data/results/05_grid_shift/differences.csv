@@ -1,0 +1,33 @@
+network,difference,estimate,low,high
+MARS-S2L,shifted texture - compatible texture,0.876676,0.824034,0.94863
+MARS-S2L,"shifted texture, amplified - compatible texture, amplified",0.892761,0.851724,0.953737
+MARS-S2L,"compatible texture, amplified - nothing added",0.02681,0.009281,0.052402
+MARS-S2L,"incompatible texture - shifted texture, amplified",0.010724,-0.017301,0.028196
+MARS-S2L,texture outside both grids - compatible texture,0.906166,0.865108,0.962687
+MARS-S2L,incompatible texture - compatible texture,0.932976,0.9,0.978723
+MARS-S2L,"sensor-consistent, shifted 20 m grid - sensor-consistent",0.163539,0.130435,0.216719
+MARS-S2L,10 m injection - sensor-consistent,0.49866,0.416662,0.575758
+"MARS-S2L, trained without simulated plumes",shifted texture - compatible texture,0.002681,0.0,0.005464
+"MARS-S2L, trained without simulated plumes","shifted texture, amplified - compatible texture, amplified",0.002681,0.0,0.010345
+"MARS-S2L, trained without simulated plumes","compatible texture, amplified - nothing added",-0.005362,-0.016855,0.0
+"MARS-S2L, trained without simulated plumes","incompatible texture - shifted texture, amplified",0.002681,0.0,0.011142
+"MARS-S2L, trained without simulated plumes",texture outside both grids - compatible texture,0.005362,0.0,0.012448
+"MARS-S2L, trained without simulated plumes",incompatible texture - compatible texture,0.005362,0.0,0.012448
+"MARS-S2L, trained without simulated plumes","sensor-consistent, shifted 20 m grid - sensor-consistent",0.0,0.0,0.0
+"MARS-S2L, trained without simulated plumes",10 m injection - sensor-consistent,0.024129,0.0,0.055867
+"CH4Net, trained with simulated plumes",shifted texture - compatible texture,0.986595,0.969957,0.997669
+"CH4Net, trained with simulated plumes","shifted texture, amplified - compatible texture, amplified",0.978552,0.951557,0.995585
+"CH4Net, trained with simulated plumes","compatible texture, amplified - nothing added",0.005362,-0.004301,0.024194
+"CH4Net, trained with simulated plumes","incompatible texture - shifted texture, amplified",0.0,0.0,0.0
+"CH4Net, trained with simulated plumes",texture outside both grids - compatible texture,0.975871,0.951086,0.991228
+"CH4Net, trained with simulated plumes",incompatible texture - compatible texture,0.986595,0.969957,0.997669
+"CH4Net, trained with simulated plumes","sensor-consistent, shifted 20 m grid - sensor-consistent",0.613941,0.539094,0.657767
+"CH4Net, trained with simulated plumes",10 m injection - sensor-consistent,0.927614,0.880477,0.96044
+"CH4Net, trained without simulated plumes",shifted texture - compatible texture,0.0,0.0,0.0
+"CH4Net, trained without simulated plumes","shifted texture, amplified - compatible texture, amplified",0.0,0.0,0.0
+"CH4Net, trained without simulated plumes","compatible texture, amplified - nothing added",0.0,0.0,0.0
+"CH4Net, trained without simulated plumes","incompatible texture - shifted texture, amplified",0.0,0.0,0.0
+"CH4Net, trained without simulated plumes",texture outside both grids - compatible texture,0.0,0.0,0.0
+"CH4Net, trained without simulated plumes",incompatible texture - compatible texture,0.0,0.0,0.0
+"CH4Net, trained without simulated plumes","sensor-consistent, shifted 20 m grid - sensor-consistent",0.0,0.0,0.0
+"CH4Net, trained without simulated plumes",10 m injection - sensor-consistent,0.002681,0.0,0.010601

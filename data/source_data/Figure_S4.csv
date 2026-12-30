@@ -1,0 +1,17 @@
+subset_or_assumption,sites,pairs_of_site_and_regime,localized_10m_injection_percent,localized_sensor_consistent_percent,difference_percentage_points,low_percentage_points,high_percentage_points
+"Primary analysis, 10 wind regimes",374,3738,95.7999,41.1985,54.6014,44.2454,64.9574
+Without the largest 50 km group,263,2628,96.4992,45.0152,51.484,40.7403,62.2278
+Largest group only (Permian Basin),111,1110,94.1441,32.1622,61.982,56.4556,67.5083
+New to the network,199,1990,95.5276,43.2663,52.2613,38.8172,65.7054
+Known to the network or close,175,1748,96.1098,38.8444,57.2654,44.0357,69.4494
+Sites never analyzed before,32,320,93.75,42.1875,51.5625,31.67,71.455
+Sentinel-2A,218,2178,97.1074,46.9238,50.1837,39.538,60.8293
+Sentinel-2B,156,1560,93.9744,33.2051,60.7692,47.4855,74.0529
+Bright surface,187,1870,98.6631,57.6471,41.016,27.8707,54.1614
+Dark surface,187,1868,92.9336,24.7323,68.2013,58.9677,77.4583
+Smooth surface,187,1870,98.6096,56.4706,42.139,27.7605,56.5175
+Textured surface,187,1868,92.9872,25.9101,67.0771,59.4092,74.745
+"Five regimes, reference",374,1870,96.2567,42.9412,53.3155,38.8673,67.7637
+Absorption × 0.8,374,1870,94.492,32.0321,62.4599,48.6626,76.2572
+Absorption × 1.2,374,1870,97.5401,51.6043,45.9358,31.4924,60.3793
+Whole-column absorption,374,1870,94.8128,34.4385,60.3743,46.6689,74.0798

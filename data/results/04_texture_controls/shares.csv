@@ -1,0 +1,12 @@
+subset,image,estimate,low,high,localized_images,images
+1121 images,10 m injection,0.955397,0.924081,0.986713,1071,1121
+1121 images,20 m averaging,0.462087,0.339691,0.584484,518,1121
+1121 images,sensor-consistent + incompatible part of 10 m injection,0.949153,0.911553,0.986752,1064,1121
+1121 images,sensor-consistent,0.417484,0.282045,0.552924,468,1121
+1121 images,10 m response,0.650312,0.531036,0.769588,729,1121
+1121 images,"10 m injection, compatible part",0.528992,0.410098,0.647885,593,1121
+1121 images,"10 m response, compatible part",0.448707,0.322036,0.575377,503,1121
+1121 images,nothing added,0.017841,-0.000635,0.036317,20,1121
+373 images,incompatible texture,0.946381,0.890298,1.002463,353,373
+373 images,compatible texture,0.029491,-0.012853,0.071834,11,373
+373 images,incompatible part of 10 m injection,0.908847,0.834695,0.982999,339,373

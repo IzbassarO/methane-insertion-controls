@@ -1,0 +1,9 @@
+detector,item,removed,added,unchanged_alerts,alerts_per_100,extra_per_100,union_per_100
+MARS-S2L,best single reference,14.0,14.0,9.0,,,
+MARS-S2L,mean of five scores,11.0,13.0,15.0,,,
+MBMP,best single reference,6.0,7.0,4.0,,,
+MBMP,mean of five scores,4.0,3.0,3.0,,,
+MARS-S2L,catalog day,,,,14.16122004357298,27.34204793028322,41.50326797385622
+MARS-S2L,earlier day,,,,9.912854030501087,25.599128540305006,35.5119825708061
+MBMP,catalog day,,,,5.664488017429193,14.923747276688449,20.588235294117645
+MBMP,earlier day,,,,4.466230936819171,15.359477124183002,19.825708061002175

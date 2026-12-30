@@ -1,0 +1,5 @@
+detector,rule,alerts_removed,alerts_added,alerts_unchanged
+MARS-S2L,best single reference,14,14,9
+MARS-S2L,mean of five scores,11,13,15
+MBMP,best single reference,6,7,4
+MBMP,mean of five scores,4,3,3

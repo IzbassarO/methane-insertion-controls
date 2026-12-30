@@ -1,0 +1,13 @@
+detector,images,rule,never_localized_percent,low_percent,high_percent
+MARS-S2L,Injected plumes,best single reference,52.8708,44.5887,61.6482
+MARS-S2L,Injected plumes,mean of five scores,55.0239,46.0045,64.3757
+MARS-S2L,No plume added,best single reference,92.823,88.5056,96.3415
+MARS-S2L,No plume added,mean of five scores,93.7799,90.4494,97.6744
+MARS-S2L,Field overpasses,best single reference,67.0343,52.2934,77.3507
+MARS-S2L,Field overpasses,mean of five scores,73.2843,61.3552,81.3202
+MBMP,Injected plumes,best single reference,98.3254,95.1057,99.6479
+MBMP,Injected plumes,mean of five scores,98.5646,96.648,100.0
+MBMP,No plume added,best single reference,98.5646,95.9181,100.0
+MBMP,No plume added,mean of five scores,98.5646,96.685,100.0
+MBMP,Field overpasses,best single reference,92.6471,86.6196,97.7943
+MBMP,Field overpasses,mean of five scores,98.5294,94.8148,100.0

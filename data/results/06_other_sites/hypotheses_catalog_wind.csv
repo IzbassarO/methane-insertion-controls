@@ -1,0 +1,4 @@
+hypothesis,estimate,low,high,margin,p,p_holm,confirmed
+H1: incompatible texture - compatible texture > 50 points,0.8874172185430463,0.8318178343063664,0.9261744966442953,0.5,4.999750012499375e-05,0.00014999250037498125,True
+H2: 10 m injection - sensor-consistent > 10 points,0.6390728476821192,0.5368384838242395,0.7183098591549296,0.1,4.999750012499375e-05,0.00014999250037498125,True
+"H3: trained without simulated plumes, incompatible texture - nothing added < 10 points",0.0,0.0,0.0,0.1,4.999750012499375e-05,0.00014999250037498125,True

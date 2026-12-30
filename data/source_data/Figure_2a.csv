@@ -1,0 +1,11 @@
+pathway,rate_t_h,localized_percent,low_percent,high_percent
+10 m injection,1.0,92.4599,85.7095,99.2103
+10 m injection,1.5,96.2567,92.0188,100.4945
+10 m injection,2.0,98.0214,95.4597,100.5831
+10 m injection,3.0,99.1979,97.924,100.4718
+10 m injection,5.0,99.6791,98.7873,100.571
+sensor-consistent,1.0,24.8128,8.1846,41.4411
+sensor-consistent,1.5,42.9412,25.177,60.7053
+sensor-consistent,2.0,56.5775,41.3512,71.8039
+sensor-consistent,3.0,73.262,60.8208,85.7032
+sensor-consistent,5.0,86.4706,78.0688,94.8724

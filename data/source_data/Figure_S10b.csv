@@ -1,0 +1,5 @@
+detector,images,alerts_per_100_overpasses,extra_checks_per_100_overpasses,all_reviews_per_100_overpasses
+MARS-S2L,catalog day,14.1612,27.342,41.5033
+MARS-S2L,earlier day,9.9129,25.5991,35.512
+MBMP,catalog day,5.6645,14.9237,20.5882
+MBMP,earlier day,4.4662,15.3595,19.8257

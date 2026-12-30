@@ -1,0 +1,7 @@
+detector,images,prespecified_test,change_of_changed_decisions_percentage_points,low_percentage_points,high_percentage_points
+MARS-S2L,Injected plumes,False,-5.0657,-9.2573,-1.818
+MARS-S2L,No plume added,False,-2.0164,-7.3938,2.1714
+MARS-S2L,Field overpasses,False,-6.4669,-15.7664,0.8189
+MBMP,Injected plumes,True,-4.423,-9.6102,-1.6115
+MBMP,No plume added,False,-4.4733,-9.6931,-1.5629
+MBMP,Field overpasses,False,-4.5956,-11.4164,0.4841

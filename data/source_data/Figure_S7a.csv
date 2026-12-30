@@ -1,0 +1,9 @@
+image,sites,localized_images,localized_percent,low_percent,high_percent
+10 m injection,76,73,96.0526,89.4737,100.0
+"10 m injection, compatible part, peak of 10 m injection",76,43,56.5789,43.4783,73.1343
+"sensor-consistent, peak of 10 m injection",76,55,72.3684,53.7037,82.3529
+"10 m injection, peak of sensor-consistent",76,60,78.9474,65.3061,88.4615
+sensor-consistent,76,32,42.1053,29.4118,56.1644
+incompatible part of 10 m injection,76,70,92.1053,87.3016,98.2759
+incompatible part of 10 m response,76,21,27.6316,16.3934,44.2308
+nothing added,76,3,3.9474,0.0,8.75

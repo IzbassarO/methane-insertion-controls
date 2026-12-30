@@ -1,0 +1,17 @@
+quantity,value,source
+release dates >= 50 kg/h,80.0,02_metered_releases/scores_metered_overpasses.csv
+median rate kg/h,714.857305,02_metered_releases/scores_metered_overpasses.csv
+dates >= 1000,18.0,02_metered_releases/scores_metered_overpasses.csv
+dates >= 1500,4.0,02_metered_releases/scores_metered_overpasses.csv
+sites,4.0,02_metered_releases/scores_metered_overpasses.csv
+dates at the main site,67.0,02_metered_releases/scores_metered_overpasses.csv
+published curve at 1 t/h,0.04643705582202807,"lognormal, Q50 3.41 t/h, width 0.73"
+published curve at 1.5 t/h,0.13029533469589144,"lognormal, Q50 3.41 t/h, width 0.73"
+published curve at 2 t/h,0.2324167245504944,"lognormal, Q50 3.41 t/h, width 0.73"
+published curve at 3 t/h,0.43035145616001147,"lognormal, Q50 3.41 t/h, width 0.73"
+published curve at 5 t/h,0.6999586789517185,"lognormal, Q50 3.41 t/h, width 0.73"
+largest rms residual,0.325296842561134,archive scenes
+median of largest absolute residual,0.7828572640510174,archive scenes
+largest absolute residual,16.446660362603325,archive scenes
+bands with a residual above 2,1.0,archive scenes
+bands,748.0,archive scenes

@@ -1,0 +1,5 @@
+experiment,localized_sensor_consistent,difference_to_main,low,high,wind_regimes,percentile_low,percentile_high,p_one_sided
+main,0.429412,0.533155,0.388673,0.677637,5,0.435599,0.616001,0.000256
+"instrument response, width x0.85",0.443316,0.519251,0.378051,0.660452,5,0.423048,0.600299,0.000259
+"instrument response, width x1.15",0.41123,0.551337,0.405289,0.697385,5,0.452817,0.635657,0.000234
+instrument response and 20 m averaging twice,0.415508,0.547059,0.401917,0.692201,5,0.449267,0.630424,0.000236

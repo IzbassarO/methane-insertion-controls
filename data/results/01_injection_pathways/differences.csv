@@ -1,0 +1,319 @@
+experiment,rate_kg_h,subset_type,subset,contrast,measure,first,second,sites,groups,site_regime_pairs,estimate,low,high,wind_regimes,percentile_low,percentile_high,p_one_sided,interval_covers,transport_speed_m_s
+"absorption, whole column",1500.0,all,,10 m injection - sensor-consistent,localized,0.948128,0.344385,374,104,1870,0.603743,0.466689,0.740798,5,0.509307,0.680941,0.000128,sites and fields,
+"absorption, whole column",1500.0,all,,10 m injection - sensor-consistent,alert,0.955615,0.390374,374,104,1870,0.565241,0.421816,0.708665,5,0.466875,0.643823,0.000198,sites and fields,
+"absorption, whole column",1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.937968,0.345455,374,104,1870,0.592513,0.451889,0.733137,5,0.495781,0.670703,0.000153,sites and fields,
+"absorption, whole column",1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.949733,0.293583,374,104,1870,0.65615,0.514027,0.798273,5,0.556549,0.734009,0.000107,sites and fields,
+"absorption, whole column",1500.0,regime,L01,10 m injection - sensor-consistent,localized,0.97861,0.462567,374,104,374,0.516043,0.438931,0.580645,1,,,5e-05,sites only,0.73292
+"absorption, whole column",1500.0,regime,L03,10 m injection - sensor-consistent,localized,0.957219,0.40107,374,104,374,0.55615,0.455442,0.627274,1,,,5e-05,sites only,1.86384
+"absorption, whole column",1500.0,regime,L05,10 m injection - sensor-consistent,localized,0.946524,0.315508,374,104,374,0.631016,0.533951,0.703813,1,,,5e-05,sites only,2.75594
+"absorption, whole column",1500.0,regime,L07,10 m injection - sensor-consistent,localized,0.951872,0.304813,374,104,374,0.647059,0.570121,0.706503,1,,,5e-05,sites only,3.6174
+"absorption, whole column",1500.0,regime,L09,10 m injection - sensor-consistent,localized,0.906417,0.237968,374,104,374,0.668449,0.588889,0.722719,1,,,5e-05,sites only,4.35119
+absorption x0.8,1200.0,all,,10 m injection - sensor-consistent,localized,0.94492,0.320321,374,104,1870,0.624599,0.486626,0.762572,5,0.530043,0.702141,0.000115,sites and fields,
+absorption x0.8,1200.0,all,,10 m injection - sensor-consistent,alert,0.952941,0.364706,374,104,1870,0.588235,0.444241,0.73223,5,0.490064,0.66757,0.000172,sites and fields,
+absorption x0.8,1200.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.935294,0.32139,374,104,1870,0.613904,0.469763,0.758044,5,0.515418,0.694431,0.000146,sites and fields,
+absorption x0.8,1200.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.947594,0.276471,374,104,1870,0.671123,0.532125,0.810121,5,0.573648,0.747501,9e-05,sites and fields,
+absorption x0.8,1200.0,regime,L01,10 m injection - sensor-consistent,localized,0.973262,0.430481,374,104,374,0.542781,0.466667,0.60767,1,,,5e-05,sites only,0.73292
+absorption x0.8,1200.0,regime,L03,10 m injection - sensor-consistent,localized,0.954545,0.387701,374,104,374,0.566845,0.468826,0.637427,1,,,5e-05,sites only,1.86384
+absorption x0.8,1200.0,regime,L05,10 m injection - sensor-consistent,localized,0.94385,0.286096,374,104,374,0.657754,0.55763,0.730435,1,,,5e-05,sites only,2.75594
+absorption x0.8,1200.0,regime,L07,10 m injection - sensor-consistent,localized,0.951872,0.283422,374,104,374,0.668449,0.584718,0.730375,1,,,5e-05,sites only,3.6174
+absorption x0.8,1200.0,regime,L09,10 m injection - sensor-consistent,localized,0.90107,0.213904,374,104,374,0.687166,0.604476,0.742919,1,,,5e-05,sites only,4.35119
+absorption x1.2,1800.0,all,,10 m injection - sensor-consistent,localized,0.975401,0.516043,374,104,1870,0.459358,0.314924,0.603793,5,0.367554,0.550482,0.000454,sites and fields,
+absorption x1.2,1800.0,all,,10 m injection - sensor-consistent,alert,0.980214,0.551872,374,104,1870,0.428342,0.287186,0.569498,5,0.336985,0.515,0.000543,sites and fields,
+absorption x1.2,1800.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.972727,0.512834,374,104,1870,0.459893,0.316097,0.603689,5,0.369278,0.550296,0.000444,sites and fields,
+absorption x1.2,1800.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.975936,0.456684,374,104,1870,0.519251,0.355708,0.682795,5,0.409301,0.615121,0.000457,sites and fields,
+absorption x1.2,1800.0,regime,L01,10 m injection - sensor-consistent,localized,0.994652,0.604278,374,104,374,0.390374,0.328859,0.469742,1,,,5e-05,sites only,0.73292
+absorption x1.2,1800.0,regime,L03,10 m injection - sensor-consistent,localized,0.983957,0.553476,374,104,374,0.430481,0.338558,0.506551,1,,,5e-05,sites only,1.86384
+absorption x1.2,1800.0,regime,L05,10 m injection - sensor-consistent,localized,0.973262,0.542781,374,104,374,0.430481,0.338761,0.512901,1,,,5e-05,sites only,2.75594
+absorption x1.2,1800.0,regime,L07,10 m injection - sensor-consistent,localized,0.97861,0.505348,374,104,374,0.473262,0.38562,0.546547,1,,,5e-05,sites only,3.6174
+absorption x1.2,1800.0,regime,L09,10 m injection - sensor-consistent,localized,0.946524,0.374332,374,104,374,0.572193,0.482314,0.639437,1,,,5e-05,sites only,4.35119
+emission rate,1000.0,all,,10 m injection - sensor-consistent,localized,0.924599,0.248128,374,104,1870,0.676471,0.556621,0.79632,5,0.593043,0.74253,5e-05,sites and fields,
+emission rate,1000.0,all,,10 m injection - sensor-consistent,alert,0.930481,0.291444,374,104,1870,0.639037,0.511503,0.766572,5,0.550744,0.70761,7.7e-05,sites and fields,
+emission rate,1000.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.909091,0.245989,374,104,1870,0.663102,0.539143,0.78706,5,0.576111,0.730417,6e-05,sites and fields,
+emission rate,1000.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.925668,0.2,374,104,1870,0.725668,0.59788,0.853457,5,0.634505,0.792377,5e-05,sites and fields,
+emission rate,1000.0,regime,L01,10 m injection - sensor-consistent,localized,0.957219,0.350267,374,104,374,0.606952,0.524,0.668317,1,,,5e-05,sites only,0.73292
+emission rate,1000.0,regime,L03,10 m injection - sensor-consistent,localized,0.941176,0.312834,374,104,374,0.628342,0.529823,0.698598,1,,,5e-05,sites only,1.86384
+emission rate,1000.0,regime,L05,10 m injection - sensor-consistent,localized,0.927807,0.219251,374,104,374,0.708556,0.621429,0.769006,1,,,5e-05,sites only,2.75594
+emission rate,1000.0,regime,L07,10 m injection - sensor-consistent,localized,0.935829,0.195187,374,104,374,0.740642,0.665782,0.794583,1,,,5e-05,sites only,3.6174
+emission rate,1000.0,regime,L09,10 m injection - sensor-consistent,localized,0.860963,0.163102,374,104,374,0.697861,0.639497,0.742169,1,,,5e-05,sites only,4.35119
+emission rate,2000.0,all,,10 m injection - sensor-consistent,localized,0.980214,0.565775,374,104,1870,0.414439,0.278483,0.550394,5,0.331428,0.502924,0.000534,sites and fields,
+emission rate,2000.0,all,,10 m injection - sensor-consistent,alert,0.984492,0.6,374,104,1870,0.384492,0.255068,0.513916,5,0.302395,0.465897,0.000589,sites and fields,
+emission rate,2000.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.97754,0.567914,374,104,1870,0.409626,0.276578,0.542673,5,0.327711,0.49617,0.000514,sites and fields,
+emission rate,2000.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.981818,0.507487,374,104,1870,0.474332,0.311907,0.636756,5,0.368123,0.573939,0.000629,sites and fields,
+emission rate,2000.0,regime,L01,10 m injection - sensor-consistent,localized,0.994652,0.636364,374,104,374,0.358289,0.303135,0.444444,1,,,5e-05,sites only,0.73292
+emission rate,2000.0,regime,L03,10 m injection - sensor-consistent,localized,0.989305,0.601604,374,104,374,0.387701,0.294498,0.464116,1,,,5e-05,sites only,1.86384
+emission rate,2000.0,regime,L05,10 m injection - sensor-consistent,localized,0.97861,0.574866,374,104,374,0.403743,0.325123,0.492825,1,,,5e-05,sites only,2.75594
+emission rate,2000.0,regime,L07,10 m injection - sensor-consistent,localized,0.97861,0.561497,374,104,374,0.417112,0.331378,0.5,1,,,5e-05,sites only,3.6174
+emission rate,2000.0,regime,L09,10 m injection - sensor-consistent,localized,0.959893,0.454545,374,104,374,0.505348,0.416938,0.583333,1,,,5e-05,sites only,4.35119
+emission rate,3000.0,all,,10 m injection - sensor-consistent,localized,0.991979,0.73262,374,104,1870,0.259358,0.14211,0.376607,5,0.195669,0.344002,0.001782,sites and fields,
+emission rate,3000.0,all,,10 m injection - sensor-consistent,alert,0.995722,0.757219,374,104,1870,0.238503,0.128696,0.348309,5,0.176731,0.315893,0.001905,sites and fields,
+emission rate,3000.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.991979,0.731016,374,104,1870,0.260963,0.143859,0.378066,5,0.196135,0.343689,0.001734,sites and fields,
+emission rate,3000.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.992513,0.673797,374,104,1870,0.318717,0.179018,0.458415,5,0.238589,0.415611,0.00159,sites and fields,
+emission rate,3000.0,regime,L01,10 m injection - sensor-consistent,localized,1.0,0.783422,374,104,374,0.216578,0.172708,0.283898,1,,,5e-05,sites only,0.73292
+emission rate,3000.0,regime,L03,10 m injection - sensor-consistent,localized,0.997326,0.754011,374,104,374,0.243316,0.187097,0.32036,1,,,5e-05,sites only,1.86384
+emission rate,3000.0,regime,L05,10 m injection - sensor-consistent,localized,0.991979,0.740642,374,104,374,0.251337,0.191126,0.341991,1,,,5e-05,sites only,2.75594
+emission rate,3000.0,regime,L07,10 m injection - sensor-consistent,localized,0.989305,0.740642,374,104,374,0.248663,0.189446,0.332032,1,,,5e-05,sites only,3.6174
+emission rate,3000.0,regime,L09,10 m injection - sensor-consistent,localized,0.981283,0.644385,374,104,374,0.336898,0.251351,0.419644,1,,,5e-05,sites only,4.35119
+emission rate,5000.0,all,,10 m injection - sensor-consistent,localized,0.996791,0.864706,374,104,1870,0.132086,0.050525,0.213646,5,0.093821,0.197235,0.005426,sites and fields,
+emission rate,5000.0,all,,10 m injection - sensor-consistent,alert,1.0,0.880749,374,104,1870,0.119251,0.047385,0.191118,5,0.084923,0.175709,0.004989,sites and fields,
+emission rate,5000.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.995187,0.864171,374,104,1870,0.131016,0.052232,0.2098,5,0.094456,0.194382,0.004951,sites and fields,
+emission rate,5000.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.996791,0.821925,374,104,1870,0.174866,0.070374,0.279359,5,0.128852,0.261094,0.004844,sites and fields,
+emission rate,5000.0,regime,L01,10 m injection - sensor-consistent,localized,1.0,0.887701,374,104,374,0.112299,0.080684,0.165385,1,,,5e-05,sites only,0.73292
+emission rate,5000.0,regime,L03,10 m injection - sensor-consistent,localized,0.997326,0.860963,374,104,374,0.136364,0.097865,0.212124,1,,,5e-05,sites only,1.86384
+emission rate,5000.0,regime,L05,10 m injection - sensor-consistent,localized,0.997326,0.885027,374,104,374,0.112299,0.078512,0.173709,1,,,5e-05,sites only,2.75594
+emission rate,5000.0,regime,L07,10 m injection - sensor-consistent,localized,0.997326,0.86631,374,104,374,0.131016,0.092308,0.199336,1,,,5e-05,sites only,3.6174
+emission rate,5000.0,regime,L09,10 m injection - sensor-consistent,localized,0.991979,0.823529,374,104,374,0.168449,0.116418,0.239496,1,,,5e-05,sites only,4.35119
+Gaussian plume,1500.0,all,,10 m injection - sensor-consistent,localized,0.885027,0.358289,374,104,374,0.526738,0.430327,0.596331,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - sensor-consistent,alert,0.90107,0.393048,374,104,374,0.508021,0.396395,0.588136,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.852941,0.352941,374,104,374,0.5,0.405108,0.567824,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.863636,0.302139,374,104,374,0.561497,0.465671,0.6275,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 10 m response,localized,0.885027,0.510695,374,104,374,0.374332,0.286689,0.436977,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 10 m response,alert,0.90107,0.542781,374,104,374,0.358289,0.263158,0.426009,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 10 m response,localized in the map of the best reference,0.852941,0.508021,374,104,374,0.34492,0.264405,0.403154,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 10 m response,localized with the mean of five scores,0.863636,0.454545,374,104,374,0.409091,0.314394,0.475788,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 20 m averaging,localized,0.885027,0.427807,374,104,374,0.457219,0.374593,0.518987,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 20 m averaging,alert,0.90107,0.459893,374,104,374,0.441176,0.34602,0.509479,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 20 m averaging,localized in the map of the best reference,0.852941,0.419786,374,104,374,0.433155,0.355101,0.491484,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m injection - 20 m averaging,localized with the mean of five scores,0.863636,0.368984,374,104,374,0.494652,0.4,0.561051,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m response - sensor-consistent,localized,0.510695,0.358289,374,104,374,0.152406,0.115942,0.196582,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m response - sensor-consistent,alert,0.542781,0.393048,374,104,374,0.149733,0.111105,0.190476,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m response - sensor-consistent,localized in the map of the best reference,0.508021,0.352941,374,104,374,0.15508,0.115789,0.192728,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,10 m response - sensor-consistent,localized with the mean of five scores,0.454545,0.302139,374,104,374,0.152406,0.119246,0.207627,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,20 m averaging - sensor-consistent,localized,0.427807,0.358289,374,104,374,0.069519,0.038911,0.094437,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,20 m averaging - sensor-consistent,alert,0.459893,0.393048,374,104,374,0.066845,0.035088,0.091667,1,,,0.0001,sites only,
+Gaussian plume,1500.0,all,,20 m averaging - sensor-consistent,localized in the map of the best reference,0.419786,0.352941,374,104,374,0.066845,0.03629,0.090488,1,,,5e-05,sites only,
+Gaussian plume,1500.0,all,,20 m averaging - sensor-consistent,localized with the mean of five scores,0.368984,0.302139,374,104,374,0.066845,0.04611,0.098593,1,,,5e-05,sites only,
+main,1500.0,all,,10 m injection - sensor-consistent,localized,0.957999,0.411985,374,104,3738,0.546014,0.442454,0.649574,10,0.451477,0.621622,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - sensor-consistent,alert,0.965757,0.454254,374,104,3738,0.511503,0.402569,0.620438,10,0.411352,0.589433,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.954521,0.407972,374,104,3738,0.546549,0.44006,0.653038,10,0.448667,0.623637,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.960407,0.352862,374,104,3738,0.607544,0.48962,0.725468,10,0.497067,0.688957,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 10 m response,localized,0.957999,0.648475,374,104,3738,0.309524,0.214646,0.404402,10,0.227348,0.384596,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 10 m response,alert,0.965757,0.67496,374,104,3738,0.290797,0.198877,0.382718,10,0.210975,0.363248,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 10 m response,localized in the map of the best reference,0.954521,0.639914,374,104,3738,0.314607,0.219212,0.410001,10,0.231895,0.390319,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 10 m response,localized with the mean of five scores,0.960407,0.617978,374,104,3738,0.342429,0.232936,0.451922,10,0.245575,0.426203,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 20 m averaging,localized,0.957999,0.456394,374,104,3738,0.501605,0.399645,0.603565,10,0.409556,0.576215,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 20 m averaging,alert,0.965757,0.494382,374,104,3738,0.471375,0.368822,0.573928,10,0.377499,0.544955,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 20 m averaging,localized in the map of the best reference,0.954521,0.451578,374,104,3738,0.502943,0.40134,0.604545,10,0.411406,0.577303,5e-05,sites and fields,
+main,1500.0,all,,10 m injection - 20 m averaging,localized with the mean of five scores,0.960407,0.401819,374,104,3738,0.558587,0.438558,0.678617,10,0.447633,0.641902,5e-05,sites and fields,
+main,1500.0,all,,10 m response - sensor-consistent,localized,0.648475,0.411985,374,104,3738,0.23649,0.198472,0.274508,10,0.203853,0.267009,5e-05,sites and fields,
+main,1500.0,all,,10 m response - sensor-consistent,alert,0.67496,0.454254,374,104,3738,0.220706,0.181393,0.26002,10,0.184274,0.24924,5e-05,sites and fields,
+main,1500.0,all,,10 m response - sensor-consistent,localized in the map of the best reference,0.639914,0.407972,374,104,3738,0.231942,0.194823,0.269062,10,0.199609,0.261587,5e-05,sites and fields,
+main,1500.0,all,,10 m response - sensor-consistent,localized with the mean of five scores,0.617978,0.352862,374,104,3738,0.265115,0.220137,0.310093,10,0.226851,0.300795,5e-05,sites and fields,
+main,1500.0,all,,20 m averaging - sensor-consistent,localized,0.456394,0.411985,374,104,3738,0.044409,0.022607,0.06621,10,0.02468,0.061047,0.000638,sites and fields,
+main,1500.0,all,,20 m averaging - sensor-consistent,alert,0.494382,0.454254,374,104,3738,0.040128,0.018536,0.061721,10,0.019461,0.055537,0.001146,sites and fields,
+main,1500.0,all,,20 m averaging - sensor-consistent,localized in the map of the best reference,0.451578,0.407972,374,104,3738,0.043606,0.022318,0.064894,10,0.023162,0.058772,0.000615,sites and fields,
+main,1500.0,all,,20 m averaging - sensor-consistent,localized with the mean of five scores,0.401819,0.352862,374,104,3738,0.048957,0.026866,0.071047,10,0.030009,0.066753,0.000363,sites and fields,
+main,1500.0,regime,L01,10 m injection - sensor-consistent,localized,0.989305,0.542781,374,104,374,0.446524,0.378882,0.518153,1,,,5e-05,sites only,0.73292
+main,1500.0,regime,L01,10 m injection - 10 m response,localized,0.989305,0.775401,374,104,374,0.213904,0.163689,0.277108,1,,,5e-05,sites only,0.73292
+main,1500.0,regime,L01,10 m injection - 20 m averaging,localized,0.989305,0.542781,374,104,374,0.446524,0.381354,0.526319,1,,,5e-05,sites only,0.73292
+main,1500.0,regime,L01,10 m response - sensor-consistent,localized,0.775401,0.542781,374,104,374,0.23262,0.188233,0.269953,1,,,5e-05,sites only,0.73292
+main,1500.0,regime,L01,20 m averaging - sensor-consistent,localized,0.542781,0.542781,374,104,374,0.0,-0.029046,0.017739,1,,,0.554172,sites only,0.73292
+main,1500.0,regime,L02,10 m injection - sensor-consistent,localized,0.97861,0.494652,374,104,374,0.483957,0.383274,0.574145,1,,,5e-05,sites only,1.48488
+main,1500.0,regime,L02,10 m injection - 10 m response,localized,0.97861,0.73262,374,104,374,0.245989,0.176471,0.311189,1,,,5e-05,sites only,1.48488
+main,1500.0,regime,L02,10 m injection - 20 m averaging,localized,0.97861,0.510695,374,104,374,0.467914,0.374285,0.556576,1,,,5e-05,sites only,1.48488
+main,1500.0,regime,L02,10 m response - sensor-consistent,localized,0.73262,0.494652,374,104,374,0.237968,0.187754,0.289389,1,,,5e-05,sites only,1.48488
+main,1500.0,regime,L02,20 m averaging - sensor-consistent,localized,0.510695,0.494652,374,104,374,0.016043,-0.004444,0.033419,1,,,0.081796,sites only,1.48488
+main,1500.0,regime,L03,10 m injection - sensor-consistent,localized,0.97861,0.473262,374,104,374,0.505348,0.388489,0.591072,1,,,5e-05,sites only,1.86384
+main,1500.0,regime,L03,10 m injection - 10 m response,localized,0.97861,0.721925,374,104,374,0.256684,0.180851,0.313901,1,,,5e-05,sites only,1.86384
+main,1500.0,regime,L03,10 m injection - 20 m averaging,localized,0.97861,0.510695,374,104,374,0.467914,0.354836,0.550921,1,,,5e-05,sites only,1.86384
+main,1500.0,regime,L03,10 m response - sensor-consistent,localized,0.721925,0.473262,374,104,374,0.248663,0.181159,0.295056,1,,,5e-05,sites only,1.86384
+main,1500.0,regime,L03,20 m averaging - sensor-consistent,localized,0.510695,0.473262,374,104,374,0.037433,0.0,0.057906,1,,,0.028499,sites only,1.86384
+main,1500.0,regime,L04,10 m injection - sensor-consistent,localized,0.975936,0.430481,374,104,374,0.545455,0.439558,0.623106,1,,,5e-05,sites only,2.45225
+main,1500.0,regime,L04,10 m injection - 10 m response,localized,0.975936,0.703209,374,104,374,0.272727,0.196012,0.333333,1,,,5e-05,sites only,2.45225
+main,1500.0,regime,L04,10 m injection - 20 m averaging,localized,0.975936,0.481283,374,104,374,0.494652,0.388158,0.573822,1,,,5e-05,sites only,2.45225
+main,1500.0,regime,L04,10 m response - sensor-consistent,localized,0.703209,0.430481,374,104,374,0.272727,0.219444,0.315699,1,,,5e-05,sites only,2.45225
+main,1500.0,regime,L04,20 m averaging - sensor-consistent,localized,0.481283,0.430481,374,104,374,0.050802,0.019544,0.084303,1,,,0.00155,sites only,2.45225
+main,1500.0,regime,L05,10 m injection - sensor-consistent,localized,0.962567,0.411765,374,104,374,0.550802,0.450701,0.624435,1,,,5e-05,sites only,2.75594
+main,1500.0,regime,L05,10 m injection - 10 m response,localized,0.962567,0.660428,374,104,374,0.302139,0.23442,0.370892,1,,,5e-05,sites only,2.75594
+main,1500.0,regime,L05,10 m injection - 20 m averaging,localized,0.962567,0.470588,374,104,374,0.491979,0.384858,0.571429,1,,,5e-05,sites only,2.75594
+main,1500.0,regime,L05,10 m response - sensor-consistent,localized,0.660428,0.411765,374,104,374,0.248663,0.189831,0.287572,1,,,5e-05,sites only,2.75594
+main,1500.0,regime,L05,20 m averaging - sensor-consistent,localized,0.470588,0.411765,374,104,374,0.058824,0.040723,0.078947,1,,,5e-05,sites only,2.75594
+main,1500.0,regime,L06,10 m injection - sensor-consistent,localized,0.957219,0.427807,374,104,374,0.529412,0.443449,0.599539,1,,,5e-05,sites only,3.26738
+main,1500.0,regime,L06,10 m injection - 10 m response,localized,0.957219,0.652406,374,104,374,0.304813,0.226415,0.377451,1,,,5e-05,sites only,3.26738
+main,1500.0,regime,L06,10 m injection - 20 m averaging,localized,0.957219,0.475936,374,104,374,0.481283,0.406844,0.558335,1,,,5e-05,sites only,3.26738
+main,1500.0,regime,L06,10 m response - sensor-consistent,localized,0.652406,0.427807,374,104,374,0.224599,0.176678,0.267149,1,,,5e-05,sites only,3.26738
+main,1500.0,regime,L06,20 m averaging - sensor-consistent,localized,0.475936,0.427807,374,104,374,0.048128,0.019762,0.066901,1,,,0.00015,sites only,3.26738
+main,1500.0,regime,L07,10 m injection - sensor-consistent,localized,0.962567,0.417112,374,104,374,0.545455,0.459283,0.613209,1,,,5e-05,sites only,3.6174
+main,1500.0,regime,L07,10 m injection - 10 m response,localized,0.962567,0.663102,374,104,374,0.299465,0.223602,0.361373,1,,,5e-05,sites only,3.6174
+main,1500.0,regime,L07,10 m injection - 20 m averaging,localized,0.962567,0.467914,374,104,374,0.494652,0.405152,0.566788,1,,,5e-05,sites only,3.6174
+main,1500.0,regime,L07,10 m response - sensor-consistent,localized,0.663102,0.417112,374,104,374,0.245989,0.204819,0.282609,1,,,5e-05,sites only,3.6174
+main,1500.0,regime,L07,20 m averaging - sensor-consistent,localized,0.467914,0.417112,374,104,374,0.050802,0.02381,0.073893,1,,,0.00115,sites only,3.6174
+main,1500.0,regime,L08,10 m injection - sensor-consistent,localized,0.9437,0.364611,373,104,373,0.579088,0.496575,0.639908,1,,,5e-05,sites only,3.98933
+main,1500.0,regime,L08,10 m injection - 10 m response,localized,0.9437,0.589812,373,104,373,0.353887,0.257053,0.425331,1,,,5e-05,sites only,3.98933
+main,1500.0,regime,L08,10 m injection - 20 m averaging,localized,0.9437,0.412869,373,104,373,0.530831,0.426749,0.604812,1,,,5e-05,sites only,3.98933
+main,1500.0,regime,L08,10 m response - sensor-consistent,localized,0.589812,0.364611,373,104,373,0.225201,0.183982,0.279744,1,,,5e-05,sites only,3.98933
+main,1500.0,regime,L08,20 m averaging - sensor-consistent,localized,0.412869,0.364611,373,104,373,0.048257,0.02669,0.080421,1,,,5e-05,sites only,3.98933
+main,1500.0,regime,L09,10 m injection - sensor-consistent,localized,0.919786,0.302139,374,104,374,0.617647,0.530971,0.680366,1,,,5e-05,sites only,4.35119
+main,1500.0,regime,L09,10 m injection - 10 m response,localized,0.919786,0.510695,374,104,374,0.409091,0.310457,0.479358,1,,,5e-05,sites only,4.35119
+main,1500.0,regime,L09,10 m injection - 20 m averaging,localized,0.919786,0.360963,374,104,374,0.558824,0.460121,0.630315,1,,,5e-05,sites only,4.35119
+main,1500.0,regime,L09,10 m response - sensor-consistent,localized,0.510695,0.302139,374,104,374,0.208556,0.172248,0.254239,1,,,5e-05,sites only,4.35119
+main,1500.0,regime,L09,20 m averaging - sensor-consistent,localized,0.360963,0.302139,374,104,374,0.058824,0.039634,0.082589,1,,,5e-05,sites only,4.35119
+main,1500.0,regime,L10,10 m injection - sensor-consistent,localized,0.911528,0.254692,373,104,373,0.656836,0.563888,0.722338,1,,,5e-05,sites only,4.62644
+main,1500.0,regime,L10,10 m injection - 10 m response,localized,0.911528,0.474531,373,104,373,0.436997,0.330854,0.511905,1,,,5e-05,sites only,4.62644
+main,1500.0,regime,L10,10 m injection - 20 m averaging,localized,0.911528,0.329759,373,104,373,0.581769,0.487365,0.650647,1,,,5e-05,sites only,4.62644
+main,1500.0,regime,L10,10 m response - sensor-consistent,localized,0.474531,0.254692,373,104,373,0.219839,0.181818,0.286957,1,,,5e-05,sites only,4.62644
+main,1500.0,regime,L10,20 m averaging - sensor-consistent,localized,0.329759,0.254692,373,104,373,0.075067,0.052147,0.100251,1,,,5e-05,sites only,4.62644
+MicroHH,1500.0,all,,10 m injection - sensor-consistent,localized,0.994642,0.64501,374,104,1493,0.349632,0.187717,0.511546,4,0.271611,0.445191,0.003155,sites and fields,
+MicroHH,1500.0,all,,10 m injection - sensor-consistent,alert,0.997991,0.67649,374,104,1493,0.3215,0.165884,0.477117,4,0.242765,0.409092,0.003579,sites and fields,
+MicroHH,1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.988614,0.647019,374,104,1493,0.341594,0.18242,0.500768,4,0.262711,0.43266,0.003211,sites and fields,
+MicroHH,1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.995981,0.584729,374,104,1493,0.411253,0.21223,0.610275,4,0.298922,0.512725,0.003577,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 10 m response,localized,0.994642,0.841929,374,104,1493,0.152713,0.053384,0.252041,4,0.099589,0.205841,0.008166,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 10 m response,alert,0.997991,0.854655,374,104,1493,0.143336,0.043298,0.243373,4,0.090455,0.197746,0.009887,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 10 m response,localized in the map of the best reference,0.988614,0.834561,374,104,1493,0.154052,0.053318,0.254787,4,0.100713,0.20855,0.008286,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 10 m response,localized with the mean of five scores,0.995981,0.811788,374,104,1493,0.184193,0.063488,0.304898,4,0.115526,0.243728,0.008335,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 20 m averaging,localized,0.994642,0.67783,374,104,1493,0.316812,0.157922,0.475701,4,0.243611,0.413982,0.003958,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 20 m averaging,alert,0.997991,0.706631,374,104,1493,0.29136,0.140566,0.442153,4,0.217485,0.37913,0.004327,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 20 m averaging,localized in the map of the best reference,0.988614,0.679839,374,104,1493,0.308774,0.152182,0.465366,4,0.235318,0.402469,0.004085,sites and fields,
+MicroHH,1500.0,all,,10 m injection - 20 m averaging,localized with the mean of five scores,0.995981,0.608841,374,104,1493,0.38714,0.195898,0.578382,4,0.281641,0.486637,0.003792,sites and fields,
+MicroHH,1500.0,all,,10 m response - sensor-consistent,localized,0.841929,0.64501,374,104,1493,0.196919,0.100824,0.293014,4,0.156521,0.260824,0.003663,sites and fields,
+MicroHH,1500.0,all,,10 m response - sensor-consistent,alert,0.854655,0.67649,374,104,1493,0.178165,0.095457,0.260873,4,0.139885,0.231023,0.003177,sites and fields,
+MicroHH,1500.0,all,,10 m response - sensor-consistent,localized in the map of the best reference,0.834561,0.647019,374,104,1493,0.187542,0.102144,0.27294,4,0.149234,0.241573,0.003007,sites and fields,
+MicroHH,1500.0,all,,10 m response - sensor-consistent,localized with the mean of five scores,0.811788,0.584729,374,104,1493,0.22706,0.120456,0.333663,4,0.170149,0.285286,0.003281,sites and fields,
+MicroHH,1500.0,all,,20 m averaging - sensor-consistent,localized,0.67783,0.64501,374,104,1493,0.03282,0.005041,0.060598,4,0.015963,0.045736,0.016445,sites and fields,
+MicroHH,1500.0,all,,20 m averaging - sensor-consistent,alert,0.706631,0.67649,374,104,1493,0.030141,0.004477,0.055805,4,0.014807,0.042169,0.0167,sites and fields,
+MicroHH,1500.0,all,,20 m averaging - sensor-consistent,localized in the map of the best reference,0.679839,0.647019,374,104,1493,0.03282,0.005083,0.060556,4,0.016161,0.045319,0.016381,sites and fields,
+MicroHH,1500.0,all,,20 m averaging - sensor-consistent,localized with the mean of five scores,0.608841,0.584729,374,104,1493,0.024113,-0.003655,0.05188,4,0.006437,0.036221,0.034972,sites and fields,
+MicroHH,1500.0,regime,20240916_0959,10 m injection - sensor-consistent,localized,0.991979,0.580214,374,104,374,0.411765,0.312214,0.494444,1,,,5e-05,sites only,1.887913
+MicroHH,1500.0,regime,20240916_0959,10 m injection - 10 m response,localized,0.991979,0.802139,374,104,374,0.18984,0.109858,0.247664,1,,,5e-05,sites only,1.887913
+MicroHH,1500.0,regime,20240916_0959,10 m injection - 20 m averaging,localized,0.991979,0.614973,374,104,374,0.377005,0.280757,0.461324,1,,,5e-05,sites only,1.887913
+MicroHH,1500.0,regime,20240916_0959,10 m response - sensor-consistent,localized,0.802139,0.580214,374,104,374,0.221925,0.17866,0.283186,1,,,5e-05,sites only,1.887913
+MicroHH,1500.0,regime,20240916_0959,20 m averaging - sensor-consistent,localized,0.614973,0.580214,374,104,374,0.034759,0.018265,0.046297,1,,,5e-05,sites only,1.887913
+MicroHH,1500.0,regime,20240918_0944,10 m injection - sensor-consistent,localized,0.994638,0.662198,373,104,373,0.33244,0.263333,0.439024,1,,,5e-05,sites only,1.397925
+MicroHH,1500.0,regime,20240918_0944,10 m injection - 10 m response,localized,0.994638,0.855228,373,104,373,0.13941,0.08908,0.190032,1,,,5e-05,sites only,1.397925
+MicroHH,1500.0,regime,20240918_0944,10 m injection - 20 m averaging,localized,0.994638,0.686327,373,104,373,0.308311,0.244755,0.421053,1,,,5e-05,sites only,1.397925
+MicroHH,1500.0,regime,20240918_0944,10 m response - sensor-consistent,localized,0.855228,0.662198,373,104,373,0.193029,0.15,0.276001,1,,,5e-05,sites only,1.397925
+MicroHH,1500.0,regime,20240918_0944,20 m averaging - sensor-consistent,localized,0.686327,0.662198,373,104,373,0.024129,0.0,0.042222,1,,,0.032148,sites only,1.397925
+MicroHH,1500.0,regime,20240918_1330,10 m injection - sensor-consistent,localized,0.997319,0.683646,373,104,373,0.313673,0.238531,0.407051,1,,,5e-05,sites only,1.951958
+MicroHH,1500.0,regime,20240918_1330,10 m injection - 10 m response,localized,0.997319,0.86059,373,104,373,0.136729,0.09315,0.1875,1,,,5e-05,sites only,1.951958
+MicroHH,1500.0,regime,20240918_1330,10 m injection - 20 m averaging,localized,0.997319,0.72118,373,104,373,0.276139,0.210772,0.376176,1,,,5e-05,sites only,1.951958
+MicroHH,1500.0,regime,20240918_1330,10 m response - sensor-consistent,localized,0.86059,0.683646,373,104,373,0.176944,0.131868,0.237444,1,,,5e-05,sites only,1.951958
+MicroHH,1500.0,regime,20240918_1330,20 m averaging - sensor-consistent,localized,0.72118,0.683646,373,104,373,0.037534,0.012875,0.054878,1,,,0.0002,sites only,1.951958
+MicroHH,1500.0,regime,20240919_1244,10 m injection - sensor-consistent,localized,0.994638,0.654155,373,104,373,0.340483,0.27907,0.432694,1,,,5e-05,sites only,1.784003
+MicroHH,1500.0,regime,20240919_1244,10 m injection - 10 m response,localized,0.994638,0.849866,373,104,373,0.144772,0.096774,0.194093,1,,,5e-05,sites only,1.784003
+MicroHH,1500.0,regime,20240919_1244,10 m injection - 20 m averaging,localized,0.994638,0.689008,373,104,373,0.30563,0.245833,0.392857,1,,,5e-05,sites only,1.784003
+MicroHH,1500.0,regime,20240919_1244,10 m response - sensor-consistent,localized,0.849866,0.654155,373,104,373,0.19571,0.159091,0.261325,1,,,5e-05,sites only,1.784003
+MicroHH,1500.0,regime,20240919_1244,20 m averaging - sensor-consistent,localized,0.689008,0.654155,373,104,373,0.034853,0.018276,0.060484,1,,,5e-05,sites only,1.784003
+source offset,1500.0,all,,10 m injection - sensor-consistent,localized,0.974933,0.439171,374,104,748,0.535762,-0.350554,1.422078,2,0.425424,0.617726,0.041211,sites and fields,
+source offset,1500.0,all,,10 m injection - sensor-consistent,alert,0.980615,0.483623,374,104,748,0.496992,-0.359142,1.353126,2,0.390243,0.573063,0.042893,sites and fields,
+source offset,1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.968583,0.436163,374,104,748,0.53242,-0.319885,1.384724,2,0.425999,0.609556,0.039893,sites and fields,
+source offset,1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.971925,0.365642,374,104,748,0.606283,-0.402414,1.61498,2,0.485149,0.703604,0.041443,sites and fields,
+source offset,1500.0,regime,L03,10 m injection - sensor-consistent,localized,0.979947,0.477273,374,104,374,0.502674,0.399019,0.57769,1,,,5e-05,sites only,1.86384
+source offset,1500.0,regime,L07,10 m injection - sensor-consistent,localized,0.96992,0.40107,374,104,374,0.56885,0.482143,0.638569,1,,,5e-05,sites only,3.6174
+WRF-LES,1500.0,all,,10 m injection - sensor-consistent,localized,0.468806,0.230838,374,104,1122,0.237968,0.167666,0.30827,11,0.18339,0.302439,5e-05,sites and fields,
+WRF-LES,1500.0,all,,10 m injection - sensor-consistent,alert,0.500891,0.273619,374,104,1122,0.227273,0.164036,0.29051,11,0.179327,0.285717,5e-05,sites and fields,
+WRF-LES,1500.0,all,,10 m injection - sensor-consistent,localized in the map of the best reference,0.459893,0.226381,374,104,1122,0.233512,0.168711,0.298312,11,0.184481,0.293878,5e-05,sites and fields,
+WRF-LES,1500.0,all,,10 m injection - sensor-consistent,localized with the mean of five scores,0.434046,0.16934,374,104,1122,0.264706,0.183169,0.346243,11,0.2014,0.339644,5e-05,sites and fields,
+WRF-LES,1500.0,regime,W02.0,10 m injection - sensor-consistent,localized,0.637255,0.264706,102,45,102,0.372549,0.263889,0.469697,1,,,5e-05,sites only,3.03651
+WRF-LES,1500.0,regime,W02.5,10 m injection - sensor-consistent,localized,0.72549,0.5,102,46,102,0.22549,0.149604,0.341772,1,,,5e-05,sites only,2.22131
+WRF-LES,1500.0,regime,W03.0,10 m injection - sensor-consistent,localized,0.647059,0.323529,102,42,102,0.323529,0.25,0.41791,1,,,5e-05,sites only,2.35724
+WRF-LES,1500.0,regime,W03.5,10 m injection - sensor-consistent,localized,0.509804,0.156863,102,44,102,0.352941,0.234375,0.425532,1,,,5e-05,sites only,3.60504
+WRF-LES,1500.0,regime,W04.0,10 m injection - sensor-consistent,localized,0.529412,0.27451,102,42,102,0.254902,0.178571,0.333333,1,,,5e-05,sites only,3.05755
+WRF-LES,1500.0,regime,W04.5,10 m injection - sensor-consistent,localized,0.480392,0.284314,102,47,102,0.196078,0.113402,0.329545,1,,,5e-05,sites only,3.59953
+WRF-LES,1500.0,regime,W05.0,10 m injection - sensor-consistent,localized,0.343137,0.176471,102,41,102,0.166667,0.096774,0.261538,1,,,0.00015,sites only,3.96763
+WRF-LES,1500.0,regime,W06.0,10 m injection - sensor-consistent,localized,0.352941,0.176471,102,45,102,0.176471,0.104478,0.240967,1,,,5e-05,sites only,5.37386
+WRF-LES,1500.0,regime,W07.0,10 m injection - sensor-consistent,localized,0.313725,0.156863,102,42,102,0.156863,0.088889,0.253968,1,,,5e-05,sites only,5.58798
+WRF-LES,1500.0,regime,W08.0,10 m injection - sensor-consistent,localized,0.362745,0.176471,102,52,102,0.186275,0.11039,0.292683,1,,,0.0001,sites only,7.42161
+WRF-LES,1500.0,regime,W10.0,10 m injection - sensor-consistent,localized,0.254902,0.04902,102,40,102,0.205882,0.142857,0.294872,1,,,5e-05,sites only,7.27457
+main,1500.0,subset,all sites,10 m injection - sensor-consistent,localized,0.957999,0.411985,374,104,3738,0.546014,0.442454,0.649574,10,0.451477,0.621622,5e-05,sites and fields,
+main,1500.0,subset,all sites,10 m injection - 10 m response,localized,0.957999,0.648475,374,104,3738,0.309524,0.214646,0.404402,10,0.227348,0.384596,5e-05,sites and fields,
+main,1500.0,subset,all sites,10 m injection - 20 m averaging,localized,0.957999,0.456394,374,104,3738,0.501605,0.399645,0.603565,10,0.409556,0.576215,5e-05,sites and fields,
+main,1500.0,subset,all sites,10 m response - sensor-consistent,localized,0.648475,0.411985,374,104,3738,0.23649,0.198472,0.274508,10,0.203853,0.267009,5e-05,sites and fields,
+main,1500.0,subset,all sites,20 m averaging - sensor-consistent,localized,0.456394,0.411985,374,104,3738,0.044409,0.022607,0.06621,10,0.02468,0.061047,0.000638,sites and fields,
+main,1500.0,subset,209 sites of an earlier experiment,10 m injection - sensor-consistent,localized,0.950192,0.42864,209,78,2088,0.521552,0.414059,0.629044,10,0.430474,0.605817,5e-05,sites and fields,
+main,1500.0,subset,209 sites of an earlier experiment,10 m injection - 10 m response,localized,0.950192,0.664751,209,78,2088,0.285441,0.189015,0.381866,10,0.205205,0.362898,5e-05,sites and fields,
+main,1500.0,subset,209 sites of an earlier experiment,10 m injection - 20 m averaging,localized,0.950192,0.475096,209,78,2088,0.475096,0.367612,0.58258,10,0.384613,0.560606,5e-05,sites and fields,
+main,1500.0,subset,209 sites of an earlier experiment,10 m response - sensor-consistent,localized,0.664751,0.42864,209,78,2088,0.236111,0.188423,0.2838,10,0.2,0.279532,5e-05,sites and fields,
+main,1500.0,subset,209 sites of an earlier experiment,20 m averaging - sensor-consistent,localized,0.475096,0.42864,209,78,2088,0.046456,0.019892,0.07302,10,0.024909,0.069462,0.001662,sites and fields,
+main,1500.0,subset,133 sites of an earlier experiment,10 m injection - sensor-consistent,localized,0.975188,0.383459,133,38,1330,0.591729,0.481054,0.702405,10,0.495169,0.683055,5e-05,sites and fields,
+main,1500.0,subset,133 sites of an earlier experiment,10 m injection - 10 m response,localized,0.975188,0.634586,133,38,1330,0.340602,0.211262,0.469941,10,0.240257,0.459163,0.000107,sites and fields,
+main,1500.0,subset,133 sites of an earlier experiment,10 m injection - 20 m averaging,localized,0.975188,0.426316,133,38,1330,0.548872,0.433827,0.663917,10,0.452935,0.654903,5e-05,sites and fields,
+main,1500.0,subset,133 sites of an earlier experiment,10 m response - sensor-consistent,localized,0.634586,0.383459,133,38,1330,0.251128,0.188678,0.311725,10,0.188678,0.292857,5e-05,sites and fields,
+main,1500.0,subset,133 sites of an earlier experiment,20 m averaging - sensor-consistent,localized,0.426316,0.383459,133,38,1330,0.042857,0.007407,0.077255,10,0.007407,0.065,0.010899,sites and fields,
+main,1500.0,subset,32 further sites,10 m injection - sensor-consistent,localized,0.9375,0.421875,32,14,320,0.515625,0.3167,0.71455,10,0.375,0.700066,0.00012,sites and fields,
+main,1500.0,subset,32 further sites,10 m injection - 10 m response,localized,0.9375,0.6,32,14,320,0.3375,0.132527,0.542857,10,0.201956,0.542857,0.002368,sites and fields,
+main,1500.0,subset,32 further sites,10 m injection - 20 m averaging,localized,0.9375,0.459375,32,14,320,0.478125,0.282334,0.673916,10,0.345,0.665385,0.000184,sites and fields,
+main,1500.0,subset,32 further sites,10 m response - sensor-consistent,localized,0.6,0.421875,32,14,320,0.178125,0.074311,0.281939,10,0.08181,0.254839,0.001862,sites and fields,
+main,1500.0,subset,32 further sites,20 m averaging - sensor-consistent,localized,0.459375,0.421875,32,14,320,0.0375,-0.013536,0.088536,10,-0.008333,0.076923,0.065419,sites and fields,
+main,1500.0,subset,without the largest 50 km group,10 m injection - sensor-consistent,localized,0.964992,0.450152,263,103,2628,0.51484,0.407403,0.622278,10,0.436724,0.612439,5e-05,sites and fields,
+main,1500.0,subset,without the largest 50 km group,10 m injection - 10 m response,localized,0.964992,0.680746,263,103,2628,0.284247,0.186814,0.381679,10,0.214285,0.373233,5e-05,sites and fields,
+main,1500.0,subset,without the largest 50 km group,10 m injection - 20 m averaging,localized,0.964992,0.49239,263,103,2628,0.472603,0.362509,0.582697,10,0.393918,0.573496,5e-05,sites and fields,
+main,1500.0,subset,without the largest 50 km group,10 m response - sensor-consistent,localized,0.680746,0.450152,263,103,2628,0.230594,0.186188,0.275,10,0.197037,0.270377,5e-05,sites and fields,
+main,1500.0,subset,without the largest 50 km group,20 m averaging - sensor-consistent,localized,0.49239,0.450152,263,103,2628,0.042237,0.016703,0.067771,10,0.020301,0.062431,0.002306,sites and fields,
+main,1500.0,subset,largest 50 km group,10 m injection - sensor-consistent,localized,0.941441,0.321622,111,1,1110,0.61982,0.564556,0.675083,10,0.572072,0.663063,5e-05,sites and fields,
+main,1500.0,subset,largest 50 km group,10 m injection - 10 m response,localized,0.941441,0.572072,111,1,1110,0.369369,0.293285,0.445453,10,0.30991,0.434234,5e-05,sites and fields,
+main,1500.0,subset,largest 50 km group,10 m injection - 20 m averaging,localized,0.941441,0.371171,111,1,1110,0.57027,0.52112,0.61942,10,0.528829,0.609009,5e-05,sites and fields,
+main,1500.0,subset,largest 50 km group,10 m response - sensor-consistent,localized,0.572072,0.321622,111,1,1110,0.25045,0.213004,0.287897,10,0.21982,0.281081,5e-05,sites and fields,
+main,1500.0,subset,largest 50 km group,20 m averaging - sensor-consistent,localized,0.371171,0.321622,111,1,1110,0.04955,0.033355,0.065744,10,0.036036,0.062162,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2A,10 m injection - sensor-consistent,localized,0.971074,0.469238,218,72,2178,0.501837,0.39538,0.608293,10,0.407341,0.583127,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2A,10 m injection - 10 m response,localized,0.971074,0.715794,218,72,2178,0.25528,0.157664,0.352896,10,0.172757,0.333675,0.000112,sites and fields,
+main,1500.0,subset,Sentinel-2A,10 m injection - 20 m averaging,localized,0.971074,0.513774,218,72,2178,0.4573,0.356115,0.558485,10,0.36866,0.536511,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2A,10 m response - sensor-consistent,localized,0.715794,0.469238,218,72,2178,0.246556,0.202328,0.290785,10,0.210124,0.28466,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2A,20 m averaging - sensor-consistent,localized,0.513774,0.469238,218,72,2178,0.044536,0.015178,0.073895,10,0.017258,0.066168,0.003744,sites and fields,
+main,1500.0,subset,Sentinel-2B,10 m injection - sensor-consistent,localized,0.939744,0.332051,156,61,1560,0.607692,0.474855,0.740529,10,0.488234,0.704211,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2B,10 m injection - 10 m response,localized,0.939744,0.554487,156,61,1560,0.385256,0.266527,0.503986,10,0.281743,0.475833,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2B,10 m injection - 20 m averaging,localized,0.939744,0.376282,156,61,1560,0.563462,0.428124,0.698799,10,0.441379,0.660771,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2B,10 m response - sensor-consistent,localized,0.554487,0.332051,156,61,1560,0.222436,0.166544,0.278328,10,0.175722,0.268367,5e-05,sites and fields,
+main,1500.0,subset,Sentinel-2B,20 m averaging - sensor-consistent,localized,0.376282,0.332051,156,61,1560,0.044231,0.017823,0.070639,10,0.023711,0.068086,0.002145,sites and fields,
+main,1500.0,subset,not seen in network training,10 m injection - sensor-consistent,localized,0.955276,0.432663,199,75,1990,0.522613,0.388172,0.657054,10,0.427371,0.646243,5e-05,sites and fields,
+main,1500.0,subset,not seen in network training,10 m injection - 10 m response,localized,0.955276,0.667337,199,75,1990,0.28794,0.171903,0.403977,10,0.206806,0.395653,0.000164,sites and fields,
+main,1500.0,subset,not seen in network training,10 m injection - 20 m averaging,localized,0.955276,0.478894,199,75,1990,0.476382,0.340971,0.611792,10,0.382977,0.603602,5e-05,sites and fields,
+main,1500.0,subset,not seen in network training,10 m response - sensor-consistent,localized,0.667337,0.432663,199,75,1990,0.234673,0.178484,0.290863,10,0.195213,0.287249,5e-05,sites and fields,
+main,1500.0,subset,not seen in network training,20 m averaging - sensor-consistent,localized,0.478894,0.432663,199,75,1990,0.046231,0.018459,0.074003,10,0.022222,0.068063,0.002223,sites and fields,
+main,1500.0,subset,seen or next to seen,10 m injection - sensor-consistent,localized,0.961098,0.388444,175,49,1748,0.572654,0.440357,0.694494,10,0.440357,0.636504,5e-05,sites and fields,
+main,1500.0,subset,seen or next to seen,10 m injection - 10 m response,localized,0.961098,0.627002,175,49,1748,0.334096,0.232456,0.435736,10,0.234156,0.402231,5e-05,sites and fields,
+main,1500.0,subset,seen or next to seen,10 m injection - 20 m averaging,localized,0.961098,0.430778,175,49,1748,0.53032,0.403657,0.645296,10,0.403657,0.589883,5e-05,sites and fields,
+main,1500.0,subset,seen or next to seen,10 m response - sensor-consistent,localized,0.627002,0.388444,175,49,1748,0.238558,0.1625,0.306109,10,0.1625,0.277118,5e-05,sites and fields,
+main,1500.0,subset,seen or next to seen,20 m averaging - sensor-consistent,localized,0.430778,0.388444,175,49,1748,0.042334,0.014097,0.070571,10,0.015856,0.06375,0.00399,sites and fields,
+main,1500.0,subset,United States,10 m injection - sensor-consistent,localized,0.94,0.3125,120,8,1200,0.6275,0.438291,0.86,10,0.55,0.86,5e-05,sites and fields,
+main,1500.0,subset,United States,10 m injection - 10 m response,localized,0.94,0.551667,120,8,1200,0.388333,0.078549,0.76,10,0.325,0.76,0.009769,sites and fields,
+main,1500.0,subset,United States,10 m injection - 20 m averaging,localized,0.94,0.359167,120,8,1200,0.580833,0.367228,0.85,10,0.525,0.85,8.4e-05,sites and fields,
+main,1500.0,subset,United States,10 m response - sensor-consistent,localized,0.551667,0.3125,120,8,1200,0.239167,0.03,0.419896,10,0.03,0.272368,0.007556,sites and fields,
+main,1500.0,subset,United States,20 m averaging - sensor-consistent,localized,0.359167,0.3125,120,8,1200,0.046667,-0.002592,0.095925,10,0.0,0.06,0.185241,sites and fields,
+main,1500.0,subset,other countries,10 m injection - sensor-consistent,localized,0.966509,0.459023,254,96,2538,0.507486,0.398444,0.616529,10,0.428967,0.606762,5e-05,sites and fields,
+main,1500.0,subset,other countries,10 m injection - 10 m response,localized,0.966509,0.694247,254,96,2538,0.272262,0.176198,0.368325,10,0.204017,0.361829,6.2e-05,sites and fields,
+main,1500.0,subset,other countries,10 m injection - 20 m averaging,localized,0.966509,0.502364,254,96,2538,0.464145,0.353403,0.574887,10,0.384913,0.565297,5e-05,sites and fields,
+main,1500.0,subset,other countries,10 m response - sensor-consistent,localized,0.694247,0.459023,254,96,2538,0.235225,0.1894,0.281049,10,0.201083,0.276757,5e-05,sites and fields,
+main,1500.0,subset,other countries,20 m averaging - sensor-consistent,localized,0.502364,0.459023,254,96,2538,0.043341,0.016949,0.069733,10,0.021395,0.064762,0.002404,sites and fields,
+main,1500.0,subset,bright surface,10 m injection - sensor-consistent,localized,0.986631,0.576471,187,43,1870,0.41016,0.278707,0.541614,10,0.30944,0.520785,5e-05,sites and fields,
+main,1500.0,subset,bright surface,10 m injection - 10 m response,localized,0.986631,0.789305,187,43,1870,0.197326,0.087581,0.307072,10,0.114972,0.291947,0.001405,sites and fields,
+main,1500.0,subset,bright surface,10 m injection - 20 m averaging,localized,0.986631,0.629947,187,43,1870,0.356684,0.22808,0.485289,10,0.259166,0.464564,7.3e-05,sites and fields,
+main,1500.0,subset,bright surface,10 m response - sensor-consistent,localized,0.789305,0.576471,187,43,1870,0.212834,0.160656,0.265013,10,0.169811,0.257778,5e-05,sites and fields,
+main,1500.0,subset,bright surface,20 m averaging - sensor-consistent,localized,0.629947,0.576471,187,43,1870,0.053476,0.021737,0.085215,10,0.027742,0.080264,0.002072,sites and fields,
+main,1500.0,subset,dark surface,10 m injection - sensor-consistent,localized,0.929336,0.247323,187,71,1868,0.682013,0.589677,0.774583,10,0.625834,0.774583,5e-05,sites and fields,
+main,1500.0,subset,dark surface,10 m injection - 10 m response,localized,0.929336,0.507495,187,71,1868,0.421842,0.318541,0.525142,10,0.353714,0.52381,5e-05,sites and fields,
+main,1500.0,subset,dark surface,10 m injection - 20 m averaging,localized,0.929336,0.282655,187,71,1868,0.646681,0.540993,0.752374,10,0.5873,0.752374,5e-05,sites and fields,
+main,1500.0,subset,dark surface,10 m response - sensor-consistent,localized,0.507495,0.247323,187,71,1868,0.260171,0.204237,0.316106,10,0.215789,0.309822,5e-05,sites and fields,
+main,1500.0,subset,dark surface,20 m averaging - sensor-consistent,localized,0.282655,0.247323,187,71,1868,0.035332,0.007172,0.06316,10,0.007172,0.052266,0.009206,sites and fields,
+main,1500.0,subset,mottled surface,10 m injection - sensor-consistent,localized,0.929872,0.259101,187,75,1868,0.670771,0.594092,0.74745,10,0.617037,0.745054,5e-05,sites and fields,
+main,1500.0,subset,mottled surface,10 m injection - 10 m response,localized,0.929872,0.516595,187,75,1868,0.413276,0.321042,0.505511,10,0.347752,0.5,5e-05,sites and fields,
+main,1500.0,subset,mottled surface,10 m injection - 20 m averaging,localized,0.929872,0.297109,187,75,1868,0.632762,0.546092,0.719433,10,0.576703,0.719093,5e-05,sites and fields,
+main,1500.0,subset,mottled surface,10 m response - sensor-consistent,localized,0.516595,0.259101,187,75,1868,0.257495,0.205695,0.309294,10,0.214624,0.299614,5e-05,sites and fields,
+main,1500.0,subset,mottled surface,20 m averaging - sensor-consistent,localized,0.297109,0.259101,187,75,1868,0.038009,0.009243,0.066775,10,0.010593,0.058568,0.007613,sites and fields,
+main,1500.0,subset,smooth surface,10 m injection - sensor-consistent,localized,0.986096,0.564706,187,52,1870,0.42139,0.277605,0.565175,10,0.302437,0.532104,5e-05,sites and fields,
+main,1500.0,subset,smooth surface,10 m injection - 10 m response,localized,0.986096,0.780214,187,52,1870,0.205882,0.085141,0.326623,10,0.110975,0.30112,0.001931,sites and fields,
+main,1500.0,subset,smooth surface,10 m injection - 20 m averaging,localized,0.986096,0.615508,187,52,1870,0.370588,0.233983,0.507194,10,0.258519,0.475149,8.6e-05,sites and fields,
+main,1500.0,subset,smooth surface,10 m response - sensor-consistent,localized,0.780214,0.564706,187,52,1870,0.215508,0.163942,0.267075,10,0.172656,0.258386,5e-05,sites and fields,
+main,1500.0,subset,smooth surface,20 m averaging - sensor-consistent,localized,0.615508,0.564706,187,52,1870,0.050802,0.024717,0.076887,10,0.030657,0.073529,0.000853,sites and fields,
+source offset,1500.0,phase,"0 m, 0 m",10 m injection - sensor-consistent,localized,0.971925,0.441176,374,104,748,0.530749,-0.325172,1.38667,2,0.426522,0.612903,0.040185,sites and fields,
+source offset,1500.0,phase,"0 m, 10 m",10 m injection - sensor-consistent,localized,0.973262,0.431818,374,104,748,0.541444,-0.4143,1.497187,2,0.41853,0.625616,0.043939,sites and fields,
+source offset,1500.0,phase,"10 m, 0 m",10 m injection - sensor-consistent,localized,0.977273,0.445187,374,104,748,0.532086,-0.295439,1.35961,2,0.429729,0.610468,0.038768,sites and fields,
+source offset,1500.0,phase,"10 m, 10 m",10 m injection - sensor-consistent,localized,0.977273,0.438503,374,104,748,0.53877,-0.409106,1.486646,2,0.422576,0.627866,0.043796,sites and fields,
+main,1500.0,offset,"2.5 m, 2.5 m",10 m injection - sensor-consistent,localized,0.93617,0.357447,182,66,235,0.578723,0.393908,0.763539,10,0.410594,0.713452,5e-05,sites and fields,
+main,1500.0,offset,"2.5 m, 7.5 m",10 m injection - sensor-consistent,localized,0.965957,0.412766,183,66,235,0.553191,0.387221,0.719162,10,0.414492,0.688312,5e-05,sites and fields,
+main,1500.0,offset,"2.5 m, 12.5 m",10 m injection - sensor-consistent,localized,0.978632,0.435897,181,65,234,0.542735,0.362502,0.722968,10,0.383333,0.68,5e-05,sites and fields,
+main,1500.0,offset,"2.5 m, 17.5 m",10 m injection - sensor-consistent,localized,0.948718,0.384615,175,63,234,0.564103,0.412333,0.715872,10,0.424239,0.67623,5e-05,sites and fields,
+main,1500.0,offset,"7.5 m, 2.5 m",10 m injection - sensor-consistent,localized,0.940678,0.372881,182,64,236,0.567797,0.432749,0.702845,10,0.449539,0.674315,5e-05,sites and fields,
+main,1500.0,offset,"7.5 m, 7.5 m",10 m injection - sensor-consistent,localized,0.961373,0.446352,181,64,233,0.515021,0.35658,0.673463,10,0.385415,0.646019,5e-05,sites and fields,
+main,1500.0,offset,"7.5 m, 12.5 m",10 m injection - sensor-consistent,localized,0.970085,0.448718,176,64,234,0.521368,0.370598,0.672137,10,0.393333,0.644148,5e-05,sites and fields,
+main,1500.0,offset,"7.5 m, 17.5 m",10 m injection - sensor-consistent,localized,0.944206,0.360515,169,63,233,0.583691,0.437404,0.729978,10,0.459649,0.701571,5e-05,sites and fields,
+main,1500.0,offset,"12.5 m, 2.5 m",10 m injection - sensor-consistent,localized,0.970213,0.387234,174,68,235,0.582979,0.413737,0.752221,10,0.424418,0.70139,5e-05,sites and fields,
+main,1500.0,offset,"12.5 m, 7.5 m",10 m injection - sensor-consistent,localized,0.957265,0.431624,179,62,234,0.525641,0.359262,0.69202,10,0.386933,0.664002,5e-05,sites and fields,
+main,1500.0,offset,"12.5 m, 12.5 m",10 m injection - sensor-consistent,localized,0.95671,0.424242,180,67,231,0.532468,0.382712,0.682223,10,0.409301,0.658228,5e-05,sites and fields,
+main,1500.0,offset,"12.5 m, 17.5 m",10 m injection - sensor-consistent,localized,0.944206,0.450644,181,68,233,0.493562,0.329147,0.657977,10,0.346819,0.620438,5e-05,sites and fields,
+main,1500.0,offset,"17.5 m, 2.5 m",10 m injection - sensor-consistent,localized,0.974138,0.418103,179,68,232,0.556034,0.385969,0.7261,10,0.398733,0.683168,5e-05,sites and fields,
+main,1500.0,offset,"17.5 m, 7.5 m",10 m injection - sensor-consistent,localized,0.978355,0.419913,171,67,231,0.558442,0.384403,0.73248,10,0.401359,0.689192,5e-05,sites and fields,
+main,1500.0,offset,"17.5 m, 12.5 m",10 m injection - sensor-consistent,localized,0.957265,0.465812,171,64,234,0.491453,0.311741,0.671165,10,0.338888,0.638655,8.1e-05,sites and fields,
+main,1500.0,offset,"17.5 m, 17.5 m",10 m injection - sensor-consistent,localized,0.944444,0.376068,186,64,234,0.568376,0.411682,0.72507,10,0.423808,0.68528,5e-05,sites and fields,
+main,1500.0,five regimes,reference for the sensitivity runs,10 m injection - sensor-consistent,localized,0.962567,0.429412,374,104,1870,0.533155,0.388673,0.677637,5,0.435599,0.616001,0.000256,sites and fields,
+main,1500.0,five regimes,reference for the sensitivity runs,10 m injection - sensor-consistent,alert,0.970588,0.468449,374,104,1870,0.502139,0.355091,0.649187,5,0.401286,0.585067,0.000345,sites and fields,
+main,1500.0,five regimes,reference for the sensitivity runs,10 m injection - sensor-consistent,localized in the map of the best reference,0.959358,0.426738,374,104,1870,0.53262,0.384975,0.680266,5,0.432588,0.617293,0.000279,sites and fields,
+main,1500.0,five regimes,reference for the sensitivity runs,10 m injection - sensor-consistent,localized with the mean of five scores,0.963636,0.36631,374,104,1870,0.597326,0.440122,0.75453,5,0.488761,0.686207,0.000228,sites and fields,

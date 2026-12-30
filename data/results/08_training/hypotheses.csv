@@ -1,0 +1,4 @@
+hypothesis,estimate,low,high,margin,p,p_holm,confirmed,verdict,rise_after_10m_insertion,texture_response_10m_insertion,texture_response_20m_grid_insertion
+"H4: incompatible texture, 10 m insertion - 20 m-grid insertion > 30 points",0.0035746201966041107,-0.0006536591014358497,0.012345679012345677,0.3,1.0,1.0,False,not confirmed,0.1349419124218052,False,False
+"H5: real plumes found, 20 m-grid insertion - 10 m insertion > -5 points",0.008387704690297444,-0.007226821780204772,0.023474337160587295,-0.05,4.999750012499375e-05,0.00014999250037498125,True,confirmed,0.1349419124218052,False,False
+"H6: real plumes found, 20 m-grid insertion - no insertion > 0",0.03665735324223836,-1.986821492570845e-08,0.07977205564578374,0.0,0.026348682565871705,0.05269736513174341,False,not confirmed,0.1349419124218052,False,False

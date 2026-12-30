@@ -1,0 +1,5 @@
+measure,estimate,low,high,wind_regimes,percentile_low,percentile_high,p_one_sided
+localized,0.017389,0.002553,0.032376,10,0.007812,0.032376,0.013206
+alert,0.069288,0.025071,0.114157,10,0.043318,0.114157,0.003133
+localized in the map of the best reference,0.013376,0.001136,0.025666,10,0.005563,0.025666,0.017726
+localized with the mean of five scores,0.006421,-0.00015,0.012991,10,0.001863,0.012805,0.027204

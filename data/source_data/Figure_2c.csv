@@ -1,0 +1,9 @@
+difference,role,difference_percentage_points,low_percentage_points,high_percentage_points
+10 m injection − sensor-consistent,Primary,54.6014,44.2454,64.9574
+10 m injection − 10 m response,Secondary,30.9524,21.4646,40.4402
+10 m injection − 20 m averaging,Secondary,50.1605,39.9645,60.3565
+Response effect − sampling effect,"Secondary, not confirmed",7.3034,-2.7812,17.3879
+"Primary contrast, MicroHH fields",Secondary,34.9632,18.7717,51.1546
+"Primary contrast, absorption × 1.2","Secondary, weakest case",45.9358,31.4924,60.3793
+"Primary contrast, WRF-LES fields",Descriptive,23.7968,16.7666,30.827
+20 m averaging − sensor-consistent,Descriptive,4.4409,2.2607,6.621
